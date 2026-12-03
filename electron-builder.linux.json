@@ -1,0 +1,18 @@
+{
+  "appId": "com.twistit.gta.beta",
+  "productName": "Twist It GTA",
+  "electronVersion": "28.3.3",
+  "artifactName": "Twist-It-GTA-${version}-Linux-${arch}.${ext}",
+  "directories": { "app": "build/linux-app", "output": "dist/linux" },
+  "asar": true,
+  "files": ["**/*"],
+  "extraResources": [{ "from": "build/linux-backend", "to": "backend", "filter": ["**/*", "!**/__pycache__/**", "!**/*.pyc"] }],
+  "linux": {
+    "target": [{ "target": "AppImage", "arch": ["x64"] }, { "target": "tar.gz", "arch": ["x64"] }],
+    "category": "Utility",
+    "icon": "app/assets/icon.png",
+    "executableName": "twist-it-gta",
+    "desktop": { "entry": { "Name": "Twist It GTA", "Comment": "GTA VI save editor — use GarlicTransfer for console transfers" } }
+  },
+  "publish": null
+}

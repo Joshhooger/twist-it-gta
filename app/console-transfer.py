@@ -1,0 +1,41 @@
+"""Read console metadata and stage an external upload using installed GarlicTransfer."""
+import json,sys,sqlite3
+from pathlib import Path
+
+def main(q):
+    root=Path(q['resources']).resolve()
+    if not (root/'poc/dt_metadata.py').is_file():raise ValueError('Install GarlicTransfer 0.4.0 or newer first')
+    sys.path.insert(0,str(root))
+    if q['op']=='users':
+        from poc.dt_resign import account_id_hex
+        metadata=Path(q['metadata']).resolve()
+        with sqlite3.connect(metadata.as_uri()+'?mode=ro',uri=True) as db:
+            rows=db.execute('SELECT user_id,user_name,login_id,online_id FROM user_info_tbl').fetchall()
+        users=[]
+        for ident,name,login,online in rows:
+            uid=f'{ident:08x}'
+            try:
+                account=account_id_hex(metadata,uid)
+                if len(account)!=16 or int(account,16)==0:continue
+            except Exception:continue
+            users.append({'id':uid,'name':name or login or online or uid,'account':account.lower()})
+        return {'users':users}
+    if q['op']=='prepare':
+        from poc.dt_export_zip import extract_for_upload
+        from poc.dt_metadata import create_external_save
+        job=Path(q['job']).resolve()
+        images=job/'images'
+        title=extract_for_upload(q['archive'],images)
+        selected=q.get('titleId','').upper()
+        if title and selected and title!=selected:raise ValueError('The selected title ID does not match the archive')
+        title=title or selected
+        if not title:raise ValueError('Select the game title ID shown on the original save folder')
+        create_external_save(str(job/'metadata.db'),q['userId'],title,str(images),str(job/'assets'),
+                             user_name=q['userName'],manifest_output=str(job/'manifest.json'),source_metadata=q['metadata'])
+        return {'title':title,'files':sorted(p.name for p in images.iterdir()),'metadata':str(job/'metadata.db'),
+                'manifest':str(job/'manifest.json'),'assets':str(job/'assets')}
+    raise ValueError('Unknown console operation')
+
+if __name__=='__main__':
+    try:print(json.dumps({'ok':True,'data':main(json.load(sys.stdin))}))
+    except Exception as exc:print(json.dumps({'ok':False,'error':str(exc)}));sys.exit(1)

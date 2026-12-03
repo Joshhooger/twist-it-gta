@@ -1,0 +1,12 @@
+{
+  "originalSourceRevision": "75e5b018317816d7c5fcac935e2047e06cf1bf93",
+  "date": "2026-12-03",
+  "freshHistory": true,
+  "originalHistoryPublished": false,
+  "includedFiles": 382,
+  "sanitizedData": [
+    "app/cars/car_library.json: neutralized 163 captured plate texts; recalculated record CRCs",
+    "app/weapons-library.json: removed donor provenance"
+  ],
+  "notes": "Source is sanitized; do not claim byte-identical reproduction of historical packages from this snapshot. Current main includes post-2.2 improvements."
+}

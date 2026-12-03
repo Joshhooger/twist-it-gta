@@ -1,0 +1,11 @@
+{
+  "name": "twist-it-gta-private-build",
+  "version": "2.2.0",
+  "private": true,
+  "description": "Desktop save editor build tooling",
+  "devDependencies": {
+    "@electron/asar": "3.4.1",
+    "electron-builder": "26.18.0",
+    "sharp": "0.35.5"
+  }
+}

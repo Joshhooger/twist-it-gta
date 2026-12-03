@@ -1,0 +1,36 @@
+{
+  "appId": "com.twistit.gta.beta",
+  "productName": "Twist It GTA",
+  "electronVersion": "28.3.3",
+  "artifactName": "Twist-It-GTA-${version}-Setup.${ext}",
+  "directories": {
+    "output": "dist/installer"
+  },
+  "compression": "normal",
+  "forceCodeSigning": false,
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
+    "icon": "app/assets/icon.ico",
+    "signAndEditExecutable": false
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowElevation": false,
+    "allowToChangeInstallationDirectory": true,
+    "packElevateHelper": false,
+    "runAfterFinish": false,
+    "shortcutName": "Twist It GTA",
+    "uninstallDisplayName": "Twist It GTA",
+    "createDesktopShortcut": true,
+    "deleteAppDataOnUninstall": false
+  },
+  "publish": null
+}

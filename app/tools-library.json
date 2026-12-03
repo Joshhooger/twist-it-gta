@@ -1,0 +1,439 @@
+{
+  "schema": 1,
+  "source": "Observed tool rows in an authorised local reference save; instance and parent IDs removed. Gameplay grants require testing.",
+  "tools": [
+    {
+      "key": "binoculars",
+      "label": "Binoculars",
+      "spec": 2703273851,
+      "equivalentSpecs": [
+        2703273851,
+        2602328380
+      ]
+    },
+    {
+      "key": "bolt_cutters",
+      "label": "Bolt cutters",
+      "spec": 689902035,
+      "equivalentSpecs": [
+        689902035
+      ]
+    },
+    {
+      "key": "crowbar",
+      "label": "Crowbar / prybar",
+      "spec": 2131425790,
+      "equivalentSpecs": [
+        2131425790
+      ]
+    },
+    {
+      "key": "flashlight",
+      "label": "Flashlight",
+      "spec": 3953441758,
+      "equivalentSpecs": [
+        3953441758
+      ]
+    },
+    {
+      "key": "key_cloner",
+      "label": "Key cloner",
+      "spec": 2154924353,
+      "equivalentSpecs": [
+        2154924353
+      ]
+    },
+    {
+      "key": "lockpick",
+      "label": "Lockpick",
+      "spec": 1424383930,
+      "equivalentSpecs": [
+        1424383930
+      ]
+    },
+    {
+      "key": "metal_detector",
+      "label": "Metal detector",
+      "spec": 3514705958,
+      "equivalentSpecs": [
+        3514705958
+      ]
+    },
+    {
+      "key": "plate_changer",
+      "label": "Plate changer",
+      "spec": 770442792,
+      "equivalentSpecs": [
+        770442792
+      ]
+    },
+    {
+      "key": "screwdriver",
+      "label": "Screwdriver",
+      "spec": 3350386485,
+      "equivalentSpecs": [
+        3350386485
+      ]
+    }
+  ],
+  "recipes": {
+    "binoculars:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 3,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2703273851,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x4b22373a": 0,
+            "$0xc0251e62": 4294967295,
+            "$0x73d707b5": 0,
+            "$0xce559722": 3221225474,
+            "$0x37cd3fc1": 0,
+            "$0xc84eb3e9": true,
+            "$0x0882cd47": true,
+            "$0x590ad213": false
+          }
+        }
+      ]
+    },
+    "bolt_cutters:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 689902035,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "crowbar:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2131425790,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "flashlight:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 3,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 3953441758,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x4b22373a": 0,
+            "$0xc0251e62": 4294967295,
+            "$0x73d707b5": 0,
+            "$0xce559722": 3221225474,
+            "$0x37cd3fc1": 0,
+            "$0xc84eb3e9": true,
+            "$0x0882cd47": true,
+            "$0x590ad213": false
+          }
+        },
+        {
+          "table": 1,
+          "parent": 0,
+          "values": {
+            "$0xbe8e255c": 1018390224,
+            "$0x12ae4287": 1821170596,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": true
+          }
+        },
+        {
+          "table": 1,
+          "parent": 1,
+          "values": {
+            "$0xbe8e255c": 2907458779,
+            "$0x12ae4287": 1670750029,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": true
+          }
+        }
+      ]
+    },
+    "key_cloner:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2154924353,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "lockpick:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 1424383930,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "metal_detector:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 3,
+          "parent": "container",
+          "values": {
+            "$0xbe8e255c": 3514705958,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x4b22373a": 3221225475,
+            "$0xc0251e62": 4294967295,
+            "$0x73d707b5": 0,
+            "$0xce559722": 0,
+            "$0x37cd3fc1": 0,
+            "$0xc84eb3e9": true,
+            "$0x0882cd47": true,
+            "$0x590ad213": false
+          }
+        }
+      ]
+    },
+    "plate_changer:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 770442792,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "screwdriver:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 3350386485,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "binoculars:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 3,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2703273851,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x4b22373a": 0,
+            "$0xc0251e62": 4294967295,
+            "$0x73d707b5": 0,
+            "$0xce559722": 3221225475,
+            "$0x37cd3fc1": 0,
+            "$0xc84eb3e9": true,
+            "$0x0882cd47": true,
+            "$0x590ad213": false
+          }
+        }
+      ]
+    },
+    "bolt_cutters:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 689902035,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "crowbar:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2131425790,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "flashlight:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 3,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 3953441758,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x4b22373a": 0,
+            "$0xc0251e62": 4294967295,
+            "$0x73d707b5": 0,
+            "$0xce559722": 3221225475,
+            "$0x37cd3fc1": 0,
+            "$0xc84eb3e9": true,
+            "$0x0882cd47": true,
+            "$0x590ad213": false
+          }
+        },
+        {
+          "table": 1,
+          "parent": 0,
+          "values": {
+            "$0xbe8e255c": 1018390224,
+            "$0x12ae4287": 1821170596,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": true
+          }
+        },
+        {
+          "table": 1,
+          "parent": 1,
+          "values": {
+            "$0xbe8e255c": 2907458779,
+            "$0x12ae4287": 1670750029,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": true
+          }
+        }
+      ]
+    },
+    "key_cloner:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2154924353,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "lockpick:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 1424383930,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "metal_detector:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 3,
+          "parent": "container",
+          "values": {
+            "$0xbe8e255c": 3514705958,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x4b22373a": 3221225475,
+            "$0xc0251e62": 4294967295,
+            "$0x73d707b5": 0,
+            "$0xce559722": 0,
+            "$0x37cd3fc1": 0,
+            "$0xc84eb3e9": true,
+            "$0x0882cd47": true,
+            "$0x590ad213": false
+          }
+        }
+      ]
+    },
+    "plate_changer:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 770442792,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "screwdriver:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 3350386485,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    }
+  }
+}

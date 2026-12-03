@@ -1,0 +1,11 @@
+{
+  "source": "https://www.youtube.com/shorts/TT9ArM3-KJQ",
+  "sourceLocal": "C:\\TwistIt\\Projects\\2026-11-12\\referenced-chatgpt-conversation-this-is-an\\work\\twist-it-audio-real\\source.wav",
+  "sourceSHA256": "bcaf237cf11ba99c83691b12b764ba7853b06c90811d1c4c510235f0125bc19f",
+  "startSeconds": 6,
+  "endSeconds": 13.862333333333334,
+  "durationSeconds": 7.862333333333333,
+  "finishSHA256": "f9349b8a7b93994393a3ffc7e84829e29abf849e1d0a21ce3e7a0350520ced36",
+  "trigger": "User clicks top Finish button or Finish tab",
+  "startupUnchanged": true
+}

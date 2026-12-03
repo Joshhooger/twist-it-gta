@@ -1,0 +1,1685 @@
+{
+  "schema": "twistit.game-vehicle-roster.v1",
+  "source": "game-vehicle-catalog handoff; ordinary PROG_VEHICLES collections only",
+  "vehicles": [
+    {
+      "token": "akane",
+      "name": "Akane",
+      "model": 2272783939,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "zion2",
+      "name": "APOC",
+      "model": 3101863448,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "arcturus",
+      "name": "'93 Arcturus",
+      "model": 854874145,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "blista2",
+      "name": "'85 Blista",
+      "model": 1039032026,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "cypher",
+      "name": "Cypher",
+      "model": 1755697647,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "drafter",
+      "name": "8F Drafter",
+      "model": 686471183,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "elegy",
+      "name": "'90 Elegy",
+      "model": 196747873,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "fr36",
+      "name": "FR36",
+      "model": 3829141989,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "futo",
+      "name": "'85 Futo",
+      "model": 2016857647,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "hustler",
+      "name": "'32 Hustler",
+      "model": 600450546,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "lasso",
+      "name": "'90 Lasso",
+      "model": 705179744,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "paragon",
+      "name": "Paragon",
+      "model": 3847255899,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "penumbra",
+      "name": "Penumbra",
+      "model": 3917501776,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "penumbraff",
+      "name": "'97 Penumbra FF",
+      "model": 3552468748,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "ruiner",
+      "name": "'82 Ruiner",
+      "model": 4067225593,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "schutzen",
+      "name": "Schutzen",
+      "make": "Benefactor",
+      "model": 886023930,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "vectre",
+      "name": "Vectre",
+      "model": 2754593701,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "windsor2",
+      "name": "Windsor Drop",
+      "model": 2364918497,
+      "collection": "PROG_VEHICLES_CARS_COUPE"
+    },
+    {
+      "token": "buccaneer",
+      "name": "'65 Buccaneer",
+      "model": 3612755468,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "declasse500",
+      "name": "'55 Bobcat 500",
+      "model": 71546100,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "tulip",
+      "name": "'72 Tulip",
+      "model": 1456744817,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "chino",
+      "name": "'65 Chino",
+      "model": 349605904,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "coquette2",
+      "name": "'64 Coquette",
+      "model": 1011753235,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "dominator",
+      "name": "Dominator",
+      "model": 80636076,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "dominator7",
+      "name": "Dominator ASP",
+      "model": 426742808,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "dominator9",
+      "name": "Dominator GT",
+      "model": 3853757601,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "dominatorclassic",
+      "name": "'65 Dominator",
+      "model": 3793963399,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "devanity",
+      "name": "'59 Devanity",
+      "model": 4204609637,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "ganado",
+      "name": "'70 Ganado",
+      "model": 3414482729,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "gauntlet4",
+      "name": "Gauntlet Hellfire",
+      "model": 1934384720,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "gauntlet5",
+      "name": "'69 Gauntlet Custom",
+      "model": 2172320429,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "hermes",
+      "name": "'50 Hermes",
+      "model": 15219735,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "manana",
+      "name": "'77 Manana",
+      "model": 2170765704,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "phoenix",
+      "name": "'77 Phoenix",
+      "model": 2199527893,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "picador",
+      "name": "'72 Picador",
+      "model": 1507916787,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "slamvan",
+      "name": "'56 Slamvan",
+      "model": 729783779,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "stallion",
+      "name": "'68 Stallion",
+      "model": 2795967114,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "tulip2",
+      "name": "'78 Tulip M-100",
+      "model": 268758436,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "vamos",
+      "name": "'74 Vamos",
+      "model": 4245851645,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "vigero3",
+      "name": "Vigero ZX Convertible",
+      "model": 372621319,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "yosemite",
+      "name": "'67 Yosemite",
+      "model": 1871995513,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "deviant",
+      "name": "'72 Deviant",
+      "model": 1279262537,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "stanier55",
+      "name": "'55 Stanier",
+      "model": 735295558,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "transgresso",
+      "name": "'67 Transgressor",
+      "model": 838828731,
+      "collection": "PROG_VEHICLES_CARS_MUSCLE"
+    },
+    {
+      "token": "bandito",
+      "name": "'77 Bandito",
+      "model": 191682468,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "dominatorbu",
+      "name": "'67 Dominator Buggy",
+      "model": 3758170055,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "blast",
+      "name": "Blast",
+      "model": 424428439,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "bfinjection4",
+      "name": "'73 Injection",
+      "model": 1146381369,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "marshall",
+      "name": "Marshall",
+      "model": 1233534620,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "outlaw",
+      "name": "Outlaw",
+      "model": 408825843,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "swampblaster",
+      "name": "Swamp Blaster",
+      "model": 470415125,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "wastelander",
+      "name": "Wastelander",
+      "model": 2382949506,
+      "collection": "PROG_VEHICLES_CARS_OFFROAD"
+    },
+    {
+      "token": "bison",
+      "name": "Bison",
+      "model": 4278019151,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "bison1800",
+      "name": "Bison 1800",
+      "model": 397507576,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "bison3800",
+      "name": "Bison 3800",
+      "model": 1353236194,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "bison900",
+      "name": "'95 Bison 900",
+      "model": 2869505028,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "bobcatxl",
+      "name": "'84 Bobcat XL",
+      "model": 1069929536,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "caracara4x4",
+      "name": "Caracara 4x4",
+      "model": 4087738880,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "contender",
+      "name": "Contender",
+      "model": 683047626,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "montagnepu",
+      "name": "Montagne Pickup",
+      "model": 1312372630,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "rancher",
+      "name": "'86 Rancher",
+      "model": 1390084576,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "rebel",
+      "name": "'84 Rebel",
+      "model": 3087195462,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "reclaimer",
+      "name": "Reclaimer",
+      "model": 970820536,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "reclaimerclassic",
+      "name": "'70 Reclaimer",
+      "model": 3114996886,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "riata",
+      "name": "Riata",
+      "model": 2762269779,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "sandking_4dr",
+      "name": "Sandking XL",
+      "model": 3720360830,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "sandkingxt",
+      "name": "Sandking XT",
+      "model": 1381345079,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "walton",
+      "name": "'81 Walton",
+      "model": 1658341572,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "yosemite1500",
+      "name": "Yosemite 1500",
+      "model": 2398479240,
+      "collection": "PROG_VEHICLES_CARS_PICKUP"
+    },
+    {
+      "token": "animus",
+      "name": "Animus",
+      "model": 3112646904,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "asterope2",
+      "name": "Asterope GZ",
+      "model": 3553846961,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "bogan",
+      "name": "Bogan",
+      "model": 4281128827,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "buffalo",
+      "name": "'07 Buffalo",
+      "model": 3990165190,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "buffalo6",
+      "name": "'19 Buffalo",
+      "model": 921883343,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "chavosxs",
+      "name": "Chavos XS",
+      "model": 370697029,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "emperor",
+      "name": "'85 Emperor",
+      "model": 3609690755,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "feroci",
+      "name": "'98 Feroci",
+      "model": 974744810,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "greta",
+      "name": "Greta",
+      "model": 3987975869,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "grouse",
+      "name": "'92 Grouse",
+      "model": 2125121012,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "impaler6",
+      "name": "'80 Impaler",
+      "model": 4116524922,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "meritlx",
+      "name": "'20 Impaler",
+      "model": 2321765560,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "impaler5",
+      "name": "'95 Impaler SZ",
+      "model": 3816328113,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "intruder",
+      "name": "Intruder",
+      "model": 886934177,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "jugular",
+      "name": "Jugular",
+      "model": 4086055493,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "lowline",
+      "name": "Lowline",
+      "model": 1470445254,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "parkland",
+      "name": "'71 Parkland",
+      "model": 1633186549,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "pmp700",
+      "name": "PMP 700",
+      "model": 553535011,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "primo",
+      "name": "Primo",
+      "model": 3144368207,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "raiden",
+      "name": "Raiden",
+      "model": 2765724541,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "schafters",
+      "name": "Schafter S",
+      "model": 3489236715,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "stanier",
+      "name": "'98 Stanier",
+      "model": 2817386317,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "stanierg2",
+      "name": "Stanier G2",
+      "model": 871554725,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "sugoi",
+      "name": "Sugoi",
+      "model": 987469656,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "sungrazer",
+      "name": "'61 Sungrazer",
+      "model": 3431538667,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "tailgater2",
+      "name": "Tailgater S",
+      "model": 3050505892,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "transient",
+      "name": "Transient",
+      "model": 4269271782,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "vstr",
+      "name": "V-STR",
+      "model": 1456336509,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "woodland",
+      "name": "'85 Woodland",
+      "model": 3703451199,
+      "collection": "PROG_VEHICLES_CARS_SEDAN"
+    },
+    {
+      "token": "banshee",
+      "name": "Banshee",
+      "model": 3253274834,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "carbonizzare",
+      "name": "Carbonizzare",
+      "model": 2072687711,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "comet7",
+      "name": "Comet S2",
+      "model": 1141395928,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "cometretro",
+      "name": "'88 Comet",
+      "model": 3247039025,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "coquette",
+      "name": "Coquette",
+      "model": 108773431,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "coquette4",
+      "name": "Coquette D10",
+      "model": 2566281822,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "growler",
+      "name": "Growler",
+      "model": 1304459735,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "mambagt",
+      "name": "'64 Mamba GT",
+      "model": 1662459206,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "neon",
+      "name": "Neon",
+      "model": 2445973230,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "schafter3",
+      "name": "Schafter V12",
+      "model": 2809443750,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "sentinelclassic2",
+      "name": "'85 Sentinel",
+      "model": 4236741777,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "sultan",
+      "name": "Sultan",
+      "model": 970598228,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "wymankitcar",
+      "name": "Kit Car",
+      "model": 118333526,
+      "collection": "PROG_VEHICLES_CARS_SPORT"
+    },
+    {
+      "token": "cheetah2",
+      "name": "'95 Cheetah",
+      "model": 223240013,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "emerus",
+      "name": "Emerus",
+      "model": 1323778901,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "furia",
+      "name": "Furia",
+      "model": 960812448,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "infernus2",
+      "name": "'96 Infernus",
+      "model": 2889029532,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "italirsx",
+      "name": "Itali RSX",
+      "model": 3145241962,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "tempesta",
+      "name": "Tempesta",
+      "model": 272929391,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "thrax",
+      "name": "Thrax",
+      "model": 1044193113,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "vitello",
+      "name": "Vitello",
+      "model": 2018678165,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "zorrusso",
+      "name": "Zorrusso",
+      "model": 3612858749,
+      "collection": "PROG_VEHICLES_CARS_SUPER"
+    },
+    {
+      "token": "aleutian",
+      "name": "Aleutian",
+      "model": 4256087847,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "allander",
+      "name": "Allander",
+      "model": 3907939555,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "astron",
+      "name": "Astron",
+      "model": 629969764,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "baller2",
+      "name": "Baller",
+      "model": 142944341,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "baller8",
+      "name": "Baller ST-D",
+      "model": 3431608412,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "cavalcade3",
+      "name": "Cavalcade XL",
+      "model": 3265236814,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "crawler",
+      "name": "'82 Crawler",
+      "model": 3476536515,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "dorado",
+      "name": "Dorado",
+      "model": 3526923154,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "dubsta",
+      "name": "Dubsta",
+      "model": 1177543287,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "granger",
+      "name": "Granger",
+      "model": 2519238556,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "granger3600lx",
+      "name": "Granger 3600LX",
+      "model": 376949689,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "gresleyxt",
+      "name": "Gresley XT",
+      "model": 3620189254,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "hellion",
+      "name": "'95 Hellion",
+      "model": 3932816511,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "jubilee",
+      "name": "Jubilee",
+      "model": 461465043,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "kamacho",
+      "name": "Kamacho",
+      "model": 4173521127,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "landstalker2",
+      "name": "Landstalker XL",
+      "model": 3456868130,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "mesa",
+      "name": "Mesa",
+      "model": 914654722,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "montagne",
+      "name": "Montagne",
+      "model": 3786916640,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "montagnexl",
+      "name": "Montagne XL",
+      "model": 381959445,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "reblagts",
+      "name": "Rebla GTS",
+      "model": 3615380086,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "toros",
+      "name": "Toros",
+      "model": 3126015148,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "xls",
+      "name": "XLS",
+      "model": 1203490606,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "riataclassic",
+      "name": "'70 Riata",
+      "model": 1165567697,
+      "collection": "PROG_VEHICLES_CARS_SUV"
+    },
+    {
+      "token": "boxville",
+      "name": "Boxville",
+      "model": 2307837162,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "burrito",
+      "name": "'98 Burrito",
+      "model": 2948279460,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "journey",
+      "name": "'78 Journey",
+      "model": 4174679674,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "moocher",
+      "name": "'83 Moocher",
+      "model": 1046331671,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "rumpo",
+      "name": "Rumpo",
+      "model": 1162065741,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "shifter",
+      "name": "Shifter",
+      "model": 2926023959,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "shuttle",
+      "name": "Shuttle",
+      "model": 2270515406,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "minivan",
+      "name": "Sojourn",
+      "model": 3984502180,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "speedo",
+      "name": "Speedo",
+      "model": 3484649228,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "spritz",
+      "name": "Spritz",
+      "model": 1595727427,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "trotter",
+      "name": "'95 Trotter",
+      "model": 291078405,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "vivanite",
+      "name": "Vivanite",
+      "model": 2922168362,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "youga2",
+      "name": "'74 Youga",
+      "model": 1026149675,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "yougaxl",
+      "name": "'79 Youga XL",
+      "model": 393854451,
+      "collection": "PROG_VEHICLES_VANS"
+    },
+    {
+      "token": "tribike",
+      "name": "Aerobike",
+      "model": 1127861609,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "alvinov1",
+      "name": "Alvino V1",
+      "model": 762155323,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "zombieb",
+      "name": "Zombie Bobber",
+      "model": 3724934023,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "mobility",
+      "name": "Boomazoom",
+      "model": 2976779750,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "aphid",
+      "name": "Aphid",
+      "model": 2949257807,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "avarus",
+      "name": "Avarus",
+      "model": 2179174271,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "bmx",
+      "name": "BMX",
+      "model": 1131912276,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "carbonrs",
+      "name": "Carbon RS",
+      "model": 11251904,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "cliffhanger",
+      "name": "'72 Cliffhanger",
+      "model": 390201602,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "cruiser",
+      "name": "Cruiser",
+      "model": 448402357,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "crusher",
+      "name": "Crusher",
+      "model": 545884927,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "double",
+      "name": "Double-T",
+      "model": 2623969160,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "eboost",
+      "name": "FAN-E",
+      "model": 22954029,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "enduro",
+      "name": "'72 Enduro",
+      "model": 1753414259,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "erode",
+      "name": "Erode",
+      "model": 1931797465,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "esskey",
+      "name": "Esskey",
+      "model": 2035069708,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "fcr",
+      "name": "FCR 1000",
+      "model": 627535535,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "lectro",
+      "name": "Lectro",
+      "model": 640818791,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "lombike",
+      "name": "Lombike",
+      "model": 1321360211,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "manchez",
+      "name": "Manchez",
+      "model": 2771538552,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "nightblade2",
+      "name": "Nightblade",
+      "model": 1265685543,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "nimbe",
+      "name": "Nimbe",
+      "model": 2837402321,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "ragno",
+      "name": "Ragno",
+      "model": 2323413699,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "sanchez",
+      "name": "Sanchez",
+      "model": 788045382,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "scorcher",
+      "name": "Scorcher",
+      "model": 4108429845,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "sfb1000",
+      "name": "SFB 1000",
+      "model": 1313799734,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "sovereign107",
+      "name": "Sovereign 107",
+      "model": 178948931,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "blazer4",
+      "name": "Street Blazer",
+      "model": 3854198872,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "verus",
+      "name": "Verus",
+      "model": 298565713,
+      "collection": "PROG_VEHICLES_BIKES"
+    },
+    {
+      "token": "airboat",
+      "name": "Airboat 09",
+      "model": 3846998991,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "azure",
+      "name": "Azure",
+      "model": 3060706657,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "blade500",
+      "name": "500",
+      "model": 1014129074,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "cb69",
+      "name": "CB69",
+      "model": 518784320,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "clarion",
+      "name": "Clarion",
+      "model": 1777735285,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "dinghy",
+      "name": "Como",
+      "model": 1033245328,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "cretacean",
+      "name": "Cretacean",
+      "model": 1753694984,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "dibnah",
+      "name": "Dibnah",
+      "model": 1358092609,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "flatdeck",
+      "name": "Flatdeck",
+      "model": 41141556,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "fortune",
+      "name": "Fortune",
+      "model": 627033353,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "hemming",
+      "name": "Hemming",
+      "model": 1225972330,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "hydroblast",
+      "name": "Hydroblast",
+      "model": 878415671,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "kayak",
+      "name": "Kayak",
+      "model": 3851679715,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "marquis",
+      "name": "Marquis",
+      "model": 3251507587,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "nepa",
+      "name": "Nepa",
+      "model": 2351992086,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "pontoon",
+      "name": "Pontoon",
+      "model": 571176728,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "skivvy",
+      "name": "L20S",
+      "model": 2458684348,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "l35p",
+      "name": "L35P",
+      "model": 3122280461,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "rhode",
+      "name": "Rhode",
+      "model": 4061769491,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "s23",
+      "name": "S23 CCS",
+      "model": 453708931,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "seaenchantr",
+      "name": "Sea Enchantress",
+      "model": 2105313472,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "sedna",
+      "name": "Sedna",
+      "model": 3815475106,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "shasa",
+      "name": "Shasa",
+      "model": 1600618176,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "speeder700gt",
+      "name": "700 GT",
+      "model": 2081251261,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "squalo",
+      "name": "Squalo",
+      "model": 400514754,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "tao",
+      "name": "Tao",
+      "model": 3187581978,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "torlan",
+      "name": "Torlan",
+      "model": 2861462285,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "yakuruna",
+      "name": "Yakuruna",
+      "model": 3306037212,
+      "collection": "PROG_VEHICLES_WATERCRAFT"
+    },
+    {
+      "token": "jet2",
+      "name": "015A",
+      "model": 2389275091,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "jet",
+      "name": "020",
+      "model": 1058115860,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "duster2",
+      "name": "300-H",
+      "model": 84351789,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "crake",
+      "name": "Crake",
+      "model": 2867107449,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "dodo",
+      "name": "Dodo",
+      "model": 3393804037,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "duster",
+      "name": "Duster",
+      "model": 970356638,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "mallard",
+      "name": "Mallard",
+      "model": 2349563986,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "mammatus",
+      "name": "Mammatus",
+      "model": 2548391185,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "maverick",
+      "name": "Maverick",
+      "model": 2634305738,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "nimbus",
+      "name": "Nimbus",
+      "model": 2999939664,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "seasparrow",
+      "name": "Sea Sparrow",
+      "model": 3568198617,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "shamal",
+      "name": "Shamal",
+      "model": 3080461301,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "216cstream",
+      "name": "Streamer 216-C",
+      "model": 3632808363,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "svolito",
+      "name": "SuperVolito",
+      "model": 2283490138,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "swift",
+      "name": "Swift",
+      "model": 3955379698,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "volatus",
+      "name": "Volatus",
+      "model": 2449479409,
+      "collection": "PROG_VEHICLES_AIRCRAFT"
+    },
+    {
+      "token": "benson",
+      "name": "'97 Benson",
+      "model": 2053223216,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "biff",
+      "name": "Biff",
+      "model": 850991848,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "tiptruck",
+      "name": "D7700",
+      "model": 48339065,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "guardiantx2",
+      "name": "Guardian TX2",
+      "model": 1892357555,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "hauler",
+      "name": "Hauler",
+      "model": 1518533038,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "iota",
+      "name": "Iota",
+      "model": 693411978,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "mb210",
+      "name": "MB2-10",
+      "model": 2621888548,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "mule",
+      "name": "Mule",
+      "model": 904750859,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "packer",
+      "name": "Packer",
+      "model": 569305213,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "phantom3",
+      "name": "'81 Phantom Custom",
+      "model": 177270108,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "rubble",
+      "name": "Rubble",
+      "model": 2589662668,
+      "collection": "PROG_VEHICLES_SERVICE_TRUCKS"
+    },
+    {
+      "token": "airtug",
+      "name": "Airtug",
+      "model": 1560980623,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "caddy",
+      "name": "Caddy",
+      "model": 1147287684,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "caddy2",
+      "name": "'82 Caddy",
+      "model": 3757070668,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "golfcarthotrod",
+      "name": "'32 Golfer",
+      "model": 2012554641,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "forklift",
+      "name": "Lifta",
+      "model": 1491375716,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "ripley",
+      "name": "Ripley",
+      "model": 3448987385,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "taco",
+      "name": "Taco Van",
+      "model": 1951180813,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "telehandler",
+      "name": "TH42 Telehandler",
+      "model": 1572598970,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "towtruck",
+      "name": "'80 Yankee",
+      "model": 2971866336,
+      "collection": "PROG_VEHICLES_SERVICE_UTILITY"
+    },
+    {
+      "token": "ambulance",
+      "name": "Ambulance",
+      "model": 1171614426,
+      "collection": "PROG_VEHICLES_SERVICE_EMERGENCY"
+    },
+    {
+      "token": "ambulance2",
+      "name": "Ambulance",
+      "model": 3500043213,
+      "collection": "PROG_VEHICLES_SERVICE_EMERGENCY"
+    },
+    {
+      "token": "brigade",
+      "name": "Brigade",
+      "model": 1520353585,
+      "collection": "PROG_VEHICLES_SERVICE_EMERGENCY"
+    },
+    {
+      "token": "firetruk2",
+      "name": "Pumper",
+      "model": 1706861089,
+      "collection": "PROG_VEHICLES_SERVICE_EMERGENCY"
+    },
+    {
+      "token": "coastguard",
+      "name": "Garda",
+      "model": 4041501422,
+      "collection": "PROG_VEHICLES_SERVICE_EMERGENCY"
+    },
+    {
+      "token": "riot",
+      "name": "Police Riot",
+      "model": 3089277354,
+      "collection": "PROG_VEHICLES_SERVICE_EMERGENCY"
+    },
+    {
+      "token": "stockade",
+      "name": "'99 Stockade",
+      "model": 1747439474,
+      "collection": "PROG_VEHICLES_SERVICE_EMERGENCY"
+    },
+    {
+      "token": "apc",
+      "name": "APC",
+      "model": 562680400,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "buzzard",
+      "name": "Buzzard",
+      "model": 788747387,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "cargobob",
+      "name": "Cargobob",
+      "model": 4244420235,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "lazer",
+      "name": "P-996 LAZER",
+      "model": 3013282534,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "patriot3",
+      "name": "'92 Patriot",
+      "model": 3624880708,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "rhino",
+      "name": "Rhino Tank",
+      "model": 782665360,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "ridgway",
+      "name": "Ridgway",
+      "model": 1167655701,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "valkyrie",
+      "name": "Valkyrie",
+      "model": 2694714877,
+      "collection": "PROG_VEHICLES_SERVICE_MILITARY"
+    },
+    {
+      "token": "bulldozer",
+      "name": "Bulldozer",
+      "model": 1886712733,
+      "collection": "PROG_VEHICLES_SERVICE_INDUSTRIAL"
+    },
+    {
+      "token": "crane",
+      "name": "CR5013",
+      "model": 1580100790,
+      "collection": "PROG_VEHICLES_SERVICE_INDUSTRIAL"
+    },
+    {
+      "token": "dump",
+      "name": "Dump",
+      "model": 2164484578,
+      "collection": "PROG_VEHICLES_SERVICE_INDUSTRIAL"
+    },
+    {
+      "token": "excavator",
+      "name": "B3000 Excavator",
+      "model": 2788906567,
+      "collection": "PROG_VEHICLES_SERVICE_INDUSTRIAL"
+    },
+    {
+      "token": "furrowtc235",
+      "name": "Furrow TC 2350",
+      "model": 903423793,
+      "collection": "PROG_VEHICLES_SERVICE_INDUSTRIAL"
+    },
+    {
+      "token": "tractor2",
+      "name": "'99 Fieldmaster",
+      "model": 2218488798,
+      "collection": "PROG_VEHICLES_SERVICE_INDUSTRIAL"
+    },
+    {
+      "token": "airbus",
+      "name": "Airport Bus",
+      "model": 1283517198,
+      "collection": "PROG_VEHICLES_SERVICE_TRANSPORT"
+    },
+    {
+      "token": "bus2",
+      "name": "Bus",
+      "model": 4118045627,
+      "collection": "PROG_VEHICLES_SERVICE_TRANSPORT"
+    },
+    {
+      "token": "coach",
+      "name": "Dashound",
+      "model": 2222034228,
+      "collection": "PROG_VEHICLES_SERVICE_TRANSPORT"
+    },
+    {
+      "token": "rentbus",
+      "name": "Rental Bus",
+      "model": 234348115,
+      "collection": "PROG_VEHICLES_SERVICE_TRANSPORT"
+    },
+    {
+      "token": "seacab",
+      "name": "Seacab",
+      "model": 2584594303,
+      "collection": "PROG_VEHICLES_SERVICE_TRANSPORT"
+    },
+    {
+      "token": "stanierg2_transit",
+      "name": "",
+      "model": 2254143328,
+      "collection": "PROG_VEHICLES_SERVICE_TRANSPORT"
+    }
+  ],
+  "excludedStandardTokens": [
+    "transgresso",
+    "dominatorbu",
+    "blast",
+    "swampblaster",
+    "asterope2",
+    "transient",
+    "montagne",
+    "journey",
+    "minivan",
+    "mobility",
+    "eboost",
+    "nimbe",
+    "ragno"
+  ],
+  "exclusionReason": "No matching native generator definition or bundled vehicle record in the November 28 audit; omitted at user request."
+}

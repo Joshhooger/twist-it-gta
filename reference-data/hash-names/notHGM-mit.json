@@ -1,0 +1,6847 @@
+{
+  "schema": 1,
+  "source": "https://github.com/NotHGM/gta6-hash-database",
+  "commit": "ea9a3accf57b6d0ca52a8f68f98d449fc2be8635",
+  "names": {
+    "0x0038f1ee": [
+      {
+        "token": "biff_dmg_bonnet_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x009a9996": [
+      {
+        "token": "montagne_pol_cargo_partition_02",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x00acfe71": [
+      {
+        "token": "cmn_siren_roof_round_03a_am_x2",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0133ffef": [
+      {
+        "token": "growler_diffuser_histr_19",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0146dddc": [
+      {
+        "token": "sungrazer_bumf_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x019e92a1": [
+      {
+        "token": "rebel_roof_att_offr_xsml_10",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x021d350a": [
+      {
+        "token": "walton_exhaust_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x02dd392f": [
+      {
+        "token": "cmn_stwheel_street_04",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x02e41dff": [
+      {
+        "token": "stanierg2_dmg_grill_06",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x034fbc48": [
+      {
+        "token": "caracara4x4_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0365474a": [
+      {
+        "token": "rim_donk_021",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x036b799d": [
+      {
+        "token": "caracara4x4_tb_acc_offr_05",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x03ca8984": [
+      {
+        "token": "vehiclemod_cmn_stwheel_retro_11",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_stwheel_retro_11",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x03f9ede1": [
+      {
+        "token": "blazer4_fairing_r_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x05381cfe": [
+      {
+        "token": "tyre_muscle_002",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x06785ccf": [
+      {
+        "token": "rim_offroad_008",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x06ea722c": [
+      {
+        "token": "cypher_splitter_histr_20",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x070bbb7d": [
+      {
+        "token": "sovereign107_sissybar_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0750ac6a": [
+      {
+        "token": "banshee_roof_stock",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x07725957": [
+      {
+        "token": "rim_highend_022",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x07b97d1c": [
+      {
+        "token": "walton_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x07c0b9a3": [
+      {
+        "token": "rim_race_004",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x080175b2": [
+      {
+        "token": "rim_uni_steel_004",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0812f9a8": [
+      {
+        "token": "rim_truck_011",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x08eee0a0": [
+      {
+        "token": "rim_offroad_011",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x08f5754b": [
+      {
+        "token": "forklift_bodyshell_worn_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x090a2f6e": [
+      {
+        "token": "towing_front_histr_02e",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0a5f577b": [
+      {
+        "token": "rim_uni_10_sports_006",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0a682baf": [
+      {
+        "token": "cmn_aerial_lr_03",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0a92fe95": [
+      {
+        "token": "cmn_stwheel_mu_03",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0a9fa698": [
+      {
+        "token": "cmn_seat_rf_hiend_03",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0afb2b3c": [
+      {
+        "token": "rim_motorbike_bicycle_002",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0ba86ec4": [
+      {
+        "token": "rim_uni_10_suv_008",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0beeaeb9": [
+      {
+        "token": "rim_muscle_036",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0c7cdd23": [
+      {
+        "token": "manchez_seat_dside_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0c7ed785": [
+      {
+        "token": "weaponkit_revolver_long_001",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      },
+      {
+        "token": "weaponkit_revolver_long_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x0cd54998": [
+      {
+        "token": "rim_race_032",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0ce89081": [
+      {
+        "token": "seacab_outboard",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0d40512e": [
+      {
+        "token": "cmn_stwheel_donk_05",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0d44687e": [
+      {
+        "token": "crawler_lights_roof_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0eb5734d": [
+      {
+        "token": "rim_offroad_031",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0ec11c84": [
+      {
+        "token": "banshee_spoiler_histr_33",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0ef5e3db": [
+      {
+        "token": "caliper_4pot_002",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0f2ef478": [
+      {
+        "token": "transgressor_spoiler_mu_01",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0f3f9658": [
+      {
+        "token": "hustler_intakes_hrmu_vstack_x8_10c",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0f84e6d4": [
+      {
+        "token": "rim_highend_003",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0fd65805": [
+      {
+        "token": "rim_motorbike_tricycle_001",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x0ffc19cd": [
+      {
+        "token": "gauntlet5_dmg_mod_bumper_f_002",
+        "game_label": "",
+        "source": "data/community/hashes_0.tsv"
+      }
+    ],
+    "0x109fbcb6": [
+      {
+        "token": "zombieb_forks_chopbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x10abd198": [
+      {
+        "token": "bulldozer_cylinder_left_worn_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x113af486": [
+      {
+        "token": "rim_hotrod_008",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x11541eb6": [
+      {
+        "token": "cmn_aerial_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x11991277": [
+      {
+        "token": "schafters_splitter_histr_20",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x11b61978": [
+      {
+        "token": "elegy_exhaust_histr_35",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x11e5c366": [
+      {
+        "token": "bison900_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x12a6fdad": [
+      {
+        "token": "rim_uni_10_suv_013",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x12a9f01c": [
+      {
+        "token": "sovereign107_sumpguard_allbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x12b3c1eb": [
+      {
+        "token": "rim_motorbike_sports_002",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x12da88c9": [
+      {
+        "token": "rim_hotrod_015",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x132a35ca": [
+      {
+        "token": "walton_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x134842d3": [
+      {
+        "token": "cliffhanger_forks_offrbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x13508249": [
+      {
+        "token": "sovereign107_mudguard_f_allbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x13533c2a": [
+      {
+        "token": "rim_muscle_023",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1375007c": [
+      {
+        "token": "carbonrs_fairing_r_sprtbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x13aa41ed": [
+      {
+        "token": "tyre_bicycle_bmx_001",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x13cdd65c": [
+      {
+        "token": "vehiclemod_cmn_plaque_lr_10",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_plaque_lr_10",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x13eab9b9": [
+      {
+        "token": "sanchez_mudguard_f_offrbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x13ff5f57": [
+      {
+        "token": "towtruck_dmg_bonnet_02_duct_tape1",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x143472db": [
+      {
+        "token": "rim_highend_021",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x14d06071": [
+      {
+        "token": "tyre_offroad_001",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x14d0f57d": [
+      {
+        "token": "weaponkit_shotgun_semiauto_short_001",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_semiauto_short_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x1520a372": [
+      {
+        "token": "avarus_sumpguard_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x15323270": [
+      {
+        "token": "kamacho_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x155a22a0": [
+      {
+        "token": "ruiner_induction_hrmu_blower_04a",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x15cbe8f3": [
+      {
+        "token": "yosemite_towbar_offr_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x162b6cd6": [
+      {
+        "token": "rim_donk_022",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x168c3d09": [
+      {
+        "token": "tyre_drag_001",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1747f0c8": [
+      {
+        "token": "crane_bodyshell2_rusty_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1772f0fc": [
+      {
+        "token": "baller2_spoiler_02",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1793424d": [
+      {
+        "token": "rim_uni_70_sports_003",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x17e62af3": [
+      {
+        "token": "rim_motorbike_street_003",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x183e3cff": [
+      {
+        "token": "brakedisc_race_003",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x184f4d20": [
+      {
+        "token": "zombieb_mudguard_r_chopbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1862421d": [
+      {
+        "token": "cmn_seat_rf_hiend_02",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x18a487a1": [
+      {
+        "token": "vamos_bumr_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x18a4fbc0": [
+      {
+        "token": "rim_highend_027",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x18ae793f": [
+      {
+        "token": "vitello_exhaust_histr_32",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x18b946b8": [
+      {
+        "token": "rim_motorbike_bicycle_001",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x18c4f848": [
+      {
+        "token": "tyre_tractor_001",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x18ed8d7c": [
+      {
+        "token": "avarus_forks_chopbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1974cac1": [
+      {
+        "token": "rim_muscle_007",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1979189d": [
+      {
+        "token": "rim_uni_steel_002",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x199db00a": [
+      {
+        "token": "kamacho_bumf_offr_18",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x19ec403a": [
+      {
+        "token": "freightcar_worn_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1a48ac95": [
+      {
+        "token": "crawler_tb_acc_offr_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1a6d8bec": [
+      {
+        "token": "cmn_seat_rf_street_02",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1a6eab32": [
+      {
+        "token": "schafters_splitter_histr_01",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1ad78475": [
+      {
+        "token": "rim_offroad_010",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1af0c0ec": [
+      {
+        "token": "rim_lowrider_017",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1b1ce67a": [
+      {
+        "token": "buzzard_pol_seat1",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1b50f723": [
+      {
+        "token": "slamvan_exhaust_mu_11",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1b5ef929": [
+      {
+        "token": "stanierg2_dmg_bonnet_04",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1b63bac2": [
+      {
+        "token": "dibnah_roof_tower",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1b7ef711": [
+      {
+        "token": "s11_w18_001_slod_children",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1bca6488": [
+      {
+        "token": "marshall_tb_acc_offr_12",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1be1aee0": [
+      {
+        "token": "vamos_intakes_hrmu_filter_02",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1be4bc23": [
+      {
+        "token": "cmn_stwheel_hiend_14",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1c0855c8": [
+      {
+        "token": "elegy_bonnet_01",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1c2402be": [
+      {
+        "token": "rim_highend_020",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1c4c9000": [
+      {
+        "token": "rim_uni_10_suv_007",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1caf5f06": [
+      {
+        "token": "stallion_spoiler_mu_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1cdf8704": [
+      {
+        "token": "cmn_seat_rf_offr_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1d104d78": [
+      {
+        "token": "rim_muscle_044",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1d1bb939": [
+      {
+        "token": "banshee_spoiler_histr_32",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1d8396d4": [
+      {
+        "token": "burrito_int_acc_cabinet_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1db3548e": [
+      {
+        "token": "woodland_dmg_mod_wing_lf_002",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1df65bac": [
+      {
+        "token": "avarus_mudguard_r_allbk_10",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1e9ced27": [
+      {
+        "token": "rim_race_033",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1f28458e": [
+      {
+        "token": "rancher_dmg_mod_wing_lf_03",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1fdb0040": [
+      {
+        "token": "nightblade2_handlebars_stock",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x1fe30865": [
+      {
+        "token": "cmn_stwheel_offr_05",
+        "game_label": "",
+        "source": "data/community/hashes_1.tsv"
+      }
+    ],
+    "0x2090881b": [
+      {
+        "token": "rim_highend_035",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x20a3fbb4": [
+      {
+        "token": "blazer4_fairing_f_01",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x20e33e89": [
+      {
+        "token": "weaponkit_shotgun_double_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_double_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x20e68d26": [
+      {
+        "token": "hellion_roof_att_offr_med_mnt_09",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2137908e": [
+      {
+        "token": "cometretro_spoiler_02",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x215a2e7a": [
+      {
+        "token": "nightblade2_handlebars_tourbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x21e463bf": [
+      {
+        "token": "reclaimer_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x21fc7826": [
+      {
+        "token": "rim_motorbike_custom_003",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x21fe0e7a": [
+      {
+        "token": "rim_uni_80_classic_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x22461407": [
+      {
+        "token": "futo_dmg_mod_bonnet_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x227a98bf": [
+      {
+        "token": "bulldozer_cylinder_right_worn_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x22b49bd0": [
+      {
+        "token": "weaponkit_smg_combatpdw_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      },
+      {
+        "token": "weaponkit_smg_combatpdw_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x23438d4d": [
+      {
+        "token": "rim_highend_033",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x23780bc1": [
+      {
+        "token": "stallion_exhaust_mu_18",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2378923f": [
+      {
+        "token": "vamos_dmg_mod_bonnet_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2387a82a": [
+      {
+        "token": "vehiclemod_cmn_stwheel_lr_10",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_stwheel_lr_10",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x23ea9b7a": [
+      {
+        "token": "vehiclemod_cmn_seats_retro_05",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_seats_retro_05",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x240bd7ee": [
+      {
+        "token": "coquette2_intakes_hrmu_filter_06",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x24164636": [
+      {
+        "token": "gauntlet4_intakes_mu_02a",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x24603746": [
+      {
+        "token": "yakuruna_sign_mesh_02",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x24bf0d0d": [
+      {
+        "token": "rim_donk_033",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x24c64f26": [
+      {
+        "token": "gauntlet4_exhaust_mu_13",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x24e74617": [
+      {
+        "token": "caracara4x4_exhaust_offr_06",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x259e2371": [
+      {
+        "token": "caracara4x4_bumf_offr_13",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x25a22ed2": [
+      {
+        "token": "weaponkit_heavy_combatmg_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      },
+      {
+        "token": "weaponkit_heavy_combatmg_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x25e39081": [
+      {
+        "token": "rim_highend_011",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x26505d8d": [
+      {
+        "token": "bulldozer_cylinder_left1_worn_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2687a934": [
+      {
+        "token": "bison900_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x268e24c5": [
+      {
+        "token": "dominatorclassic_spoiler_mu_11",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x26c10e01": [
+      {
+        "token": "rim_donk_023",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x27a292b2": [
+      {
+        "token": "carbonrs_forks_sprtbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x27c7ec6b": [
+      {
+        "token": "sugoi_diffuser_histr_25",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x27cf1f8f": [
+      {
+        "token": "toros_splitter_histr_28",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x27f701a2": [
+      {
+        "token": "rim_uni_10_alloy_020",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x27feff20": [
+      {
+        "token": "dominator9_induction_hrmu_blower_05a",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x28844abc": [
+      {
+        "token": "bobcatxl_dmg_mod_bumper_r_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x28aba80a": [
+      {
+        "token": "declasse500_bumr_00",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x28e9a81b": [
+      {
+        "token": "ganado_bumf_01",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x293bab0d": [
+      {
+        "token": "stallion_wheeliebar_mu_02",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x29603537": [
+      {
+        "token": "rim_uni_steel_013",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x297a987d": [
+      {
+        "token": "drafter_diffuser_histr_07",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2983cb05": [
+      {
+        "token": "cmn_stwheel_hiend_03",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x29fdbc25": [
+      {
+        "token": "picador_induction_hrmu_blower_01a",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2a545d32": [
+      {
+        "token": "rim_misc_003",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2a6a602e": [
+      {
+        "token": "zombieb_handlebars_stock",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2ab90bcf": [
+      {
+        "token": "vehiclemod_brakedisc_std_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      },
+      {
+        "token": "vehiclemod_brakedisc_std_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x2b352eff": [
+      {
+        "token": "manana_exhaust_mu_09",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2b7a81fb": [
+      {
+        "token": "italirsx_spoiler_histr_13",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2bb2262a": [
+      {
+        "token": "rim_offroad_013",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2bdd1f53": [
+      {
+        "token": "gauntlet5_dmg_mod_wing_rf_003",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2c178669": [
+      {
+        "token": "sovereign107_fuel_tank_allbk_05",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2c457512": [
+      {
+        "token": "rim_motorbike_sports_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2ca2f11d": [
+      {
+        "token": "rim_muscle_008",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2cf770cd": [
+      {
+        "token": "cmn_aerial_lr_02",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2d16f82b": [
+      {
+        "token": "cmn_siren_roofbar1_05",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2d297cb4": [
+      {
+        "token": "vamos_exhaust_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2d3e77e9": [
+      {
+        "token": "sugoi_bonnet_02",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2ee0ff64": [
+      {
+        "token": "blazer4_exhaust_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2ef6707a": [
+      {
+        "token": "tyre_muscle_001",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2f1168c3": [
+      {
+        "token": "crawler_dmg_mod_wing_rf_01",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2f341f76": [
+      {
+        "token": "rim_street_035",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x2ff3436e": [
+      {
+        "token": "vamos_frame_derby_01",
+        "game_label": "",
+        "source": "data/community/hashes_2.tsv"
+      }
+    ],
+    "0x304358ed": [
+      {
+        "token": "weaponspec_melee_baton_default",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3074256e": [
+      {
+        "token": "rim_highend_010",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x30f16515": [
+      {
+        "token": "rim_lowrider_044",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x31214bad": [
+      {
+        "token": "cmn_stwheel_mu_05",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x33a00291": [
+      {
+        "token": "weaponkit_shotgun_pumpaction_short_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_pumpaction_short_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x33a80698": [
+      {
+        "token": "vehiclemod_ganado_intakes_hrmu_filter_06",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      },
+      {
+        "token": "vehiclemod_ganado_intakes_hrmu_filter_06",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x33ab00cf": [
+      {
+        "token": "tyre_offroad2d_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x33bc8b03": [
+      {
+        "token": "tyre_motorbike_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x33ea6bcc": [
+      {
+        "token": "coquette2_dmg_mod_bumper_f_003",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x34334407": [
+      {
+        "token": "avarus_forks_chopbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x34ceb1bc": [
+      {
+        "token": "growler_exhaust_histr_39",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x352f858c": [
+      {
+        "token": "sandkingxt_skidplate_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3546f278": [
+      {
+        "token": "rim_lowrider_007",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x357c8afe": [
+      {
+        "token": "walton_frame_derby_01",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x35864086": [
+      {
+        "token": "tyre_bicycle_mountain_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x35bebd91": [
+      {
+        "token": "rim_hotrod_006",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x35d35381": [
+      {
+        "token": "crawler_bumr_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x35e945cf": [
+      {
+        "token": "cmn_stwheel_hr_07",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x361e88c0": [
+      {
+        "token": "rim_motorbike_sports_004",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x36478fea": [
+      {
+        "token": "penumbraff_spoiler_histr_18",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x364f8d37": [
+      {
+        "token": "rancher_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3668b49b": [
+      {
+        "token": "rim_highend_008",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x37997652": [
+      {
+        "token": "weaponkit_smg_machine_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      },
+      {
+        "token": "weaponkit_smg_machine_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x384f468c": [
+      {
+        "token": "rim_offroad_032",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x390e3180": [
+      {
+        "token": "walton_dmg_bonnet_01",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x39213148": [
+      {
+        "token": "n17_w03_112",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3a5157f8": [
+      {
+        "token": "cmn_seat_lf_retro_01",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3a9abcce": [
+      {
+        "token": "gauntlet5_dmg_mod_wing_rf_002",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3ae2cce2": [
+      {
+        "token": "caracara4x4_bumf_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3af564bf": [
+      {
+        "token": "bulldozer_bucket_worn_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3af737f7": [
+      {
+        "token": "deviant_spoiler_mu_04",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3b0d7141": [
+      {
+        "token": "rim_motorbike_street_002",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3c017410": [
+      {
+        "token": "cmn_aerial_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3ca840bd": [
+      {
+        "token": "weaponkit_pistol_service_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      },
+      {
+        "token": "weaponkit_pistol_service_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x3cb01137": [
+      {
+        "token": "rim_muscle_002",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3cb366d0": [
+      {
+        "token": "weaponkit_tool_flashlight_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      },
+      {
+        "token": "weaponkit_tool_flashlight_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x3cb8dbe4": [
+      {
+        "token": "rim_uni_steel_010",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3ce00ce2": [
+      {
+        "token": "rim_uni_70_sports_001",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3d8708aa": [
+      {
+        "token": "brakedisc_sport_003",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3db44ac4": [
+      {
+        "token": "rim_industrial_015",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3def9f33": [
+      {
+        "token": "WEAPONSPEC_MELEE_KNIFE_SWITCHBLADE",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3e53fa4d": [
+      {
+        "token": "cmn_seat_lf_race_04",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3e700e8a": [
+      {
+        "token": "walton_dmg_mod_wing_lf_003",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3ea93c11": [
+      {
+        "token": "cometretro_exhaust_histr_23",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x3f711d9f": [
+      {
+        "token": "cmn_intake_bk_01",
+        "game_label": "",
+        "source": "data/community/hashes_3.tsv"
+      }
+    ],
+    "0x40231da0": [
+      {
+        "token": "vitello_spoiler_histr_16",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x402e16a7": [
+      {
+        "token": "fcr_mudguard_f_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4046e992": [
+      {
+        "token": "tyre_drift_002",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x408f1c66": [
+      {
+        "token": "rim_uni_90_classic_003",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x409a1440": [
+      {
+        "token": "gauntlet5_int_cage_histr_09",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x40c9322c": [
+      {
+        "token": "zombieb_fuel_tank_chopbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x40e39df4": [
+      {
+        "token": "elegy_grill_01",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x41745377": [
+      {
+        "token": "crawler_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x41a0c44f": [
+      {
+        "token": "rim_street_033",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x41bdfa97": [
+      {
+        "token": "picador_intakes_hrmu_filter_02",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x41d13de3": [
+      {
+        "token": "digger_boom_tarnished_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x421e1400": [
+      {
+        "token": "tyre_quad_offroad_002",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4236593d": [
+      {
+        "token": "torlan_inboard",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x424fa036": [
+      {
+        "token": "zombieb_sprocket_allbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x42bd327a": [
+      {
+        "token": "sanchez_sumpguard_allbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4372d163": [
+      {
+        "token": "rim_uni_80_classic_003",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x439f124c": [
+      {
+        "token": "rim_lowrider_011",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x43ac0995": [
+      {
+        "token": "vehiclemod_ganado_roof_att_retro_xsml_04",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      },
+      {
+        "token": "vehiclemod_ganado_roof_att_retro_xsml_04",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x43e54c9b": [
+      {
+        "token": "stallion_exhaust_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x445c4b77": [
+      {
+        "token": "lectro_sprocket_allbk_08",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4481265b": [
+      {
+        "token": "towing_front_histr_02a",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x449c6c4c": [
+      {
+        "token": "rim_hotrod_014",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x449c6f51": [
+      {
+        "token": "cmn_plaque_lr_08",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x44b3e022": [
+      {
+        "token": "WEAPONSPEC_MELEE_SPADE_01A",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      },
+      {
+        "token": "weaponspec_melee_spade_01a",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x450240aa": [
+      {
+        "token": "bison3800_bumf_offr_14",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x45acce15": [
+      {
+        "token": "rim_uni_10_sports_009",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x462edc05": [
+      {
+        "token": "coquette2_dmg_mod_bumper_r_001",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x464bd1ab": [
+      {
+        "token": "walton_bumf_derby_01",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4655972d": [
+      {
+        "token": "coquette4_splitter_histr_03",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4662c442": [
+      {
+        "token": "towing_histr_01a",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x46eea845": [
+      {
+        "token": "rim_uni_90_classic_010",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x46fc9892": [
+      {
+        "token": "rim_quad_003",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x475f9e99": [
+      {
+        "token": "coquette2_intakes_hrmu_filter_04",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x47d52c2d": [
+      {
+        "token": "rim_motorbike_sports_005",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x483cfb13": [
+      {
+        "token": "gauntlet5_dmg_mod_boot_001",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4848e8c6": [
+      {
+        "token": "caracara4x4_bumf_offr_15",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4857bd68": [
+      {
+        "token": "rim_race_041",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x48d1d303": [
+      {
+        "token": "rebel_tb_ext_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x48ec2d03": [
+      {
+        "token": "telehandler_misc_b_tarnished_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4a02a517": [
+      {
+        "token": "shifter_roof_utilityrack_02",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4a35c16b": [
+      {
+        "token": "sanchez_sumpguard_allbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4a4bd39d": [
+      {
+        "token": "n17_w03_111",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4aa83098": [
+      {
+        "token": "rim_uni_90_classic_002",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4aecc0c9": [
+      {
+        "token": "rim_uni_10_alloy_008",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4b1b298d": [
+      {
+        "token": "rim_muscle_045",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4b52b57c": [
+      {
+        "token": "rim_retro_022",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4b79ab6d": [
+      {
+        "token": "rim_uni_90_sports_005",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4b8259f1": [
+      {
+        "token": "vehiclemod_brakedisc_sport_002",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      },
+      {
+        "token": "vehiclemod_brakedisc_sport_002",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x4b9b6fb8": [
+      {
+        "token": "toros_splitter_histr_15",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4bca61cf": [
+      {
+        "token": "weaponkit_shotgun_combat_001",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_combat_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x4bd9d6ad": [
+      {
+        "token": "rim_street_012",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4c215f45": [
+      {
+        "token": "rim_donk_005",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4cb72e2f": [
+      {
+        "token": "schafters_bonnet_01",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4d54cafe": [
+      {
+        "token": "cliffhanger_mudguard_f_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4d5ca552": [
+      {
+        "token": "rim_quad_002",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4d83c9f2": [
+      {
+        "token": "rebel_tb_acc_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4d9578f7": [
+      {
+        "token": "schafters_spoiler_histr_28",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4dcb71dc": [
+      {
+        "token": "gauntlet4_spoiler_mu_07",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4ef1b5ba": [
+      {
+        "token": "rim_muscle_003",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4f1a00a6": [
+      {
+        "token": "rim_uni_steel_011",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4f6e626b": [
+      {
+        "token": "rim_donk_034",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4f7aed6b": [
+      {
+        "token": "cliffhanger_sprocket_allbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x4ff625fa": [
+      {
+        "token": "sugoi_spoiler_histr_08",
+        "game_label": "",
+        "source": "data/community/hashes_4.tsv"
+      }
+    ],
+    "0x50364680": [
+      {
+        "token": "cmn_siren_roof_round_03b_am_x1",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5057ef75": [
+      {
+        "token": "rim_offroad_015",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x50973278": [
+      {
+        "token": "sultan_exhaust_histr_33",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x52122fc6": [
+      {
+        "token": "buzzard_turret_2mod",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5228f8a9": [
+      {
+        "token": "rim_hotrod_024",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x52fb9fa2": [
+      {
+        "token": "alvinov1_forks_sprtbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5362d6e7": [
+      {
+        "token": "tempesta_spoiler_histr_19",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x53bbe9ae": [
+      {
+        "token": "bobcatxl_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x53c52828": [
+      {
+        "token": "vehiclemod_cmn_stwheel_retro_02",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_stwheel_retro_02",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x53f3d5b0": [
+      {
+        "token": "boxville_int_acc_deliveryshelving_02",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x54a18f63": [
+      {
+        "token": "cmn_plaque_lr_02",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x54cbdbdc": [
+      {
+        "token": "penumbraff_splitter_histr_28",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x550bc55f": [
+      {
+        "token": "rim_uni_90_classic_001",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x55345489": [
+      {
+        "token": "rim_race_003",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x554fe566": [
+      {
+        "token": "cmn_searchlight_heli_02",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x555baec9": [
+      {
+        "token": "rim_lowrider_038",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x55a654b0": [
+      {
+        "token": "tempesta_lights_bon_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x55b9424d": [
+      {
+        "token": "rim_muscle_035",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x561ed072": [
+      {
+        "token": "declasse500_sunshade",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x56544852": [
+      {
+        "token": "tyre_car_001",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x56609016": [
+      {
+        "token": "cmn_seat_lf_retro_03",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x568675d0": [
+      {
+        "token": "rim_uni_10_sports_014",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x56da48e9": [
+      {
+        "token": "tyre_truck_001",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x56e4bdb9": [
+      {
+        "token": "rim_uni_70_classic_001",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x57921779": [
+      {
+        "token": "rim_truck_009",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x579edf98": [
+      {
+        "token": "cliffhanger_mudguard_r_allbk_07",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x57acc582": [
+      {
+        "token": "slamvan_intakes_hrmu_filter_06",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x57c2c65f": [
+      {
+        "token": "cmn_aerial_lr_06",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x57c8ba4f": [
+      {
+        "token": "zombieb_mudguard_f_chopbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x580874cf": [
+      {
+        "token": "cypher_diffuser_histr_05",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x584398fb": [
+      {
+        "token": "cmn_seat_rf_race_03a",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x589ce4a2": [
+      {
+        "token": "rim_race_029",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x58a6daa2": [
+      {
+        "token": "WEAPONSPEC_PISTOL_POLYMER_AUTO",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      },
+      {
+        "token": "weaponspec_pistol_polymer_auto",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x59cd60a8": [
+      {
+        "token": "rim_uni_00_classic_008",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5a171741": [
+      {
+        "token": "rim_hotrod_012",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5a2effab": [
+      {
+        "token": "vamos_dmg_mod_bonnet_002",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5a72e633": [
+      {
+        "token": "cmn_stwheel_retro_03",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5b2c7552": [
+      {
+        "token": "rim_street_011",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5ba8be82": [
+      {
+        "token": "kamacho_towbar_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5c054401": [
+      {
+        "token": "manchez_handlebars_offrbk_05",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5c7b1989": [
+      {
+        "token": "weaponkit_autorifle_special_001",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      },
+      {
+        "token": "weaponkit_autorifle_special_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x5d426574": [
+      {
+        "token": "rim_uni_10_alloy_007",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5d55a055": [
+      {
+        "token": "rim_uni_steel_007",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5d80474e": [
+      {
+        "token": "sovereign107_handlebars_tourbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5d886816": [
+      {
+        "token": "rim_uni_00_classic_007",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5d95d924": [
+      {
+        "token": "cmn_siren_roofbar1_01",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5dedcfee": [
+      {
+        "token": "sfb1000_fuel_tank_allbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5e00ca6b": [
+      {
+        "token": "mobilityscooter_armrest",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5e143c0a": [
+      {
+        "token": "sandking_4Dr_bullbar_offr_01b",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      },
+      {
+        "token": "sandking_4dr_bullbar_offr_01b",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5e306571": [
+      {
+        "token": "woodland_dmg_mod_bumper_f_003",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5e3316e5": [
+      {
+        "token": "weaponkit_shotgun_pumpaction_001",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_pumpaction_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x5e59b4ac": [
+      {
+        "token": "cmn_stwheel_hiend_09",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5e5d7857": [
+      {
+        "token": "dubsta_dre_hood",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5e93c180": [
+      {
+        "token": "cmn_stwheel_hiend_11",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5eab9210": [
+      {
+        "token": "rim_offroad_045",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5f178d8a": [
+      {
+        "token": "rim_industrial_017",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x5fb6099e": [
+      {
+        "token": "crawler_exhaust_offr_12",
+        "game_label": "",
+        "source": "data/community/hashes_5.tsv"
+      }
+    ],
+    "0x60199928": [
+      {
+        "token": "cmn_siren_roofbar1_02_tinted_rb",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x60989845": [
+      {
+        "token": "cmn_seat_rf_street_05",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x610c2454": [
+      {
+        "token": "ruiner_splitter_01",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x615dd057": [
+      {
+        "token": "brakedisc_sport_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x624f38ae": [
+      {
+        "token": "cmn_seat_rf_race_04a",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6264c1df": [
+      {
+        "token": "weaponkit_shotgun_double_short_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_double_short_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x629d7303": [
+      {
+        "token": "boxville_int_acc_deliveryshelving_01",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x62e58e92": [
+      {
+        "token": "rim_uni_10_sports_019",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x62e72bee": [
+      {
+        "token": "cmn_plaque_lr_03",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6360ac79": [
+      {
+        "token": "dubsta_bonnet_01",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6367b3dd": [
+      {
+        "token": "kamacho_tb_acc_offr_05",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x63c6e0a8": [
+      {
+        "token": "rim_muscle_010",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x63f59c43": [
+      {
+        "token": "tyre_motorbike_american_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x658ab78c": [
+      {
+        "token": "declasse500_spoiler_mu_15",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x65930fdf": [
+      {
+        "token": "rim_highend_014",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x65a05d9f": [
+      {
+        "token": "cmn_seat_lf_hiend_04",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x65cd5ef1": [
+      {
+        "token": "rim_muscle_043",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x66017d3f": [
+      {
+        "token": "lectro_fairing_r_sprtbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x660562e4": [
+      {
+        "token": "cmn_aerial_lr_05",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6638ee13": [
+      {
+        "token": "blazer4_exhaust_allbk_07",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x66522416": [
+      {
+        "token": "sovereign107_forks_tourbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x665879bc": [
+      {
+        "token": "elegy_diffuser_histr_24",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x66a19d20": [
+      {
+        "token": "rim_offroad_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x66c2eb62": [
+      {
+        "token": "toros_exhaust_histr_23",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x670c80fc": [
+      {
+        "token": "rim_uni_10_alloy_016",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x673fe88a": [
+      {
+        "token": "weaponspec_melee_golfclub_default",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6767885f": [
+      {
+        "token": "bobcatxl_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x67840e0d": [
+      {
+        "token": "n17_w03_110",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x67ee009e": [
+      {
+        "token": "walton_exhaust_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6837a7d1": [
+      {
+        "token": "rim_uni_10_suv_004",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x686e59f5": [
+      {
+        "token": "sultan_spoiler_histr_08",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x68af8b9c": [
+      {
+        "token": "picador_exhaust_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x696c69b3": [
+      {
+        "token": "rim_muscle_034",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x69b486bf": [
+      {
+        "token": "cmn_seat_lf_offr_03",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6a72f6ac": [
+      {
+        "token": "zombieb_exhaust_chopbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6abd5811": [
+      {
+        "token": "tyre_quad_american_002",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6ad87121": [
+      {
+        "token": "picador_spoiler_mu_13",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6b9bce77": [
+      {
+        "token": "manana_intakes_hrmu_filter_03",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6b9f99fb": [
+      {
+        "token": "weaponkit_autorifle_battle_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      },
+      {
+        "token": "weaponkit_autorifle_battle_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x6ba56f58": [
+      {
+        "token": "bobcatxl_bullbar_offr_01b",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6c998204": [
+      {
+        "token": "futo_dmg_mod_bumper_r_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6ce00e8d": [
+      {
+        "token": "sandkingxt_bullbar_offr_01a",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6d37131e": [
+      {
+        "token": "tyre_bicycle_fat_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6db88989": [
+      {
+        "token": "ruiner_spoiler_01",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6de68755": [
+      {
+        "token": "grouse_bumr_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6e1dfe0f": [
+      {
+        "token": "rim_motorbike_offroad_001",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6e47efb1": [
+      {
+        "token": "rim_uni_70_sports_002",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6e6395a7": [
+      {
+        "token": "sugoi_splitter_histr_21",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6ecab4a9": [
+      {
+        "token": "cmn_seat_rf_street_04",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x6f06d3b5": [
+      {
+        "token": "airtug_bodyshell_tarnished_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_6.tsv"
+      }
+    ],
+    "0x70504742": [
+      {
+        "token": "sanchez_fuel_tank_offrbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7126300c": [
+      {
+        "token": "zombieb_handlebars_chopbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7142e398": [
+      {
+        "token": "bison4_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x717935d1": [
+      {
+        "token": "avarus_sumpguard_chopbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x71e13287": [
+      {
+        "token": "rim_offroad_014",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7204a4bb": [
+      {
+        "token": "rim_donk_025",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x729e03c0": [
+      {
+        "token": "cmn_intake_bk_05",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x72e379eb": [
+      {
+        "token": "sugoi_int_cage_histr_09",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x73160071": [
+      {
+        "token": "crawler_roof_att_retro_xsml_mnt_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7334ba7d": [
+      {
+        "token": "weaponkit_tacrifle_hunting_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      },
+      {
+        "token": "weaponkit_tacrifle_hunting_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x73c57f61": [
+      {
+        "token": "rim_muscle_005",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x73c69f03": [
+      {
+        "token": "cmn_seat_rf_race_03",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x745a3a9b": [
+      {
+        "token": "slamvan_bumf_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x74890579": [
+      {
+        "token": "weaponkit_autorifle_assault_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      },
+      {
+        "token": "weaponkit_autorifle_assault_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x74903bd8": [
+      {
+        "token": "dominator7_spoiler_03",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x74efd00e": [
+      {
+        "token": "bison3800_bullbar_offr_01a",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x74fcaeb2": [
+      {
+        "token": "rim_highend_015",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x752077dc": [
+      {
+        "token": "brakedisc_sport_002",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7545331c": [
+      {
+        "token": "cmn_stwheel_offr_07",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x754aeeee": [
+      {
+        "token": "cmn_stwheel_hiend_12",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x75c8891d": [
+      {
+        "token": "weaponkit_smg_tactical_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      },
+      {
+        "token": "weaponkit_smg_tactical_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x76726415": [
+      {
+        "token": "sultan_roof_scoop_histr_11",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x76df447c": [
+      {
+        "token": "declasse500_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x76e7ff47": [
+      {
+        "token": "esskey_forks_allbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x77114498": [
+      {
+        "token": "bison1800_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x77745815": [
+      {
+        "token": "cmn_siren_roof_round_02a_am_x2",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x77893c02": [
+      {
+        "token": "rebel_bumr_offr_08",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x77aff314": [
+      {
+        "token": "hellion_bullbar_offr_01a",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x77b72e5f": [
+      {
+        "token": "rim_street_017",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x77f2209e": [
+      {
+        "token": "akane_roof_att_histr_mnt_06",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x783b73a8": [
+      {
+        "token": "rim_lowrider_045",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x786b0099": [
+      {
+        "token": "tyre_quad_offroad_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x79b4e884": [
+      {
+        "token": "hermes_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x79da860f": [
+      {
+        "token": "cmn_seat_lf_hiend_03",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x79e4159b": [
+      {
+        "token": "rim_motorbike_offroad_002",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7a25079c": [
+      {
+        "token": "rim_muscle_041",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7a3b0fbd": [
+      {
+        "token": "rim_uni_90_classic_004",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7a98ebe1": [
+      {
+        "token": "slamvan_spoiler_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7b0b69c1": [
+      {
+        "token": "weaponkit_autorifle_assault_short_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      },
+      {
+        "token": "weaponkit_autorifle_assault_short_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x7b2e0333": [
+      {
+        "token": "emerus_int_cage_histr_03",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7bae124e": [
+      {
+        "token": "infernus2_splitter_histr_02",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7c8609d1": [
+      {
+        "token": "cliffhanger_handlebars_offrbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7c8d614c": [
+      {
+        "token": "bulldozer_cylinder_right1_worn_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7cbc35a1": [
+      {
+        "token": "weaponkit_smg_compact_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      },
+      {
+        "token": "weaponkit_smg_compact_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x7cd1d75f": [
+      {
+        "token": "lurepredator_outboard_03",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7d2c4648": [
+      {
+        "token": "weaponkit_smg_compact_short_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      },
+      {
+        "token": "weaponkit_smg_compact_short_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x7ddb40fe": [
+      {
+        "token": "weaponkit_revolver_civilian_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      },
+      {
+        "token": "weaponkit_revolver_civilian_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x7de08f84": [
+      {
+        "token": "stanierg2_dmg_bumper_r_05",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7e0a028f": [
+      {
+        "token": "dominator7_exhaust_mu_12",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7e8bbacc": [
+      {
+        "token": "gauntlet5_exhaust_mu_11",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7edd9473": [
+      {
+        "token": "tyre_rally_001",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7edeed60": [
+      {
+        "token": "n02_w04_placement_instances_22",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7ef82472": [
+      {
+        "token": "stallion_spoiler_mu_19",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7f17becb": [
+      {
+        "token": "fcr_seat_dside_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7f2b92ac": [
+      {
+        "token": "sandkingxt_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7f38df18": [
+      {
+        "token": "avarus_handlebars_chopbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x7f41ac85": [
+      {
+        "token": "cmn_stwheel_lr_12",
+        "game_label": "",
+        "source": "data/community/hashes_7.tsv"
+      }
+    ],
+    "0x80862cf0": [
+      {
+        "token": "sandkingxt_tb_acc_offr_05",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x808a7d83": [
+      {
+        "token": "growler_splitter_histr_23",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x80a91a06": [
+      {
+        "token": "elegy_roof_spoiler_histr_01",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x80e9d7f2": [
+      {
+        "token": "rim_metrotrain_001",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x81431e5a": [
+      {
+        "token": "moocher_centerconsole_mod",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x814a18ba": [
+      {
+        "token": "sanchez_handlebars_offrbk_05",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x824bd181": [
+      {
+        "token": "penumbraff_diffuser_histr_25",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x827e6729": [
+      {
+        "token": "shasa_inboard",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x82c5d450": [
+      {
+        "token": "rim_offroad_017",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x82c9316a": [
+      {
+        "token": "schafters_diffuser_histr_09",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x82cb4567": [
+      {
+        "token": "rim_street_025",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8322c242": [
+      {
+        "token": "rim_uni_80_sports_001",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x83b13570": [
+      {
+        "token": "cmn_stwheel_lr_10",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x83dc4aa8": [
+      {
+        "token": "vehiclemod_brakedisc_sport_001",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      },
+      {
+        "token": "vehiclemod_brakedisc_sport_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x847023ef": [
+      {
+        "token": "manchez_fairing_r_offrbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x847eabeb": [
+      {
+        "token": "EXL1_CMAU",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x84b3e14e": [
+      {
+        "token": "towtruck_dmg_bumper_f_01",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x851ee07c": [
+      {
+        "token": "cometretro_int_cage_histr_09",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8569ed45": [
+      {
+        "token": "rim_uni_steel_012",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x859b862b": [
+      {
+        "token": "vehiclemod_cmn_bonnet_catch_02",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_bonnet_catch_02",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x86572dbd": [
+      {
+        "token": "coquette2_spoiler_mu_11",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x86c1c7a8": [
+      {
+        "token": "picador_exhaust_mu_11",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x86f0059d": [
+      {
+        "token": "dominator_induction_hrmu_blower_07a",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8813998f": [
+      {
+        "token": "chino_intakes_hrmu_filter_05",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8846e267": [
+      {
+        "token": "dump_bed_worn_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x88b0d6e8": [
+      {
+        "token": "penumbraff_exhaust_histr_35",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8926a49b": [
+      {
+        "token": "weaponkit_pistol_polymer_001",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      },
+      {
+        "token": "weaponkit_pistol_polymer_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x89a5741d": [
+      {
+        "token": "futo_exhaust_histr_11",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8a058334": [
+      {
+        "token": "rim_aerocover_motorbike_f_001",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8a0db19f": [
+      {
+        "token": "cmn_seat_lf_race_04a",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8a20641d": [
+      {
+        "token": "rim_offroad_003",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8a6fe176": [
+      {
+        "token": "elegy_boot_spoiler_histr_03",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8ac15bd0": [
+      {
+        "token": "trotter_rusty_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8b6c4b58": [
+      {
+        "token": "cliffhanger_headlightcase_allbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8b98efea": [
+      {
+        "token": "sovereign107_handlebars_stock",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8ccbed3f": [
+      {
+        "token": "vehiclemod_cmn_seats_retro_02",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_seats_retro_02",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x8ce00f40": [
+      {
+        "token": "bobcatxl_dmg_mod_bumper_f_001",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8cf029f3": [
+      {
+        "token": "marshall_bullbar_offr_01d",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8d2f4860": [
+      {
+        "token": "cmn_stwheel_lr_13",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8d6422b5": [
+      {
+        "token": "rim_lowrider_002",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8d7c31b0": [
+      {
+        "token": "tyre_rally_002",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8d8ad552": [
+      {
+        "token": "cmn_seat_lf_street_02",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8e1b6a8d": [
+      {
+        "token": "rim_industrial_007",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8e25f22c": [
+      {
+        "token": "rim_offroad_038",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8e41fae3": [
+      {
+        "token": "sungrazer_intakes_hrmu_filter_01",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8e878567": [
+      {
+        "token": "rim_truck_005",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8e9deacd": [
+      {
+        "token": "declasse500_exhaust_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8eadc7cd": [
+      {
+        "token": "comet7_spoiler_histr_27",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8ebeb58a": [
+      {
+        "token": "bobcatxl_bullbar_offr_01a",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8f02707c": [
+      {
+        "token": "bucket_mod",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8f161808": [
+      {
+        "token": "tyre_track_002",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x8f220cc9": [
+      {
+        "token": "stallion_dmg_mod_bumper_f_003",
+        "game_label": "",
+        "source": "data/community/hashes_8.tsv"
+      }
+    ],
+    "0x9032a136": [
+      {
+        "token": "rim_lowrider_025",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x90663b83": [
+      {
+        "token": "spritz_cargo_interior",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x90bd31f4": [
+      {
+        "token": "lectro_fuel_tank_sprtbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x90fb0835": [
+      {
+        "token": "hellion_lights_roof_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x911501a6": [
+      {
+        "token": "ganado_dmg_mod_bumper_f_003",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x91286c5e": [
+      {
+        "token": "fcr_handlebars_stndbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x91bdae35": [
+      {
+        "token": "blazer4_seat_dside_01",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x91d87b0a": [
+      {
+        "token": "telehandler_forks_mesh_tarnished_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x92076627": [
+      {
+        "token": "rim_street_040",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x927426e9": [
+      {
+        "token": "growler_spoiler_histr_13",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x92cb5879": [
+      {
+        "token": "rim_uni_10_alloy_010",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x92debaa7": [
+      {
+        "token": "squalo_inboard",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x92f7c536": [
+      {
+        "token": "vehiclemod_ganado_intakes_hrmu_filter_04",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      },
+      {
+        "token": "vehiclemod_ganado_intakes_hrmu_filter_04",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x93184c07": [
+      {
+        "token": "tyre_race_001",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x93497df4": [
+      {
+        "token": "rim_uni_10_suv_006",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9349e448": [
+      {
+        "token": "gauntlet5_exhaust_mu_12",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9357eb68": [
+      {
+        "token": "rim_highend_013",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x937b2012": [
+      {
+        "token": "walton_bumr_offr_06",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x93e49562": [
+      {
+        "token": "caliper_6pot_002",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x93f0ecce": [
+      {
+        "token": "cmn_seat_rf_muhr_03",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9427362f": [
+      {
+        "token": "declasse500_bumf_01",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x942c10db": [
+      {
+        "token": "alvinov1_fuel_tank_allbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x945b9e08": [
+      {
+        "token": "lectro_exhaust_allbk_06",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x946ec7ac": [
+      {
+        "token": "grouse_exhaust_histr_14",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9480788b": [
+      {
+        "token": "picador_splitter_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x94832ccc": [
+      {
+        "token": "rancher_exhaust_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x94da0394": [
+      {
+        "token": "sultan_bonnet_03",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x959abea0": [
+      {
+        "token": "emerus_roof_scoop_histr_06",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x96080999": [
+      {
+        "token": "stallion_dmg_mod_wing_rf_002",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x960ff4e2": [
+      {
+        "token": "rim_uni_10_sports_011",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9620fe54": [
+      {
+        "token": "rim_hotrod_001",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9639caf7": [
+      {
+        "token": "cmn_intake_bk_03",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x969bfbfc": [
+      {
+        "token": "rim_offroad_016",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x96c1125f": [
+      {
+        "token": "telehandler_chassis_tarnished_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x979e28ce": [
+      {
+        "token": "rebel_exhaust_offr_10",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x97afa641": [
+      {
+        "token": "flatdeck_mast",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x97e1a29b": [
+      {
+        "token": "dump_bodyshell_worn_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x98499a00": [
+      {
+        "token": "cmn_stwheel_mu_04",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x98b7d649": [
+      {
+        "token": "sandking_4Dr_towbar_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      },
+      {
+        "token": "sandking_4dr_towbar_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x98b83c7d": [
+      {
+        "token": "rim_lowrider_015",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x99278184": [
+      {
+        "token": "walton_dmg_mod_wing_rf_002",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x99430695": [
+      {
+        "token": "yosemite_bumr_00",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9981b5a1": [
+      {
+        "token": "dump_door_worn_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x99b2b52e": [
+      {
+        "token": "weaponkit_sports_fishingrod_001",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      },
+      {
+        "token": "weaponkit_sports_fishingrod_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0x99efa6cc": [
+      {
+        "token": "tyre_lowrider_001",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9a2e849c": [
+      {
+        "token": "yakuruna_inboard",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9a3ef378": [
+      {
+        "token": "emperor_intakes_hrmu_filter_04",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9a4ba04f": [
+      {
+        "token": "crawler_tb_ext_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9aa83fe8": [
+      {
+        "token": "rim_quad_001",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9acea05a": [
+      {
+        "token": "sovereign107_windshield_tourbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9ad89657": [
+      {
+        "token": "avarus_handlebars_chopbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9ae804f9": [
+      {
+        "token": "alvinov1_sprocket_allbk_08",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9af2cf26": [
+      {
+        "token": "rim_motorbike_classic_001",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9af48061": [
+      {
+        "token": "rim_highend_025",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9b17f47c": [
+      {
+        "token": "manchez_mudguard_f_allbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9b80e873": [
+      {
+        "token": "yakuruna_antenna_tower",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9b865b6f": [
+      {
+        "token": "tempesta_int_cage_histr_03",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9ba9e772": [
+      {
+        "token": "gauntlet5_spoiler_mu_03",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9be721c3": [
+      {
+        "token": "ganado_exhaust_mu_08",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9be91eff": [
+      {
+        "token": "sultan_int_cage_histr_09",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9c17a19c": [
+      {
+        "token": "cmn_stwheel_mu_01",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9c64d5c5": [
+      {
+        "token": "zombieb_sumpguard_allbk_06",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9ca8289f": [
+      {
+        "token": "emerus_splitter_histr_04",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9cba682a": [
+      {
+        "token": "FREE_MEMORY_FOR_HIGH_QUALITY_PHOTO",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9d156c90": [
+      {
+        "token": "coquette2_exhaust_mu_19",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9d4708d8": [
+      {
+        "token": "rim_industrial_008",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9dd9f782": [
+      {
+        "token": "coastguard_outboard",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9e118aeb": [
+      {
+        "token": "rim_offroad_018",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9e341358": [
+      {
+        "token": "rim_offroad_027",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9e902578": [
+      {
+        "token": "rim_truck_008",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9ea8773e": [
+      {
+        "token": "double_seat_dside_01",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9ebc0714": [
+      {
+        "token": "tankercar_worn_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9ef04b6f": [
+      {
+        "token": "elegy_spoiler_histr_18",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9f838535": [
+      {
+        "token": "cliffhanger_fuel_tank_allbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0x9fdfdd32": [
+      {
+        "token": "tyre_motorbike_offroad_001",
+        "game_label": "",
+        "source": "data/community/hashes_9.tsv"
+      }
+    ],
+    "0xa002985e": [
+      {
+        "token": "rim_uni_10_suv_012",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa05b2955": [
+      {
+        "token": "alvinov1_windshield_02",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa06a8393": [
+      {
+        "token": "rim_uni_10_sports_004",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa07d2b90": [
+      {
+        "token": "jugular_diffuser_histr_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa07edfea": [
+      {
+        "token": "lectro_mudguard_r_sprtbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa1f4735b": [
+      {
+        "token": "elegy_diffuser_histr_04",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa286d3ba": [
+      {
+        "token": "weaponkit_revolver_compact_001",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      },
+      {
+        "token": "weaponkit_revolver_compact_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xa2d7dca9": [
+      {
+        "token": "rim_muscle_030",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa3689cb5": [
+      {
+        "token": "rim_offroad_034",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa394f461": [
+      {
+        "token": "feroci_spoiler_02",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa3bc348e": [
+      {
+        "token": "alvinov1_exhaust_allbk_06",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa4438c14": [
+      {
+        "token": "rim_donk_032",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa5d38850": [
+      {
+        "token": "cretacean_mast",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa5e2658c": [
+      {
+        "token": "towing_front_histr_01a",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa63b2675": [
+      {
+        "token": "cmn_stwheel_hr_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa689ca2c": [
+      {
+        "token": "cmn_siren_roof_round_03a_am_x1",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa6c9fa98": [
+      {
+        "token": "rim_uni_00_classic_003",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa6de13a3": [
+      {
+        "token": "rim_uni_00_sports_001",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa6f0d27f": [
+      {
+        "token": "digger_cylinderboom_tarnished_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa70104d4": [
+      {
+        "token": "tyre_offroad_002",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa740bafe": [
+      {
+        "token": "crane_bodyshell_rusty_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa7cdeb31": [
+      {
+        "token": "zombieb_sprocket_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa820629a": [
+      {
+        "token": "cmn_seat_lf_hiend_02",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa8723cb1": [
+      {
+        "token": "mallard_crop_sprayer",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa89b9674": [
+      {
+        "token": "zorrusso_splitter_histr_21",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xa9c281e3": [
+      {
+        "token": "freight_rusty_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaa6a1d8c": [
+      {
+        "token": "esskey_mudguard_f_allbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaac87f5e": [
+      {
+        "token": "cmn_stwheel_lr_09",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaac94fcf": [
+      {
+        "token": "caracara4x4_skidplate_offr_12",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xab0fd233": [
+      {
+        "token": "cmn_aerial_offr_05",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xab340a5d": [
+      {
+        "token": "dominator7_splitter_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xab7f80c0": [
+      {
+        "token": "cmn_stwheel_lr_02",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xab9318cf": [
+      {
+        "token": "rim_donk_011",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xab9f255d": [
+      {
+        "token": "towing_histr_05e",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaba2f331": [
+      {
+        "token": "tempesta_splitter_histr_28",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xabafccff": [
+      {
+        "token": "brakedisc_std_001",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xabf69255": [
+      {
+        "token": "rim_highend_042",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xabfa0806": [
+      {
+        "token": "gauntlet5_spoiler_mu_04",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xac21e5b5": [
+      {
+        "token": "bison3800_skidplate_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xac967246": [
+      {
+        "token": "rim_muscle_014",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaca2c19d": [
+      {
+        "token": "rim_truck_007",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaca2dedb": [
+      {
+        "token": "sandking_4Dr_lights_roof_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      },
+      {
+        "token": "sandking_4dr_lights_roof_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xacbffaee": [
+      {
+        "token": "devanity_bumf_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xad063b99": [
+      {
+        "token": "vehiclemod_tulip_roof_vinyl",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      },
+      {
+        "token": "vehiclemod_tulip_roof_vinyl",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xad1d2a1a": [
+      {
+        "token": "rim_offroad_005",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xad43cd58": [
+      {
+        "token": "tyre_lowrider_002",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xad78e3e0": [
+      {
+        "token": "rim_serv911_03",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xadabef00": [
+      {
+        "token": "benson_dmg_bumper_f_02",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xae2132c8": [
+      {
+        "token": "cmn_seat_rf_retro_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xae242c65": [
+      {
+        "token": "cypher_spoiler_histr_33",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xae79a167": [
+      {
+        "token": "caliper_2pot_stock",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaeccd354": [
+      {
+        "token": "montagnepu_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaeeeb53e": [
+      {
+        "token": "rim_uni_10_suv_001",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaf161112": [
+      {
+        "token": "rim_uni_10_alloy_012",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaf23a312": [
+      {
+        "token": "feroci_splitter_histr_32",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaf6f9e0d": [
+      {
+        "token": "bulldozer_engine_worn_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xaf707013": [
+      {
+        "token": "cmn_aerial_01",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xafb08a4f": [
+      {
+        "token": "rim_uni_10_alloy_001",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      }
+    ],
+    "0xafc4ab95": [
+      {
+        "token": "weaponkit_shotgun_semiauto_001",
+        "game_label": "",
+        "source": "data/community/hashes_a.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_semiauto_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xb0bbc720": [
+      {
+        "token": "rim_uni_steel_008",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb0fd18a5": [
+      {
+        "token": "cmn_stwheel_donk_07",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb1104b50": [
+      {
+        "token": "cmn_siren_roof_round_02a_am_x1",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb132d49b": [
+      {
+        "token": "zorrusso_spoiler_histr_16",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb181af22": [
+      {
+        "token": "ganado_splitter_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb1c5ccf8": [
+      {
+        "token": "cmn_stwheel_mu_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb1cbb8fb": [
+      {
+        "token": "contender_lights_roof_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb1ed5e8d": [
+      {
+        "token": "rebel_tb_acc_offr_02a",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb20f551e": [
+      {
+        "token": "weaponkit_pistol_tactical_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      },
+      {
+        "token": "weaponkit_pistol_tactical_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xb212fd12": [
+      {
+        "token": "alvinov1_mudguard_r_allbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb2144570": [
+      {
+        "token": "tyre_dump_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb243e129": [
+      {
+        "token": "penumbraff_bonnet_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb28fba01": [
+      {
+        "token": "rim_industrial_020",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb2a8a80f": [
+      {
+        "token": "rim_uni_10_sports_003",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb30b59af": [
+      {
+        "token": "carbonrs_seat_dside_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb3445731": [
+      {
+        "token": "tyre_bicycle_road_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb3bf27ce": [
+      {
+        "token": "cypher_spoiler_histr_18",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb3d79ead": [
+      {
+        "token": "contender_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb3fe62f0": [
+      {
+        "token": "vehiclemod_cmn_bonnet_catch_03",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      },
+      {
+        "token": "vehiclemod_cmn_bonnet_catch_03",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xb4100851": [
+      {
+        "token": "rim_retro_012",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb4182934": [
+      {
+        "token": "rim_street_031",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb441298b": [
+      {
+        "token": "double_fairing_r_sprtbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb470c2e0": [
+      {
+        "token": "cmn_stwheel_hr_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb4728725": [
+      {
+        "token": "weaponkit_pistol_civilian_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      },
+      {
+        "token": "weaponkit_pistol_civilian_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xb49a1118": [
+      {
+        "token": "avarus_handlebars_stock",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb4cbc052": [
+      {
+        "token": "manchez_forks_offrbk_07",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb51766a5": [
+      {
+        "token": "caracara4x4_exhaust_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb5704d02": [
+      {
+        "token": "weaponkit_tacrifle_carbine_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      },
+      {
+        "token": "weaponkit_tacrifle_carbine_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xb5eeb338": [
+      {
+        "token": "yougaxl_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb6b46557": [
+      {
+        "token": "caddy_rear_footboard",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb71bfaff": [
+      {
+        "token": "phantom3_dmg_grill_03",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb77dc794": [
+      {
+        "token": "elegy_splitter_histr_24",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb780f63c": [
+      {
+        "token": "bison3800_towbar_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb7b47d9b": [
+      {
+        "token": "carbonrs_sprocket_allbk_11",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb7dea7b7": [
+      {
+        "token": "caracara4x4_roof_att_offr_sml_mnt_09",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb7ec0dd7": [
+      {
+        "token": "cmn_siren_roofbar1_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb863ed19": [
+      {
+        "token": "bogan_spoiler_histr_39",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb8b13d07": [
+      {
+        "token": "blista2_spoiler_histr_20",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb9266185": [
+      {
+        "token": "walton_roof_att_retro_xsml_04",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb95297dd": [
+      {
+        "token": "tempesta_lights_roof_offr_03",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb980334c": [
+      {
+        "token": "caliper_2pot_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xb9f92ddd": [
+      {
+        "token": "reclaimer_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xba410191": [
+      {
+        "token": "gauntlet5_splitter_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xba69f174": [
+      {
+        "token": "kamacho_bumf_offr_16",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xba76f6fe": [
+      {
+        "token": "cmn_seat_lf_muhr_03",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbb16a138": [
+      {
+        "token": "blazer4_handlebars_quadbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbb19c9f4": [
+      {
+        "token": "stallion_frame_derby_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbb3e436b": [
+      {
+        "token": "rebel_bumr_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbba73b4a": [
+      {
+        "token": "yosemite1500_exhaust_offr_10",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbc17c59d": [
+      {
+        "token": "rim_aerocover_motorbike_r_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbc6e43a6": [
+      {
+        "token": "sovereign107_sumpguard_allbk_06",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbc77d50a": [
+      {
+        "token": "vehiclemod_ganado_spoiler_mu_20",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      },
+      {
+        "token": "vehiclemod_ganado_spoiler_mu_20",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xbcd7e74d": [
+      {
+        "token": "lectro_forks_sprtbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbcd9891e": [
+      {
+        "token": "weaponkit_revolver_magnum_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      },
+      {
+        "token": "weaponkit_revolver_magnum_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xbd2eade7": [
+      {
+        "token": "cmn_stwheel_street_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbe6c54b8": [
+      {
+        "token": "bison1800_bumf_offr_14",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbe8f143c": [
+      {
+        "token": "blazer4_bullbar_quadbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbea1316d": [
+      {
+        "token": "rim_motorbike_custom_001",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbeb3ccc1": [
+      {
+        "token": "rim_industrial_010",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbecf9478": [
+      {
+        "token": "rim_muscle_038",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbee314a6": [
+      {
+        "token": "cmn_aerial_lr_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbee995a8": [
+      {
+        "token": "rim_muscle_009",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbf4d8e6d": [
+      {
+        "token": "rim_uni_70_classic_003",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbf54334a": [
+      {
+        "token": "cmn_stwheel_street_12",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbf6d89e7": [
+      {
+        "token": "rim_lowrider_019",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbf80cee1": [
+      {
+        "token": "rim_offroad_004",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xbfd78218": [
+      {
+        "token": "rebel_towbar_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_b.tsv"
+      }
+    ],
+    "0xc0b35cbf": [
+      {
+        "token": "ganado_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc109cbb0": [
+      {
+        "token": "truckbeds_box_02_lrg_ply_lining_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc1cd3ef0": [
+      {
+        "token": "carbonrs_mudguard_r_allbk_05",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc1e02592": [
+      {
+        "token": "rim_motorbike_offroad_003",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc1e92ec0": [
+      {
+        "token": "rim_uni_10_alloy_004",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc1ec445a": [
+      {
+        "token": "cmn_towing_pickupbed_hitch",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc1f6860a": [
+      {
+        "token": "mule_dmg_bumper_f_03",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc3885855": [
+      {
+        "token": "weaponkit_melee_knife_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      },
+      {
+        "token": "weaponkit_melee_knife_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xc4058c53": [
+      {
+        "token": "rim_lowrider_036",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc48216a7": [
+      {
+        "token": "walton_dmg_mirror_l_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc49476c1": [
+      {
+        "token": "caliper_6pot_003",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc4eef685": [
+      {
+        "token": "weaponkit_pistol_military_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      },
+      {
+        "token": "weaponkit_pistol_military_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xc514c837": [
+      {
+        "token": "manana_bumf_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc5756343": [
+      {
+        "token": "rim_uni_10_suv_010",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc6330e20": [
+      {
+        "token": "rim_train_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc656cdb1": [
+      {
+        "token": "rim_street_030",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc6b1c0ce": [
+      {
+        "token": "rim_race_021",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc6d498ec": [
+      {
+        "token": "sandkingxt_towbar_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc6f4928d": [
+      {
+        "token": "rebel_bumf_offr_04a",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc788e320": [
+      {
+        "token": "yosemite_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc78c3fb4": [
+      {
+        "token": "zombieb_fuel_tank_chopbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc807da9e": [
+      {
+        "token": "rancher_dmg_mod_wing_rf_03",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc81d4e5b": [
+      {
+        "token": "tyre_monster_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc867d11b": [
+      {
+        "token": "caliper_2pot_002",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc90b443f": [
+      {
+        "token": "italirsx_diffuser_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc9409ffb": [
+      {
+        "token": "bison3800_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xc9e3bef2": [
+      {
+        "token": "digger_cylinder_tarnished_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xca315f7a": [
+      {
+        "token": "alvinov1_seat_pside_sprtbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xca5732be": [
+      {
+        "token": "weaponkit_autorifle_carbine_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      },
+      {
+        "token": "weaponkit_autorifle_carbine_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xcacd4180": [
+      {
+        "token": "jugular_spoiler_histr_34",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcafb37bb": [
+      {
+        "token": "zombieb_exhaust_chopbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcb364a52": [
+      {
+        "token": "tyre_aircraft_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcb7be909": [
+      {
+        "token": "rim_hotrod_004",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcc22c052": [
+      {
+        "token": "bison3800_lights_roof_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcc6f1f58": [
+      {
+        "token": "dominator7_exhaust_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xccd1b0c1": [
+      {
+        "token": "blazer4_bullbar_quadbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xccfc9fc4": [
+      {
+        "token": "phoenix_exhaust_mu_18",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcd37a57b": [
+      {
+        "token": "rim_lowrider_018",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcd41efd4": [
+      {
+        "token": "weaponspec_melee_spade_02a",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcd4963bf": [
+      {
+        "token": "zombieb_sissybar_allbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcd84c8ac": [
+      {
+        "token": "rim_race_014",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcdf0764f": [
+      {
+        "token": "schafters_spoiler_histr_33",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xce8b1565": [
+      {
+        "token": "marshall_exhaust_offr_06",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xce8e9f2f": [
+      {
+        "token": "coquette4_diffuser_histr_09",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcee5acc6": [
+      {
+        "token": "cmn_seat_lf_race_03a",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcef35889": [
+      {
+        "token": "bulldozer_bodyshell_worn_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcf256108": [
+      {
+        "token": "rim_uni_10_sports_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcf339c0d": [
+      {
+        "token": "WEAPONSPEC_TACRIFLE_MARKSMAN_ADV",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      },
+      {
+        "token": "weaponspec_tacrifle_marksman_adv",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcf5303f3": [
+      {
+        "token": "weaponkit_sniper_hunter_001",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      },
+      {
+        "token": "weaponkit_sniper_hunter_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xcfa7df23": [
+      {
+        "token": "rim_street_024",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xcff0083b": [
+      {
+        "token": "rim_truck_002",
+        "game_label": "",
+        "source": "data/community/hashes_c.tsv"
+      }
+    ],
+    "0xd01a9b30": [
+      {
+        "token": "avarus_fuel_tank_chopbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd01bfe8c": [
+      {
+        "token": "weaponkit_smg_micro_001",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      },
+      {
+        "token": "weaponkit_smg_micro_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xd0856bd4": [
+      {
+        "token": "sovereign107_sumpguard_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd0a1f123": [
+      {
+        "token": "rim_offroad_007",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd14de608": [
+      {
+        "token": "weaponkit_melee_knife_fixed_001",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      },
+      {
+        "token": "weaponkit_melee_knife_fixed_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xd170ff07": [
+      {
+        "token": "kamacho_bumr_offr_07",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd176dcdf": [
+      {
+        "token": "manchez_sumpguard_allbk_05",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd17e2826": [
+      {
+        "token": "WEAPONSPEC_TOOL_DETECTOR_DEFAULT",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd1b9601f": [
+      {
+        "token": "manchez_fuel_tank_offrbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd1bcf9ff": [
+      {
+        "token": "cmn_seat_rf_retro_03",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd1ef5510": [
+      {
+        "token": "gauntlet5_spoiler_mu_12",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd2059629": [
+      {
+        "token": "tyre_vintage_002",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd2d6d515": [
+      {
+        "token": "tyre_motorbike_vintage_001",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd2ed0bf4": [
+      {
+        "token": "cmn_plaque_lr_09",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd34f9ec9": [
+      {
+        "token": "toros_spoiler_02",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd36618e4": [
+      {
+        "token": "carbonrs_fuel_tank_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd3688fd7": [
+      {
+        "token": "tyre_drift_001",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd368f3be": [
+      {
+        "token": "devanity_intakes_hrmu_filter_06",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd399e622": [
+      {
+        "token": "vehiclemod_ganado_tb_acc_retro_03",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      },
+      {
+        "token": "vehiclemod_ganado_tb_acc_retro_03",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xd39bacd9": [
+      {
+        "token": "weaponspec_melee_crowbar_01a",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd3eb5b4c": [
+      {
+        "token": "cmn_stwheel_street_05",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd4680547": [
+      {
+        "token": "picador_frame_derby_01",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd473283b": [
+      {
+        "token": "vamos_bumf_offr_04a",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd48ea23e": [
+      {
+        "token": "carbonrs_windshield_01",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd51c4733": [
+      {
+        "token": "zombieb_sumpguard_allbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd54498a3": [
+      {
+        "token": "sandking_4dr_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd559930a": [
+      {
+        "token": "rim_truck_004",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd5e50701": [
+      {
+        "token": "telehandler_misc_a_tarnished_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd651eac4": [
+      {
+        "token": "tyre_monster_002",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd69b39f8": [
+      {
+        "token": "telehandler_bodyshell_tarnished_medium_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd7873025": [
+      {
+        "token": "slamvan_bumper_r_00",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd7979509": [
+      {
+        "token": "weaponkit_sniper_country_001",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      },
+      {
+        "token": "weaponkit_sniper_country_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xd79b0f83": [
+      {
+        "token": "tyre_mud_001",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd7b78752": [
+      {
+        "token": "alvinov1_fairing_r_sprtbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd87623da": [
+      {
+        "token": "grouse_bumf_offr_04a",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd879e31c": [
+      {
+        "token": "italirsx_diffuser_02",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd89fab0a": [
+      {
+        "token": "impaler5_scoop",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd8c89741": [
+      {
+        "token": "rim_uni_steel_005",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xd9140c1b": [
+      {
+        "token": "weaponkit_shotgun_sbs_short_001",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_sbs_short_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xd97b7fe5": [
+      {
+        "token": "rebel_bumr_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdabfb5d5": [
+      {
+        "token": "sovereign107_sprocket_allbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdac287a6": [
+      {
+        "token": "carbonizzare_spoiler_histr_28",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdacc0035": [
+      {
+        "token": "digger_tarnished_heavy_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdad2774d": [
+      {
+        "token": "rim_donk_016",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdaff4d1c": [
+      {
+        "token": "vigero3_spoiler_01",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdb307816": [
+      {
+        "token": "chino_induction_hrmu_blower_05a",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdb73391f": [
+      {
+        "token": "paragon_spoiler_histr_31",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdb7a8b58": [
+      {
+        "token": "sultan_diffuser_histr_08",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdb918529": [
+      {
+        "token": "emerus_exhaust_histr_23",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdc314eb7": [
+      {
+        "token": "phoenix_spoiler_mu_10",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdd25fa97": [
+      {
+        "token": "caliper_2pot_003",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdd3faff3": [
+      {
+        "token": "nepa_outboard",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xde73380e": [
+      {
+        "token": "rim_motorbike_street_004",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdec97162": [
+      {
+        "token": "caracara4x4_bumr_offr_07",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xdfd9e0ba": [
+      {
+        "token": "weaponspec_melee_hammer_default",
+        "game_label": "",
+        "source": "data/community/hashes_d.tsv"
+      }
+    ],
+    "0xe00aa295": [
+      {
+        "token": "tyre_lowpro_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe00e559d": [
+      {
+        "token": "rim_muscle_029",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe00f4066": [
+      {
+        "token": "vamos_dmg_mod_boot_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe030b9d4": [
+      {
+        "token": "rancher_skidplate_offr_05",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe03b3294": [
+      {
+        "token": "tyre_vintage_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe03cd06b": [
+      {
+        "token": "tyre_drag_002",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe05085ec": [
+      {
+        "token": "weaponkit_shotgun_sbs_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      },
+      {
+        "token": "weaponkit_shotgun_sbs_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xe107d85a": [
+      {
+        "token": "weaponspec_melee_pipewrench_default",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe20c3f13": [
+      {
+        "token": "avarus_fuel_tank_chopbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe241f466": [
+      {
+        "token": "rim_race_030",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe2749307": [
+      {
+        "token": "towing_histr_05a",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe29faaef": [
+      {
+        "token": "rim_uni_steel_006",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe2a288cf": [
+      {
+        "token": "sanchez_sprocket_allbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe2b4ffd1": [
+      {
+        "token": "rim_highend_041",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe2d7b20a": [
+      {
+        "token": "sultan_splitter_histr_24",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe2da9594": [
+      {
+        "token": "rim_offroad_006",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe3124708": [
+      {
+        "token": "weaponkit_smg_heavy_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      },
+      {
+        "token": "weaponkit_smg_heavy_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xe34300e9": [
+      {
+        "token": "rim_highend_040",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe3e08959": [
+      {
+        "token": "rim_donk_015",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe444d203": [
+      {
+        "token": "sugoi_roof_scoop_histr_03",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe44c7f65": [
+      {
+        "token": "pontoon_props",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe45518ca": [
+      {
+        "token": "cypher_spoiler_histr_34",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe45cb10c": [
+      {
+        "token": "rebel_bumf_offr_17",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe4c4abf2": [
+      {
+        "token": "parkland_exhaust_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe52cd6dd": [
+      {
+        "token": "brakedisc_race_002",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe5a6f526": [
+      {
+        "token": "woodland_dmg_mod_bonnet_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe5aa467c": [
+      {
+        "token": "rim_motorbike_street_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe5bd33d5": [
+      {
+        "token": "rim_truck_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe60939ae": [
+      {
+        "token": "caliper_6pot_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe6334935": [
+      {
+        "token": "vehiclemod_ganado_splitter_01",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      },
+      {
+        "token": "vehiclemod_ganado_splitter_01",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xe75ef7af": [
+      {
+        "token": "tyre_bicycle_hybrid_001",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe7ffd12f": [
+      {
+        "token": "rim_lowrider_021",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe8660441": [
+      {
+        "token": "cmn_stwheel_street_03",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe9578d10": [
+      {
+        "token": "WEAPONSPEC_MELEE_KNUCKLE_DEFAULT",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      },
+      {
+        "token": "weaponspec_melee_knuckle_default",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe960f71e": [
+      {
+        "token": "biff_dmg_foot_step_r_02",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe99799f6": [
+      {
+        "token": "rim_highend_032",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe99b4b81": [
+      {
+        "token": "banshee_bumr_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xe9be0a2a": [
+      {
+        "token": "cmn_stwheel_donk_04",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xea726a65": [
+      {
+        "token": "rim_muscle_026",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xea82aae8": [
+      {
+        "token": "rim_offroad_033",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xea9da764": [
+      {
+        "token": "vectre_spoiler_01",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeaaeee76": [
+      {
+        "token": "rim_muscle_019",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeb0d5670": [
+      {
+        "token": "sovereign107_sprocket_allbk_02",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeb30aafb": [
+      {
+        "token": "montagne_bullbar_heavy_02",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeb3f8816": [
+      {
+        "token": "phoenix_splitter_03",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeb470e9c": [
+      {
+        "token": "tempesta_offr_splitter",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeb65f34e": [
+      {
+        "token": "zombieb_mudguard_r_chopbk_05",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeba7bfa6": [
+      {
+        "token": "rim_truck_003",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xebd311e1": [
+      {
+        "token": "cmn_seat_lf_street_05",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xec2ba022": [
+      {
+        "token": "rim_highend_005",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xecfd57a1": [
+      {
+        "token": "cmn_seat_lf_race_03",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xedd39e64": [
+      {
+        "token": "rim_uni_10_sports_008",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xedfb2e07": [
+      {
+        "token": "rim_hotrod_002",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xee14b86c": [
+      {
+        "token": "caliper_1pot_stock",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xeedafc86": [
+      {
+        "token": "rim_retro_027",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xef005f65": [
+      {
+        "token": "marquis_mast",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xefd9dccb": [
+      {
+        "token": "ganado_spoiler_mu_20",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xefedfc1f": [
+      {
+        "token": "cliffhanger_forks_offrbk_05",
+        "game_label": "",
+        "source": "data/community/hashes_e.tsv"
+      }
+    ],
+    "0xf0531ee9": [
+      {
+        "token": "biff_dmg_grill_02",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf098a698": [
+      {
+        "token": "cmn_searchlight_drone_01",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf09934ff": [
+      {
+        "token": "contender_roof_att_offr_med_10",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf0ad0d9a": [
+      {
+        "token": "transgressor_induction_hrmu_blower_07a",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf109c0c6": [
+      {
+        "token": "enduro_forks_offrbk_01",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf1521a1c": [
+      {
+        "token": "cmn_seat_rf_race_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf2070e38": [
+      {
+        "token": "rim_race_009",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf21e2337": [
+      {
+        "token": "rim_street_016",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf224f1a0": [
+      {
+        "token": "tempesta_offr_arches",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf2b063be": [
+      {
+        "token": "reclaimerclassic_lights_roof_offr_01",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf31c7c5d": [
+      {
+        "token": "sanchez_handlebars_offrbk_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf341bb48": [
+      {
+        "token": "rhode_outboard",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf3b620f4": [
+      {
+        "token": "cometretro_splitter_histr_20",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf45c1c15": [
+      {
+        "token": "bison4_bumf_offr_11",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf4667550": [
+      {
+        "token": "brakedisc_race_001",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf48e47e4": [
+      {
+        "token": "dominator9_splitter_histr_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf550d7f8": [
+      {
+        "token": "sovereign107_mudguard_r_01",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf59495e9": [
+      {
+        "token": "wheelchair_hospitalsticker",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf59935a5": [
+      {
+        "token": "rim_highend_023",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf5bb8493": [
+      {
+        "token": "rim_muscle_011",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf69dab46": [
+      {
+        "token": "gauntlet5_dmg_mod_bumper_r_002",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf6fbe7cd": [
+      {
+        "token": "marshall_bumr_01",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf7062fa4": [
+      {
+        "token": "rim_donk_014",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf71a04c7": [
+      {
+        "token": "buffalo_spoiler_02",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf7a90631": [
+      {
+        "token": "cmn_aerial_lr_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf8315c54": [
+      {
+        "token": "phoenix_spoiler_01",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf8799be0": [
+      {
+        "token": "rim_uni_10_alloy_006",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf87bdb2e": [
+      {
+        "token": "clarion_outboard_02",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf897c41d": [
+      {
+        "token": "drafter_spoiler_histr_18",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf8de2254": [
+      {
+        "token": "speeder700gt_inboard",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf91a2c6f": [
+      {
+        "token": "cmn_seat_lf_street_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf943d4fc": [
+      {
+        "token": "hermes_bumf_01",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf94bc986": [
+      {
+        "token": "rim_offroad_024",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf9e68a3e": [
+      {
+        "token": "sugoi_exhaust_histr_22",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xf9e6e241": [
+      {
+        "token": "vitello_splitter_histr_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfa4d6775": [
+      {
+        "token": "weaponkit_melee_knife_edc_001",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      },
+      {
+        "token": "weaponkit_melee_knife_edc_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xfaa5bb2f": [
+      {
+        "token": "caliper_4pot_003",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfb0c8772": [
+      {
+        "token": "cmn_seat_rf_hiend_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfb0fbde1": [
+      {
+        "token": "pontoon_railing",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfb1f3128": [
+      {
+        "token": "weaponspec_melee_shovel_01a",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfb34bc59": [
+      {
+        "token": "caliper_4pot_001",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfc1e3af9": [
+      {
+        "token": "rim_uni_10_sports_007",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfc2e2bca": [
+      {
+        "token": "rim_race_020",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfc375e1e": [
+      {
+        "token": "rim_uni_steel_003",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfc58d111": [
+      {
+        "token": "rim_uni_10_suv_014",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfc8cdca8": [
+      {
+        "token": "weaponkit_melee_knife_diver_001",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      },
+      {
+        "token": "weaponkit_melee_knife_diver_001",
+        "game_label": "",
+        "source": "data/save/items.tsv"
+      }
+    ],
+    "0xfcc6f2ac": [
+      {
+        "token": "walton_bumr_offr_02",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfd08199d": [
+      {
+        "token": "grouse_bumf_offr_04",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfd1e8f83": [
+      {
+        "token": "rim_motorbike_bicycle_003",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfd55d8b8": [
+      {
+        "token": "dominatorclassic_exhaust_mu_16",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfd81a800": [
+      {
+        "token": "sanchez_sumpguard_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfdbe25bd": [
+      {
+        "token": "digger_stick_tarnished_light_overlay",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfdc11aa8": [
+      {
+        "token": "yosemite1500_bumr_offr_06",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfde4428f": [
+      {
+        "token": "rim_highend_030",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfdec7c2e": [
+      {
+        "token": "sovereign107_sprocket_allbk_03",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xfe0a936f": [
+      {
+        "token": "manchez_sprocket_allbk_07",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xff151f37": [
+      {
+        "token": "dominator7_spoiler_mu_05",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ],
+    "0xff64d9e0": [
+      {
+        "token": "stallion_splitter_02",
+        "game_label": "",
+        "source": "data/community/hashes_f.tsv"
+      }
+    ]
+  }
+}

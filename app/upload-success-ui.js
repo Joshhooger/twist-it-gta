@@ -1,0 +1,8 @@
+(()=>{
+ const panel=document.createElement('section');panel.id='uploadSuccess';panel.className='card';panel.hidden=true;
+ panel.innerHTML='<h2>Transfer complete</h2><p id="uploadSuccessFile"></p><p>Your encrypted save is stored in Twist It. Let the PS5 finish restarting, then load your save in game to check it.</p><p>Would you like a backup somewhere else? Choose a filename and folder.</p><button id="uploadSaveBackup">Save backup…</button> <button id="uploadSuccessDone" class="quiet">Done</button><p id="uploadBackupStatus" role="status"></p>';
+ document.getElementById('empty').prepend(panel);let handled=false,completedId=null;
+ window.addEventListener('twist-console-state',e=>{const s=e.detail;if(s.direction!=='upload')return;if(s.status==='starting')handled=false;if(s.status!=='done'||handled)return;handled=true;completedId=s.sessionId||activeId;const file=sessions.get(completedId);document.getElementById('uploadSuccessFile').textContent=file?.name||'Your save was sent to PS5.';document.getElementById('uploadBackupStatus').textContent='';document.getElementById('consoleTransfer').hidden=true;activeId=null;render();panel.hidden=false;window.dispatchEvent(new Event('twist-upload-completed'));window.scrollTo({top:0,behavior:'smooth'});});
+ document.getElementById('uploadSaveBackup').onclick=async()=>{if(!completedId)return;try{const r=await api('export',{id:completedId});document.getElementById('uploadBackupStatus').textContent=r?'Backup saved: '+r.output:'Backup cancelled. Your copy in Twist It is retained.';}catch(e){document.getElementById('uploadBackupStatus').textContent=e.message;}};
+ document.getElementById('uploadSuccessDone').onclick=()=>{panel.hidden=true;};
+})();

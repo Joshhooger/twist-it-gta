@@ -1,0 +1,10 @@
+﻿tool,item_hex,internal_token,Twist_It_evidence
+Binoculars,0xa120af7b,weaponspec_tool_binoculars_hightech,captured recipe in Twist It
+Bolt cutters,0x291f11d3,tool_bolt_cutters,known corpus tool; matching flag name in Twist It
+Crowbar / prybar tool,0x7f0af9fe,tool_crowbar,known corpus tool; separate from melee crowbar
+Flashlight,0xeba4bbde,weaponspec_tool_flashlight_default,captured recipe in Twist It
+Key cloner,0x80718941,tool_key_cloner,known corpus tool
+Lockpick,0x54e65fba,tool_lockpick,known corpus tool; matching flag name in Twist It
+Metal detector,0xd17e2826,weaponspec_tool_detector_default,captured recipe in Twist It; original token corroborated by Neon Tide
+Plate changer,0x2dec0628,tool_plate_changer,known corpus tool; matching flag name in Twist It
+Screwdriver,0xc7b2d735,tool_screwdriver,known corpus tool
