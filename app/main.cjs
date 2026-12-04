@@ -1,3 +1,4 @@
+const {exportPath}=require('./export-name.cjs');
 let garlicSetupSnapshot=null;
 const {readOwnSettings}=require('./garlic-settings.cjs');let garlicOrigin='';
 const GeminiSetup=require('./gemini-setup.cjs');let geminiTesting=false,geminiTestedKey='';
@@ -137,7 +138,7 @@ async function handle(op,q={}){
  if(op==='stopWaiting'){if(!await confirm('Stop waiting for this GarlicSaves job?','This only stops waiting in Twist It. The server job may still run and any service charge is not reversed. Your original and job details stay safe. Retry only if support advised it.'))return null;return engine.stopWaiting(q.id,q.token);}
  if(op==='poll'){if(!garlic)refreshGarlicSetup();return engine.poll(q.id,q.jobId,garlic);}
  if(op==='sendToPs5')return consoleTransfer.setup();
- if(op==='export'){const s=engine.get(q.id),encrypted=!!s.summary.encrypted_containers;const ext=s.current.endsWith('.zip')?'zip':'sav';const r=await dialog.showSaveDialog(win,{defaultPath:path.join(loc.exports,`${s.name.replace(/\.(zip|txt|sav)$/gi,'')}-${encrypted?'READY':'DECODED'}-${Date.now()}.${ext}`),filters:[{name:encrypted?'Encrypted save package':'Decoded save data',extensions:[ext]}]});if(r.canceled)return null;return engine.export(q.id,r.filePath);}
+ if(op==='export'){const s=engine.get(q.id),suggested=exportPath(loc.exports,s),{encrypted,ext}=suggested;const r=await dialog.showSaveDialog(win,{defaultPath:suggested.path,filters:[{name:encrypted?'Encrypted save package':'Decoded save data',extensions:[ext]}]});if(r.canceled)return null;return engine.export(q.id,r.filePath);}
  if(op==='locations')return {...loc,defaultWorkspace:path.join(app.getPath('userData'),'workspace-v2')};
  if(op==='openLocation'){const p=q.which==='exports'?loc.exports:loc.workspace;fs.mkdirSync(p,{recursive:true});const err=await shell.openPath(p);if(err)throw Error(err);return {opened:p};}
  if(op==='chooseLocation'){
