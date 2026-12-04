@@ -1,12 +1,12 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Contains code/tables derived from Save Garage, Copyright (C) 2026 NotHGM and contributors.
+# Modified for Twist It GTA; attribution/licence corrected 2026-12-04. See LICENSE and NOTICE.
 """Strength, cardio and focus levels for Lucia and Jason.
 
 THE GAME KEEPS EACH LEVEL TWICE and trusts the ScriptCharacterPhysique copy: a level changed only
 in the stats block reverts when the save loads. Both copies are therefore written together.
 
-Every field, ceiling and invariant below was confirmed against our own saves before this module was
-written, and the module refuses to write anything it cannot verify first. Provenance of the research
-that pointed at this section is in HANDOFF.md under 2026-11-27, kept there for debugging rather than
-repeated in the shipped source.
+Adapted from Save Garage level handling, with Twist It changes and checks.
 
   ScriptCharacterPhysique, block 0x46f14889, at $0x24d043f2 / $0x46f14889 / $0x45a134ec: one record
   per character ($0x149f1b42 Lucia, $0x6e3c5198 Jason), each holding three level/points int pairs.

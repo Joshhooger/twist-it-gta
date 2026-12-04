@@ -48,3 +48,5 @@ header .brand>div{white-space:nowrap}
 
 /* Keep both wallets visible beside the shared bank and family savings. */
 #pane-money .metrics{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+
+.legal-footer{padding:16px 24px;border-top:1px solid #49305e;color:#c9b9d9;font-size:13px;line-height:1.5;overflow-wrap:anywhere}.legal-footer p{margin:4px 0}.legal-footer a{color:#dfc5ff;text-decoration:underline}.legal-footer .row{gap:16px;align-items:center;flex-wrap:wrap}#legalNoticesDialog{max-width:1000px;width:calc(100vw - 48px)}#legalNoticesText{white-space:pre-wrap;overflow-wrap:anywhere;max-height:55vh;overflow:auto;font-size:13px;line-height:1.5;padding:16px;border:1px solid #49305e;border-radius:10px}#legalNoticesDialog .row{flex-wrap:wrap}

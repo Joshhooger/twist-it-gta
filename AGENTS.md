@@ -1,3 +1,5 @@
 # Public source development
 
 Never commit credentials, save files, profiles, support logs, private chats, local fixture paths or personal account/console IDs. Preserve component licences and provenance. Keep edits staged with revision checks and Undo. Do not invent compatibility or game-state mappings. Preserve aircraft phone labels, opaque vehicle footer values, marked unique instance IDs, same-character tool recipes and engine replacement refusals. No live service/console jobs without explicit user authorization.
+
+The application includes Save Garage-derived code and tables. Preserve root LICENSE (GPL-3.0), unchanged NOTICE, exact upstream attribution and explicit modified/not-official wording in README, Credits and the persistent footer. Do not repeat the inaccurate reference-data-only or no-derived-code claims. Builds bundle complete corresponding source from their exact clean commit; never generate a distributable source archive from the private development repository. Preserve separate component/media notices.

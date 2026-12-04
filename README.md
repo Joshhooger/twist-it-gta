@@ -1,6 +1,6 @@
 # Twist It GTA
 
-Readable source for the Twist It GTA VI save editor, published for inspection and learning. Windows 2.2 is the latest distributed installer; this main snapshot also includes subsequent experimental aircraft-name, engine-level-4 and actual inventory-tool improvements. Those later changes are in a locally tested portable, not the original 2.2 installer.
+Readable source for the Twist It GTA VI save editor, released under GNU GPL version 3, with Save Garage’s applicable NOTICE terms. Windows 2.2 is the latest distributed installer; this main snapshot also includes subsequent experimental aircraft-name, engine-level-4 and actual inventory-tool improvements. Those later changes are in a locally tested portable, not the original 2.2 installer.
 
 ## What it does
 
@@ -40,12 +40,20 @@ This is a fresh-history source snapshot. Private repository history, support con
 
 ## Licensing and credits
 
-Source is published for inspection and learning. Component-specific licences and permissions still apply; publication does not relicense third-party code or data or grant additional rights. See `app/cars/THIRD_PARTY_NOTICES.md`, the asset notices and `reference-data/hash-names/licences/`. A single blanket licence for all material is not asserted. Credits include Malygos/SaveRift, Skiller, Xeno, IForgotToSave, NotHGM and the other authors credited in those files.
+Twist It GTA is released under the **GNU General Public License version 3**, together with the applicable additional terms in [NOTICE](NOTICE). See [LICENSE](LICENSE) and [third-party notices](THIRD_PARTY_NOTICES.md). You may modify and redistribute the application under those terms. Separately licensed media, assets and components retain their original terms.
+
+Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)
+
+**Twist It GTA is a modified version of Save Garage, not the official Save Garage. NotHGM does not make, check or support this version.** Save Garage-derived code and tables are present in `app/`, including the levels and activity-completion modules; attribution is not limited to `reference-data/`. Our earlier description was inaccurate and was corrected on December 4, 2026. See [the correction record](docs/LICENSING-CORRECTION-2026-12-04.md).
+
+[Support the original Save Garage project](https://savegarage.dev/support).
+
+New build scripts bundle `Corresponding-Source.zip` from the exact clean source commit, plus `SOURCE.json`, GPL text and the unchanged Save Garage NOTICE. In-app legal notices are available before opening a save, and from Credits. Older installers predate this correction and are superseded; do not assume the current source archive reproduces those historical binaries.
+
+Other credits include Malygos/SaveRift, Skiller, Xeno, IForgotToSave, Neon Tide and the authors identified in component notices:
 
 - https://www.saverift.com/
 - https://www.xenoverse2saveeditor.fun/
-
-Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage), for the explicitly attributed reference facts in reference-data only. This is an independent Twist It project and is not an official Save Garage release or author endorsement.
 
 Prebuilt outfits (December 4): Clothing has 48 captured outfit variants, added to empty slots with matching missing wardrobe items and Undo. Unknown outfits are numbered. Individual variants remain experimental. See docs/PREBUILT-OUTFITS-2026-12-04.md. The separate 2.2 Outfits Test installer includes this update; the original 2.2 installer does not.
 

@@ -1,6 +1,6 @@
 # Item-name reference enrichment — December 3, 2026
 
-Cross-reference facts for existing game-content IDs; this folder is not loaded by the app. No source editor code is copied into the runtime. New names are not proof of compatibility, ownership or unlock behaviour.
+Cross-reference facts for existing game-content IDs; this folder is not loaded by the app. The application separately includes Save Garage-derived code and tables under GPL-3.0 and NOTICE; see the root licence and correction record. New names are not proof of compatibility, ownership or unlock behaviour.
 
 - `notHGM-mit.json`: known token/hash matches from NotHGM/gta6-hash-database, commit ea9a3accf57b6d0ca52a8f68f98d449fc2be8635, MIT. Original names recompute to the listed IDs.
 - `editor-crosscheck.json`: statically read public Vice Editor / Save Garage mappings, with checked commits and source files. Literal token matches and friendly labels remain distinguishable. Neon Tide was checked but adds no claim of new names unless recorded. Preserve original notices; these reference facts do not grant new licensing rights.

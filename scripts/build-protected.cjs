@@ -1,6 +1,7 @@
 'use strict';
 const fs=require('fs'),path=require('path'),cp=require('child_process'),crypto=require('crypto');
 const asar=require('@electron/asar');
+const {stageDistributionLegal}=require('./stage-distribution-legal.cjs');
 const ROOT=path.resolve(__dirname,'..');
 const TEMPLATE=process.env.TWIST_PORTABLE_TEMPLATE||path.join(ROOT,'build/electron-template');
 const stamp=process.env.TWIST_BUILD_ID||new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d+Z$/,'Z');
@@ -57,10 +58,12 @@ function replace(text,a,b){if(!text.includes(a))throw Error('Build integration a
  fs.copyFileSync(path.join(ROOT,'build/tooling/python/Lib/site-packages/nuitka-4.4.dist-info/licenses/LICENSE-RUNTIME.txt'),path.join(licenceRoot,'Nuitka-runtime.txt'));
  fs.copyFileSync(path.join(APP,'cars/THIRD_PARTY_NOTICES.md'),path.join(licenceRoot,'Vehicle-notices.md'));
  fs.copyFileSync(path.join(APP,'assets/mod-names-LICENSE.txt'),path.join(licenceRoot,'Hash-database-MIT.txt'));
+ const sourceInfo=stageDistributionLegal(ROOT,OUT);
+ const buildInfo=JSON.parse(fs.readFileSync(path.join(STAGE,'BUILD-INFO.json')));buildInfo.sourceCommit=sourceInfo.commit;buildInfo.license='GPL-3.0-only; see NOTICE';write(path.join(STAGE,'BUILD-INFO.json'),JSON.stringify(buildInfo,null,2));
  await asar.createPackage(STAGE,path.join(OUT,'resources/app.asar'));
  const archiveFiles=asar.listPackage(path.join(OUT,'resources/app.asar'));
- if(archiveFiles.some(f=>/\.(py|pyc|mjs|map)$/.test(f)||/node_modules|__pycache__/.test(f)))throw Error('Source/development files leaked into package.');
- for(const f of walk(path.join(OUT,'resources/core')))if(/\.(py|pyc|c|h|map)$/.test(f))throw Error('Native core contains source: '+path.basename(f));
+ if(archiveFiles.some(f=>/\.(py|pyc|mjs|map)$/.test(f)||/node_modules|__pycache__/.test(f)))throw Error('Unexpected build intermediate in application archive.');
+ for(const f of walk(path.join(OUT,'resources/core')))if(/\.(py|pyc|c|h|map)$/.test(f))throw Error('Unexpected build intermediate in native core: '+path.basename(f));
  const report={buildId:stamp,portable:OUT,staging:STAGE,javascriptFiles:count,standoutLabels:Object.keys(labelData).length};
  write(path.join(ROOT,'build/latest-protected-build.json'),JSON.stringify(report,null,2));
  console.log(JSON.stringify(report,null,2));

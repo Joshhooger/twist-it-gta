@@ -13,5 +13,11 @@
     "sourceCommit": "74078e3",
     "date": "2026-12-04",
     "scope": "48 captured outfit variants; whole groups and wardrobe recipes, no donor identities or instance IDs. Existing sanitization retained."
+  },
+  "licensingCorrection": {
+    "date": "2026-12-04",
+    "issue": "https://github.com/Joshhooger/twist-it-gta/issues/1",
+    "license": "GPL-3.0-only with applicable upstream NOTICE terms",
+    "runtimeDerivationAcknowledged": true
   }
 }

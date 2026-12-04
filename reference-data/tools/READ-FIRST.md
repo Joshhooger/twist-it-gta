@@ -16,4 +16,4 @@ Source links:
 - https://github.com/NotHGM/save-garage/blob/86a3856ab3bdd790a2f59502a2cc3caec14a8ec6/engine/savedit.py
 - https://github.com/I-Forgot-To-Save/Vice-Editor/tree/c16e84d077515f20d471acb1b6147f5562dba514
 
-Preserve original source notices recorded in reference-data/hash-names/licences. Independent reference facts; no source editor implementation is copied and no new grant action is enabled.
+Preserve original source notices recorded in reference-data/hash-names/licences. These reference files do not add a runtime implementation or grant action. The app separately includes Save Garage-derived code under GPL-3.0 and NOTICE.

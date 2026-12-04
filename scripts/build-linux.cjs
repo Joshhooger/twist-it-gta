@@ -1,6 +1,7 @@
 'use strict';
 // Readable Linux editor package. Console transfers stay in GarlicTransfer.
 const fs=require('fs'),path=require('path'),cp=require('child_process');
+const {stageDistributionLegal}=require('./stage-distribution-legal.cjs');
 const ROOT=path.resolve(__dirname,'..'),STAGE=path.join(ROOT,'build/linux-app'),BACKEND=path.join(ROOT,'build/linux-backend');
 if(process.platform!=='linux')throw Error('Run this builder on Linux.');
 function patch(file,a,b){const p=path.join(STAGE,file),s=fs.readFileSync(p,'utf8');if(!s.includes(a))throw Error('Missing Linux integration anchor: '+file);fs.writeFileSync(p,s.replace(a,b));}
@@ -23,4 +24,5 @@ fs.copyFileSync(path.join(ROOT,'scripts/linux-editor-ui.js'),path.join(STAGE,'li
 fs.writeFileSync(path.join(STAGE,'BUILD-INFO.json'),JSON.stringify({version:'2.2.0',releaseLabel:'2.2 Linux editor',platform:'linux',arch:'x64',obfuscated:false,consoleTransfers:'Use GarlicTransfer separately',buildId:process.env.TWIST_BUILD_ID||new Date().toISOString()},null,2));
 cp.execFileSync('python3',[path.join(ROOT,'scripts/check-engine-names.py'),STAGE],{stdio:'inherit'});
 cp.execFileSync('python3',[path.join(ROOT,'scripts/check-branding.py'),path.join(ROOT,'app')],{stdio:'inherit'});
-console.log('Linux application and readable Python backend staged.');
+stageDistributionLegal(ROOT,STAGE);
+console.log('Linux application, corresponding source and readable Python backend staged.');

@@ -1,3 +1,6 @@
+# SPDX-License-Identifier: GPL-3.0-only
+# Contains code/tables derived from Save Garage, Copyright (C) 2026 NotHGM and contributors.
+# Modified for Twist It GTA; attribution/licence corrected 2026-12-04. See LICENSE and NOTICE.
 """Complete 100% checklist activity lines for real: the per-item rows behind each line, not only the counter.
 
 progress.set_line writes a line's counter and percentage. This module writes what the game writes when
