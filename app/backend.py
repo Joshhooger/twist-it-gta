@@ -225,6 +225,9 @@ def main(q):
  if q['op']=='levels_read':return LEVELS.read(before)
  if q['op']=='body_read':return LEVELS.read_shape(before)
  if q['op']=='clothing_read':return CLOTHING.read(before)
+ if q['op']=='outfit_library_read':
+  import outfit_library
+  return outfit_library.read(before)
  if q['op']=='vehicle_extra_read':return VEXTRA.read(before)
  if q['op']=='car_care_read':return CARCARE.read(before)
  if q['op']=='completion_read':return COMPLETE.read(before)
@@ -282,6 +285,10 @@ def main(q):
    extra={'orderRepaired':True}
   else:after,extra=CARCARE.unlock_phone_apps(before)
   m.Save(after)
+ elif q['op']=='outfit_library_add':
+  if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the outfit addition first')
+  import outfit_library
+  after,extra=outfit_library.add(before,q.get('character'),q.get('outfit_id'));m.Save(after)
  elif q['op']=='inventory_tools_give':
   if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the tool inventory edit first')
   import inventory_tools

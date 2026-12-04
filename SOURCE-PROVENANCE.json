@@ -8,5 +8,10 @@
     "app/cars/car_library.json: neutralized 163 captured plate texts; recalculated record CRCs",
     "app/weapons-library.json: removed donor provenance"
   ],
-  "notes": "Source is sanitized; do not claim byte-identical reproduction of historical packages from this snapshot. Current main includes post-2.2 improvements."
+  "notes": "Source is sanitized; do not claim byte-identical reproduction of historical packages from this snapshot. Current main includes post-2.2 improvements.",
+  "outfitLibraryUpdate": {
+    "sourceCommit": "74078e3",
+    "date": "2026-12-04",
+    "scope": "48 captured outfit variants; whole groups and wardrobe recipes, no donor identities or instance IDs. Existing sanitization retained."
+  }
 }

@@ -46,3 +46,5 @@ Source is published for inspection and learning. Component-specific licences and
 - https://www.xenoverse2saveeditor.fun/
 
 Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage), for the explicitly attributed reference facts in reference-data only. This is an independent Twist It project and is not an official Save Garage release or author endorsement.
+
+Prebuilt outfits (December 4): Clothing has 48 captured outfit variants, added to empty slots with matching missing wardrobe items and Undo. Unknown outfits are numbered. Individual variants remain experimental. See docs/PREBUILT-OUTFITS-2026-12-04.md. The separate 2.2 Outfits Test installer includes this update; the original 2.2 installer does not.
