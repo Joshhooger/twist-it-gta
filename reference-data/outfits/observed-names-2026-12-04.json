@@ -1,0 +1,51 @@
+{
+  "source": "User in-game observations recorded in handoff, 2026-12-04",
+  "names": [
+    {
+      "character": "jason",
+      "label": "58025cd5",
+      "name": "Hiker"
+    },
+    {
+      "character": "lucia",
+      "label": "1d4c359d",
+      "name": "Loungewear"
+    },
+    {
+      "character": "lucia",
+      "label": "421300d2",
+      "name": "Beach"
+    },
+    {
+      "character": "lucia",
+      "label": "42153f8b",
+      "name": "Minimalist"
+    },
+    {
+      "character": "lucia",
+      "label": "4ea07f02",
+      "name": "Underwear"
+    },
+    {
+      "character": "lucia",
+      "label": "7332ab2e",
+      "name": "Party"
+    },
+    {
+      "character": "lucia",
+      "label": "7e756dca",
+      "name": "Work"
+    },
+    {
+      "character": "lucia",
+      "label": "ba4c33bc",
+      "name": "Unknown outfit 19"
+    }
+  ],
+  "notes": [
+    "Loungewear and Minimalist are user descriptive names.",
+    "Unknown outfit 19 looks police-style; its game name is not confirmed.",
+    "Labels are character-specific; do not assign Lucia names to Jason merely because their label hashes coincide.",
+    "Known non-displaying Lucia recipes CE89D667 and DE981511 are excluded."
+  ]
+}

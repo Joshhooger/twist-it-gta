@@ -10,13 +10,15 @@ def refused(fn,text):
     else:raise AssertionError('Expected refusal: '+text)
 
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('package');p.add_argument('--member',required=True);q=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('package');p.add_argument('--member',required=True);p.add_argument('--only-new',action='store_true');q=p.parse_args()
     path=Path(q.package);original=path.read_bytes();data=backend.one(backend.members(path),q.member)
     assert c.CURRENT_OUTFIT==25 and 25 not in c.SLOTS and len(c.SLOTS)==10
     worn=c._groups(c.block(data,c.APPEARANCE),c.ACTORS['jason'])[25]
     refused(lambda:c.copy_outfit(data,data,'jason',worn['key'],worn['key']),'valid target slot')
     checked=[]
+    selected={e['id'] for e in json.loads((ROOT/'build/outfits-new-options.json').read_text())['added']} if q.only_new else set(o.ENTRIES)
     for entry in o.LIBRARY['entries']:
+        if entry['id'] not in selected:continue
         who=entry['character'];out,report=o.add(data,who,entry['id'])
         assert report['filledSlotsPreserved']
         row=next(x for x in o.read(out)['characters'] if x['key']==who)

@@ -335,6 +335,81 @@
       ]
     },
     {
+      "id": "jason-b6337141884ed40b",
+      "character": "jason",
+      "name": "Hiker",
+      "label": "58025cd5",
+      "description": "Jason saved outfit · 5 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x6b6e1203"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x89d84801"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x404d9e19"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x1465a09b"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x975df912"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0xcf0f312f"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa66d06e4"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x1e2f0834"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x3023c5cd"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0xc8619955"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x58025cd5"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {
+        "a66d06e4": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 2792163044,
+            "$0x12ae4287": 2247893894,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 0
+          }
+        }
+      },
+      "nonWardrobePieceIds": [
+        "3023c5cd",
+        "404d9e19",
+        "6b6e1203",
+        "975df912"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
+    },
+    {
       "id": "jason-6522b1c18c1cb822",
       "character": "jason",
       "name": "Mechanic",
@@ -501,6 +576,234 @@
       ]
     },
     {
+      "id": "jason-91cc80a9ec632ee8",
+      "character": "jason",
+      "name": "Patient",
+      "label": "3573dac8",
+      "description": "Jason saved outfit · 7 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x8b5c736e"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xb984d559"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xcede85cc"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x774659a2"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xf88f4bc5"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa0c0e559"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x5c8de145"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xb9f18280"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x3573dac8"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "5c8de145",
+        "8b5c736e",
+        "a0c0e559",
+        "b984d559",
+        "b9f18280",
+        "cede85cc",
+        "f88f4bc5"
+      ]
+    },
+    {
+      "id": "jason-ed65621af75cddf7",
+      "character": "jason",
+      "name": "Police",
+      "label": "6d7920f8",
+      "description": "Jason saved outfit · 6 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0xc8d69f59"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x03b49e0f"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0xf4fa40f6"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xcf058940"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x1e2f0834"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xe928138c"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x24323a74"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x7714ce5e"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x6d7920f8"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "03b49e0f",
+        "24323a74",
+        "7714ce5e",
+        "c8d69f59",
+        "cf058940",
+        "e928138c"
+      ]
+    },
+    {
+      "id": "jason-7ee6575a7280089d",
+      "character": "jason",
+      "name": "SWAT",
+      "label": "d54c587f",
+      "description": "Jason saved outfit · 6 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x5599fb5b"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xf6343f87"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x7824ca27"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x4efa7dce"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xfffc9516"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x3b218482"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xc3cfb786"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0xeb7ff01d"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0xd54c587f"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "4efa7dce",
+        "5599fb5b",
+        "7824ca27",
+        "c3cfb786",
+        "f6343f87",
+        "fffc9516"
+      ]
+    },
+    {
       "id": "jason-1af57ef46d9020db",
       "character": "jason",
       "name": "Unknown outfit 1",
@@ -662,6 +965,116 @@
         }
       },
       "nonWardrobePieceIds": []
+    },
+    {
+      "id": "jason-a471392296179dd2",
+      "character": "jason",
+      "name": "Unknown outfit 10",
+      "label": "ce89d667",
+      "description": "Jason saved outfit · 8 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0xc33746a1"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x55006528"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x11fa44b4"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x46127608"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xcdd473a6"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xe67d555b"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x9232927d"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x3023c5cd"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0xc8619955"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0xce89d667"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {
+        "11fa44b4": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 301614260,
+            "$0x12ae4287": 2247893894,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 0
+          }
+        },
+        "9232927d": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 2452787837,
+            "$0x12ae4287": 28168942,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 0
+          }
+        }
+      },
+      "nonWardrobePieceIds": [
+        "3023c5cd",
+        "46127608",
+        "55006528",
+        "c33746a1",
+        "cdd473a6",
+        "e67d555b"
+      ]
     },
     {
       "id": "jason-64085a74003158da",
@@ -1241,16 +1654,24 @@
       ]
     },
     {
-      "id": "jason-a471392296179dd2",
-      "character": "jason",
-      "name": "Unknown outfit 10",
-      "label": "ce89d667",
-      "description": "Jason saved outfit · 8 recorded pieces",
+      "id": "lucia-6bace3ef3fe8bf2e",
+      "character": "lucia",
+      "name": "Beach",
+      "label": "421300d2",
+      "description": "Lucia saved outfit · 3 recorded pieces",
       "group": {
         "$0xfb5bb20d": [
           {
             "$0x65121749": {
-              "$data": "0xc33746a1"
+              "$data": "0x43d0bdef"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x9ed83011"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x2a3b75ac"
             },
             "$0x3eaddcd7": {
               "$data": "0x44e21c90"
@@ -1258,83 +1679,25 @@
           },
           {
             "$0x65121749": {
-              "$data": "0x55006528"
+              "$data": "0xd4526d76"
             },
             "$0x3eaddcd7": {
               "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x11fa44b4"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x46127608"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xcdd473a6"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xe67d555b"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x9232927d"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x3023c5cd"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0xc8619955"
             }
           }
         ],
         "$0x890aca98": [],
         "$0xce95106e": {
-          "$data": "0xce89d667"
+          "$data": "0x421300d2"
         },
         "$0xd690d968": 0
       },
       "wardrobe": {
-        "11fa44b4": {
+        "d4526d76": {
           "table": 4,
           "values": {
-            "$0xbe8e255c": 301614260,
+            "$0xbe8e255c": 3562171766,
             "$0x12ae4287": 2247893894,
-            "$0xe3fead7a": 1,
-            "$0x63b44f39": false,
-            "$0x9dac6294": 0
-          }
-        },
-        "9232927d": {
-          "table": 4,
-          "values": {
-            "$0xbe8e255c": 2452787837,
-            "$0x12ae4287": 28168942,
             "$0xe3fead7a": 1,
             "$0x63b44f39": false,
             "$0x9dac6294": 0
@@ -1342,241 +1705,10 @@
         }
       },
       "nonWardrobePieceIds": [
-        "3023c5cd",
-        "46127608",
-        "55006528",
-        "c33746a1",
-        "cdd473a6",
-        "e67d555b"
-      ]
-    },
-    {
-      "id": "jason-91cc80a9ec632ee8",
-      "character": "jason",
-      "name": "Patient",
-      "label": "3573dac8",
-      "description": "Jason saved outfit · 7 recorded pieces",
-      "group": {
-        "$0xfb5bb20d": [
-          {
-            "$0x65121749": {
-              "$data": "0x8b5c736e"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xb984d559"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xcede85cc"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x774659a2"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xf88f4bc5"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xa0c0e559"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x5c8de145"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xb9f18280"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          }
-        ],
-        "$0x890aca98": [],
-        "$0xce95106e": {
-          "$data": "0x3573dac8"
-        },
-        "$0xd690d968": 0
-      },
-      "wardrobe": {},
-      "nonWardrobePieceIds": [
-        "5c8de145",
-        "8b5c736e",
-        "a0c0e559",
-        "b984d559",
-        "b9f18280",
-        "cede85cc",
-        "f88f4bc5"
-      ]
-    },
-    {
-      "id": "jason-ed65621af75cddf7",
-      "character": "jason",
-      "name": "Police",
-      "label": "6d7920f8",
-      "description": "Jason saved outfit · 6 recorded pieces",
-      "group": {
-        "$0xfb5bb20d": [
-          {
-            "$0x65121749": {
-              "$data": "0xc8d69f59"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x03b49e0f"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0xf4fa40f6"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xcf058940"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x1e2f0834"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xe928138c"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x24323a74"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x7714ce5e"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          }
-        ],
-        "$0x890aca98": [],
-        "$0xce95106e": {
-          "$data": "0x6d7920f8"
-        },
-        "$0xd690d968": 0
-      },
-      "wardrobe": {},
-      "nonWardrobePieceIds": [
-        "03b49e0f",
-        "24323a74",
-        "7714ce5e",
-        "c8d69f59",
-        "cf058940",
-        "e928138c"
-      ]
-    },
-    {
-      "id": "jason-7ee6575a7280089d",
-      "character": "jason",
-      "name": "SWAT",
-      "label": "d54c587f",
-      "description": "Jason saved outfit · 6 recorded pieces",
-      "group": {
-        "$0xfb5bb20d": [
-          {
-            "$0x65121749": {
-              "$data": "0x5599fb5b"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xf6343f87"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x7824ca27"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x4efa7dce"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xfffc9516"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x3b218482"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xc3cfb786"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0xeb7ff01d"
-            }
-          }
-        ],
-        "$0x890aca98": [],
-        "$0xce95106e": {
-          "$data": "0xd54c587f"
-        },
-        "$0xd690d968": 0
-      },
-      "wardrobe": {},
-      "nonWardrobePieceIds": [
-        "4efa7dce",
-        "5599fb5b",
-        "7824ca27",
-        "c3cfb786",
-        "f6343f87",
-        "fffc9516"
-      ]
+        "2a3b75ac",
+        "43d0bdef"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
     },
     {
       "id": "lucia-b572211470dc7c0b",
@@ -2662,6 +2794,155 @@
       "nonWardrobePieceIds": []
     },
     {
+      "id": "lucia-125e410e0e13ac57",
+      "character": "lucia",
+      "name": "Loungewear",
+      "label": "1d4c359d",
+      "description": "Lucia saved outfit · 7 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x72e81543"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa1f3e038"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x24fa27f3"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xbc6fec64"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x013863ac"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xbc3515b9"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xccffceef"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x1d4c359d"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "013863ac",
+        "24fa27f3",
+        "72e81543",
+        "a1f3e038",
+        "bc3515b9",
+        "bc6fec64",
+        "ccffceef"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
+    },
+    {
+      "id": "lucia-8803980eaa11f3ec",
+      "character": "lucia",
+      "name": "Minimalist",
+      "label": "42153f8b",
+      "description": "Lucia saved outfit · 4 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x93388de0"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x97ad64dc"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x608c6cf0"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x4f4a1246"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x42153f8b"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {
+        "4f4a1246": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 1330254406,
+            "$0x12ae4287": 1603106597,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 1155669136
+          }
+        }
+      },
+      "nonWardrobePieceIds": [
+        "608c6cf0",
+        "93388de0",
+        "97ad64dc"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
+    },
+    {
       "id": "lucia-ea2aa6a054d38fbc",
       "character": "lucia",
       "name": "Minimalist",
@@ -3235,6 +3516,402 @@
         "ac9949e0",
         "cba8f54a"
       ]
+    },
+    {
+      "id": "lucia-a69448605970c7f2",
+      "character": "lucia",
+      "name": "Party",
+      "label": "7332ab2e",
+      "description": "Lucia saved outfit · 2 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x39d4343a"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa08c4ee2"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x7332ab2e"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "39d4343a",
+        "a08c4ee2"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
+    },
+    {
+      "id": "lucia-89b454f951adaf8c",
+      "character": "lucia",
+      "name": "Patient",
+      "label": "464d7c8b",
+      "description": "Lucia saved outfit · 1 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0xa9de4911"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x464d7c8b"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "a9de4911"
+      ]
+    },
+    {
+      "id": "lucia-1ae643adc26118f7",
+      "character": "lucia",
+      "name": "Police",
+      "label": "6d7920f8",
+      "description": "Lucia saved outfit · 7 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x72e81543"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa1f3e038"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x24fa27f3"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xbc6fec64"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x013863ac"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xbc3515b9"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xccffceef"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x6d7920f8"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "013863ac",
+        "24fa27f3",
+        "72e81543",
+        "a1f3e038",
+        "bc3515b9",
+        "bc6fec64",
+        "ccffceef"
+      ]
+    },
+    {
+      "id": "lucia-6817b440fb34632d",
+      "character": "lucia",
+      "name": "Prisoner",
+      "label": "16df4992",
+      "description": "Lucia saved outfit · 5 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x375af2f1"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xf4d3656b"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x208bd7c4"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xe5690c42"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x2b487652"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xfc2ef652"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x16df4992"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "208bd7c4",
+        "375af2f1",
+        "e5690c42",
+        "f4d3656b",
+        "fc2ef652"
+      ]
+    },
+    {
+      "id": "lucia-909792d5660f23d7",
+      "character": "lucia",
+      "name": "SWAT",
+      "label": "d54c587f",
+      "description": "Lucia saved outfit · 13 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0x46c38801"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0xc8619955"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xdb28e96f"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x42a3d3f3"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x8c7cb855"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x41096158"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xb66db61e"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x0ce3804e"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0xf8a80346"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x4336720c"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xe5783f10"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x1e2f0834"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xccffceef"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x503f1ff3"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xe91b96f1"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa7f9a1af"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa90dd138"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0xd54c587f"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {
+        "a90dd138": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 2836255032,
+            "$0x12ae4287": 1730017037,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 0
+          }
+        }
+      },
+      "nonWardrobePieceIds": [
+        "0ce3804e",
+        "41096158",
+        "42a3d3f3",
+        "4336720c",
+        "46c38801",
+        "8c7cb855",
+        "a7f9a1af",
+        "b66db61e",
+        "ccffceef",
+        "db28e96f",
+        "e5783f10",
+        "e91b96f1"
+      ]
+    },
+    {
+      "id": "lucia-c7dbafbd5aab3a64",
+      "character": "lucia",
+      "name": "Underwear",
+      "label": "4ea07f02",
+      "description": "Lucia saved outfit · 2 recorded pieces",
+      "group": {
+        "$0xfb5bb20d": [
+          {
+            "$0x65121749": {
+              "$data": "0xc0c41438"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xde83cfed"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          }
+        ],
+        "$0x890aca98": [],
+        "$0xce95106e": {
+          "$data": "0x4ea07f02"
+        },
+        "$0xd690d968": 0
+      },
+      "wardrobe": {},
+      "nonWardrobePieceIds": [
+        "c0c41438",
+        "de83cfed"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
     },
     {
       "id": "lucia-57dfb7083b98fbf7",
@@ -3923,16 +4600,64 @@
       ]
     },
     {
-      "id": "lucia-89b454f951adaf8c",
+      "id": "lucia-7f2b13dbb6432d4b",
       "character": "lucia",
-      "name": "Patient",
-      "label": "464d7c8b",
-      "description": "Lucia saved outfit · 1 recorded pieces",
+      "name": "Unknown outfit 19",
+      "label": "ba4c33bc",
+      "description": "Lucia saved outfit · 7 recorded pieces · police-style appearance; name unconfirmed",
       "group": {
         "$0xfb5bb20d": [
           {
             "$0x65121749": {
-              "$data": "0xa9de4911"
+              "$data": "0x7010c858"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xd5c94f6b"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x3d38c670"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x4f4a1246"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0x6539db49"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x44e21c90"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xc3a087dc"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x84ad9a62"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xa91a1d63"
             },
             "$0x3eaddcd7": {
               "$data": "0x44e21c90"
@@ -3941,108 +4666,69 @@
         ],
         "$0x890aca98": [],
         "$0xce95106e": {
-          "$data": "0x464d7c8b"
+          "$data": "0xba4c33bc"
         },
         "$0xd690d968": 0
       },
-      "wardrobe": {},
-      "nonWardrobePieceIds": [
-        "a9de4911"
-      ]
-    },
-    {
-      "id": "lucia-1ae643adc26118f7",
-      "character": "lucia",
-      "name": "Police",
-      "label": "6d7920f8",
-      "description": "Lucia saved outfit · 7 recorded pieces",
-      "group": {
-        "$0xfb5bb20d": [
-          {
-            "$0x65121749": {
-              "$data": "0x72e81543"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xa1f3e038"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x24fa27f3"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xbc6fec64"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x013863ac"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xbc3515b9"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xccffceef"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
+      "wardrobe": {
+        "4f4a1246": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 1330254406,
+            "$0x12ae4287": 1603106597,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 1155669136
           }
-        ],
-        "$0x890aca98": [],
-        "$0xce95106e": {
-          "$data": "0x6d7920f8"
         },
-        "$0xd690d968": 0
+        "6539db49": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 1698290505,
+            "$0x12ae4287": 201743428,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 1155669136
+          }
+        },
+        "c3a087dc": {
+          "table": 4,
+          "values": {
+            "$0xbe8e255c": 3282077660,
+            "$0x12ae4287": 2840386755,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false,
+            "$0x9dac6294": 1773560948
+          }
+        }
       },
-      "wardrobe": {},
       "nonWardrobePieceIds": [
-        "013863ac",
-        "24fa27f3",
-        "72e81543",
-        "a1f3e038",
-        "bc3515b9",
-        "bc6fec64",
-        "ccffceef"
-      ]
+        "3d38c670",
+        "7010c858",
+        "a91a1d63",
+        "d5c94f6b"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
     },
     {
-      "id": "lucia-6817b440fb34632d",
+      "id": "lucia-d28f880a32974759",
       "character": "lucia",
-      "name": "Prisoner",
-      "label": "16df4992",
+      "name": "Work",
+      "label": "7e756dca",
       "description": "Lucia saved outfit · 5 recorded pieces",
       "group": {
         "$0xfb5bb20d": [
           {
             "$0x65121749": {
-              "$data": "0x375af2f1"
+              "$data": "0xf0ded209"
+            },
+            "$0x3eaddcd7": {
+              "$data": "0x8b3a54bc"
+            }
+          },
+          {
+            "$0x65121749": {
+              "$data": "0xe99aead9"
             },
             "$0x3eaddcd7": {
               "$data": "0x44e21c90"
@@ -4050,7 +4736,7 @@
           },
           {
             "$0x65121749": {
-              "$data": "0xf4d3656b"
+              "$data": "0x024729fc"
             },
             "$0x3eaddcd7": {
               "$data": "0x44e21c90"
@@ -4058,7 +4744,7 @@
           },
           {
             "$0x65121749": {
-              "$data": "0x208bd7c4"
+              "$data": "0xe6c064f9"
             },
             "$0x3eaddcd7": {
               "$data": "0x44e21c90"
@@ -4066,15 +4752,7 @@
           },
           {
             "$0x65121749": {
-              "$data": "0xe5690c42"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x2b487652"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xfc2ef652"
+              "$data": "0xdef65190"
             },
             "$0x3eaddcd7": {
               "$data": "0x44e21c90"
@@ -4083,164 +4761,19 @@
         ],
         "$0x890aca98": [],
         "$0xce95106e": {
-          "$data": "0x16df4992"
+          "$data": "0x7e756dca"
         },
         "$0xd690d968": 0
       },
       "wardrobe": {},
       "nonWardrobePieceIds": [
-        "208bd7c4",
-        "375af2f1",
-        "e5690c42",
-        "f4d3656b",
-        "fc2ef652"
-      ]
-    },
-    {
-      "id": "lucia-909792d5660f23d7",
-      "character": "lucia",
-      "name": "SWAT",
-      "label": "d54c587f",
-      "description": "Lucia saved outfit · 13 recorded pieces",
-      "group": {
-        "$0xfb5bb20d": [
-          {
-            "$0x65121749": {
-              "$data": "0x46c38801"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0xc8619955"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xdb28e96f"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x42a3d3f3"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x8c7cb855"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x41096158"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xb66db61e"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x0ce3804e"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0xf8a80346"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0x4336720c"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xe5783f10"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x1e2f0834"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xccffceef"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x503f1ff3"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xe91b96f1"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xa7f9a1af"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          },
-          {
-            "$0x65121749": {
-              "$data": "0xa90dd138"
-            },
-            "$0x3eaddcd7": {
-              "$data": "0x44e21c90"
-            }
-          }
-        ],
-        "$0x890aca98": [],
-        "$0xce95106e": {
-          "$data": "0xd54c587f"
-        },
-        "$0xd690d968": 0
-      },
-      "wardrobe": {
-        "a90dd138": {
-          "table": 4,
-          "values": {
-            "$0xbe8e255c": 2836255032,
-            "$0x12ae4287": 1730017037,
-            "$0xe3fead7a": 1,
-            "$0x63b44f39": false,
-            "$0x9dac6294": 0
-          }
-        }
-      },
-      "nonWardrobePieceIds": [
-        "0ce3804e",
-        "41096158",
-        "42a3d3f3",
-        "4336720c",
-        "46c38801",
-        "8c7cb855",
-        "a7f9a1af",
-        "b66db61e",
-        "ccffceef",
-        "db28e96f",
-        "e5783f10",
-        "e91b96f1"
-      ]
+        "024729fc",
+        "def65190",
+        "e6c064f9",
+        "e99aead9",
+        "f0ded209"
+      ],
+      "nameEvidence": "User in-game observation in handoff, 2026-12-04; Loungewear and Minimalist are user descriptive names."
     }
   ]
 }

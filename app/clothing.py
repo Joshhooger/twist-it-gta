@@ -7,6 +7,7 @@ ACTORS={'lucia':0xd058819f,'jason':0x072b3ff4}
 CURRENT_OUTFIT=25
 SLOTS=(8,12,15,17,19,20,22,23,29,30)
 LABELS={0x7ef06adb:'Colossus',0xbae85d3d:'Officer XXX',0x819df5f2:'Diver',0x214a3550:'Diver',0xa1c4c511:'Everyday Casual',0x59d2b6b9:'Leonida Woman',0xbc77fc9b:'Fishing Gear',0xd54c587f:'SWAT',0x473dc3de:'Football',0xe4cdbfa1:'Nudist 2'}
+OBSERVED_LABELS={'lucia':{0x1d4c359d:'Loungewear',0x421300d2:'Beach',0x42153f8b:'Minimalist',0x4ea07f02:'Underwear',0x7332ab2e:'Party',0x7e756dca:'Work'},'jason':{0x58025cd5:'Hiker'}}
 WS = b' \t\r\n'
 
 class P:
@@ -111,7 +112,7 @@ def read(data):
         groups=_groups(raw,actor);slots=[]
         for i in SLOTS:
             g=groups[i];pieces=get(g['node'],'$0xfb5bb20d')[3][1]
-            slots.append({'group':str(g['key']),'slot':i,'label':g['label'],'name':LABELS.get(g['label'],('Outfit %08X'%g['label']) if g['label'] else 'Empty slot'),'pieces':len(pieces)})
+            slots.append({'group':str(g['key']),'slot':i,'label':g['label'],'name':OBSERVED_LABELS.get(name,{}).get(g['label']) or LABELS.get(g['label'],('Outfit %08X'%g['label']) if g['label'] else 'Empty slot'),'pieces':len(pieces)})
         characters.append({'key':name,'name':name.title(),'slots':slots})
     return {'characters':characters,'missingGarmentRule':'experimental; not automatically granting garments'}
 

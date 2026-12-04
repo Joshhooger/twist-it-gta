@@ -1,3 +1,7 @@
+## New captured choices and export names
+
+56 total variants: 34 Lucia, 22 Jason. Added Lucia Loungewear, Beach, Minimalist, Underwear, Party, Work and Unknown outfit 19 (police-style, name unconfirmed); Jason Hiker. Character-specific observed labels retained; Loungewear and Minimalist are user descriptions. Known non-displaying Lucia groups CE89D667 and DE981511 are not included. Exported copies use the original base name plus -edited-dec or -edited-enc, with collision numbers before that suffix.
+
 ## Corrected slot layout — December 4
 
 There are **10 saved outfit slots**, not 11. Group 25 is the currently worn outfit. Prebuilt additions, donor copying and ownership merges exclude it. First Outfits Test installer (build 20261204T122811Z) is superseded by Outfits Test 2. Tests explicitly refuse group 25 as a copy target and exercise a full set of ten saved slots with the current outfit left untouched. The 48 captured configurations remain available as recipes; some variants are still not validated in-game.

@@ -52,3 +52,5 @@ Prebuilt outfits (December 4): Clothing has 48 captured outfit variants, added t
 Outfits Test 2 corrects the layout to ten saved slots. Group 25 is the worn outfit and is preserved. First Outfits Test installer superseded.
 
 Export filenames retain the uploaded base name and end in `-edited-dec` or `-edited-enc`, derived from the current package format. Old terminal format labels are removed; collision numbers precede the suffix.
+
+December 4 outfit update: 56 variants (34 Lucia, 22 Jason), including the additional named options from in-game observations. Names are character-specific; descriptive user names are marked in the reference data.

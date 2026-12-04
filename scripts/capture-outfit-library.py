@@ -32,7 +32,7 @@ def capture(inputs,labels):
                             raise ValueError('Outfit wardrobe piece has child rows; capture a subtree before supporting it')
                         values={k:v for k,v in row['data'].items() if k not in (w.ID,w.PARENT)}
                         recipes[f'{spec:08x}']={'table':row['table'],'values':values}
-                    name=labels.get(g['label']) or c.LABELS.get(g['label']) or f'Outfit {g["label"]:08X}'
+                    name=c.OBSERVED_LABELS.get(who,{}).get(g['label']) or labels.get(g['label']) or c.LABELS.get(g['label']) or f'Outfit {g["label"]:08X}'
                     entry={'id':key,'character':who,'name':name,'label':f'{g["label"]:08x}',
                            'description':f'{who.title()} saved outfit · {len(pieces)} recorded pieces',
                            'group':group,'wardrobe':recipes,'nonWardrobePieceIds':unmatched}
