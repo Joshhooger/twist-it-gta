@@ -1,3 +1,7 @@
+## Corrected slot layout — December 4
+
+There are **10 saved outfit slots**, not 11. Group 25 is the currently worn outfit. Prebuilt additions, donor copying and ownership merges exclude it. First Outfits Test installer (build 20261204T122811Z) is superseded by Outfits Test 2. Tests explicitly refuse group 25 as a copy target and exercise a full set of ten saved slots with the current outfit left untouched. The 48 captured configurations remain available as recipes; some variants are still not validated in-game.
+
 # Prebuilt outfits — December 4, 2026
 
 Clothing → Prebuilt outfits → Load outfits → choose character → choose outfit → Add outfit. Uses the first empty saved-outfit slot, adds captured matching missing wardrobe leaves and keeps filled slots. Whole-group copy with ownership additions was reported confirmed in game in the December 4 handoff; individual captured variants remain experimental. Unknown names follow the user’s numbered Unknown outfit convention.

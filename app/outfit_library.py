@@ -47,7 +47,7 @@ def read(data):
                 try:missing=_missing(entry,inv,children)
                 except ValueError as e:reason=str(e)
                 if owned:reason='Already in saved outfits'
-                elif not empty:reason='All 11 outfit slots are filled'
+                elif not empty:reason='All 10 outfit slots are filled'
                 entries.append({k:entry[k] for k in ('id','name','description','label')}|{'alreadySaved':owned,'canAdd':not reason,'reason':reason,'wardrobeItemsToAdd':len(missing)})
             characters.append({'key':who,'name':who.title(),'emptySlots':len(empty),'entries':entries,'inventoryProblem':order_problem})
         except (ValueError,KeyError,AssertionError) as e:
@@ -60,7 +60,7 @@ def add(data,who,key):
     if not entry or entry['character']!=who:raise ValueError('Choose a prebuilt outfit for this character')
     save,invs,index,inv,ward,children,raw,groups,slots,empty=_state(data,who)
     if any(_group(raw,g)==entry['group'] for g in slots if g['label']):raise ValueError('This outfit is already saved; nothing changed')
-    if not empty:raise ValueError('All 11 outfit slots are filled; nothing was overwritten')
+    if not empty:raise ValueError('All 10 outfit slots are filled; nothing was overwritten')
     missing=_missing(entry,inv,children) # Validate all recipes before changing anything.
     other=copy.deepcopy(invs[:index]+invs[index+1:])
     before_rows={r['data'][w.ID]:copy.deepcopy(r['data']) for r in w.check(inv)}

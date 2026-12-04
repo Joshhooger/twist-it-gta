@@ -12,6 +12,9 @@ def refused(fn,text):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('package');p.add_argument('--member',required=True);q=p.parse_args()
     path=Path(q.package);original=path.read_bytes();data=backend.one(backend.members(path),q.member)
+    assert c.CURRENT_OUTFIT==25 and 25 not in c.SLOTS and len(c.SLOTS)==10
+    worn=c._groups(c.block(data,c.APPEARANCE),c.ACTORS['jason'])[25]
+    refused(lambda:c.copy_outfit(data,data,'jason',worn['key'],worn['key']),'valid target slot')
     checked=[]
     for entry in o.LIBRARY['entries']:
         who=entry['character'];out,report=o.add(data,who,entry['id'])
@@ -22,10 +25,10 @@ if __name__=='__main__':
         other='jason' if who=='lucia' else 'lucia'
         refused(lambda:o.add(data,other,entry['id']),'this character')
         checked.append({'id':entry['id'],'name':entry['name'],**report})
-    # Full slots are never overwritten, and this path preserves all eleven groups.
+    # Full slots are never overwritten, and this path preserves all ten groups.
     full=data
-    for entry in [e for e in o.LIBRARY['entries'] if e['character']=='jason'][:11]:full,_=o.add(full,'jason',entry['id'])
-    next_entry=[e for e in o.LIBRARY['entries'] if e['character']=='jason'][11]
+    for entry in [e for e in o.LIBRARY['entries'] if e['character']=='jason'][:10]:full,_=o.add(full,'jason',entry['id'])
+    next_entry=[e for e in o.LIBRARY['entries'] if e['character']=='jason'][10]
     refused(lambda:o.add(full,'jason',next_entry['id']),'filled')
     # Refuse unknown wardrobe schemas before any output is returned.
     e=next(e for e in o.LIBRARY['entries'] if e['wardrobe']);key=next(iter(e['wardrobe']));saved=copy.deepcopy(e['wardrobe'][key])

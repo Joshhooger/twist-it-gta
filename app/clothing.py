@@ -4,7 +4,8 @@ from save_blocks import block,replace
 
 APPEARANCE=0x9653b39d
 ACTORS={'lucia':0xd058819f,'jason':0x072b3ff4}
-SLOTS=(8,12,15,17,19,20,22,23,25,29,30)
+CURRENT_OUTFIT=25
+SLOTS=(8,12,15,17,19,20,22,23,29,30)
 LABELS={0x7ef06adb:'Colossus',0xbae85d3d:'Officer XXX',0x819df5f2:'Diver',0x214a3550:'Diver',0xa1c4c511:'Everyday Casual',0x59d2b6b9:'Leonida Woman',0xbc77fc9b:'Fishing Gear',0xd54c587f:'SWAT',0x473dc3de:'Football',0xe4cdbfa1:'Nudist 2'}
 WS = b' \t\r\n'
 
@@ -135,9 +136,9 @@ def copy_outfit(data,donor,character,target_group,donor_group):
 def merge_ownership(data,donor):
     traw=block(data,APPEARANCE);draw=block(donor,APPEARANCE);changes=[];added=0
     for actor in ACTORS.values():
-        targets=_groups(traw,actor);sources={g['key']:g for i,g in enumerate(_groups(draw,actor)) if i not in SLOTS and not g['label']}
+        targets=_groups(traw,actor);sources={g['key']:g for i,g in enumerate(_groups(draw,actor)) if i not in (*SLOTS,CURRENT_OUTFIT) and not g['label']}
         for i,t in enumerate(targets):
-            if i in SLOTS or t['label'] or t['key'] not in sources:continue
+            if i in (*SLOTS,CURRENT_OUTFIT) or t['label'] or t['key'] not in sources:continue
             d=sources[t['key']];ta=get(t['node'],'$0xfb5bb20d');da=get(d['node'],'$0xfb5bb20d')
             def signature(raw,node):
                 a=get(node,'$0x65121749');b=get(node,'$0x3eaddcd7')
