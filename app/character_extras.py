@@ -200,3 +200,40 @@ def reopen_events(data):
         raise ValueError('The missed events are already re-opened; nothing changed')
     from save_blocks import replace
     return replace(data, {SOCIAL: w.dumps(obj)}), {'reopened': done}
+
+
+def apply_all(data):
+    """Apply the four available quick actions in memory; caller commits once or not at all."""
+    state = read(data)
+    bars = state.get('bars', [])
+    operations = []
+    skipped = []
+    if state.get('barsProblem') or not bars or any(b['lowest'] is None for b in bars):
+        skipped.append({'action': 'bars', 'reason': state.get('barsProblem') or 'Bar lengths unavailable'})
+    elif any(b['lowest'] < b['max'] for b in bars):
+        operations.append(('bars', fill_bars))
+    if any(c['have'] < c['most'] for c in state['consumables']):
+        operations.append(('consumables', fill_consumables))
+    if any(not g['owned'] for g in state['gyms']):
+        operations.append(('gyms', add_gyms))
+    events = [e for e in state['events'] if e['available']]
+    if any(not e['reopened'] for e in events):
+        operations.append(('events', reopen_events))
+    elif not events:
+        skipped.append({'action': 'events', 'reason': 'No supported missed event is available in this slot'})
+    if not operations:
+        raise ValueError('Everything available is already filled or added; nothing changed')
+    after = data
+    details = {}
+    for key, operation in operations:
+        after, details[key] = operation(after)
+    checked = read(after)
+    done = {
+        'bars': bool(checked['bars']) and all(b['lowest'] is not None and b['lowest'] >= b['max'] for b in checked['bars']),
+        'consumables': all(c['have'] >= c['most'] for c in checked['consumables']),
+        'gyms': all(g['owned'] for g in checked['gyms']),
+        'events': all(e['reopened'] for e in checked['events'] if e['available']),
+    }
+    if not all(done[key] for key, _ in operations):
+        raise ValueError('A quick action did not read back; nothing was saved')
+    return after, {'applied': [key for key, _ in operations], 'details': details, 'skipped': skipped}

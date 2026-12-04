@@ -256,6 +256,9 @@ def main(q):
   if q['op']=='outfit_copy':after,extra=CLOTHING.copy_outfit(before,donor,q['character'],q['target_group'],q['donor_group'])
   else:after,extra=CLOTHING.add_clothing(before,donor,repair=q.get('repair') is True)
   m.Save(after)
+ elif q['op']=='charextras_apply_all':
+  if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the quick actions first')
+  after,extra=CHAREX.apply_all(before);m.Save(after)
  elif q['op'] in ('bars_fill','consumables_fill','gyms_add','clothing_add_all','events_reopen','gunfinishes_add'):
   if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge this edit first')
   if q['op']=='bars_fill':after,extra=CHAREX.fill_bars(before)
