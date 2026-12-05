@@ -56,11 +56,9 @@ class ConsoleTransfer {
   const i=this.installed(),c=this.config(i),console=this.consoles.find(x=>x.hostId===hostId);
   if(!console)throw Error('Find and select your console first.');
   const {resolveMetadata}=this.requireModule(path.join(i.asar,'electron/download_layout.cjs'));
-  // A restored profile must never silently substitute for the selected live console.
-  const profile=path.basename(c.output).toUpperCase()===console.hostId.toUpperCase()?c.output:path.join(c.output,console.hostId.toUpperCase());
-  const metadata=resolveMetadata('',profile);
-  if(!fs.existsSync(metadata))throw Error('Browse this console once in GarlicTransfer to obtain its users, then try again.');
+  const metadata=require('./console-user-metadata.cjs').resolveUserMetadata(c.output,console.hostId,resolveMetadata);
   const result=await this.helper(i,{op:'users',metadata});
+  if(!Array.isArray(result.users)||!result.users.length)throw Error('This PS5 has no saved players with a usable PSN account ID. Browse its save list in GarlicTransfer while signed into the player, close GarlicTransfer, then Refresh players.');
   return {...result,metadata};
  }
  async currentConsole(hostId){let console=this.consoles.find(x=>x.hostId===hostId);if(!console)throw Error('Choose your PS5 first.');if(Date.now()-console.seen>180000){await this.discover();console=this.consoles.find(x=>x.hostId===hostId);if(!console)throw Error('Your selected PS5 is not reachable. Turn it on, then click Review transfer to retry. I will not select another console.');}return console;}

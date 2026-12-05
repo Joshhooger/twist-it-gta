@@ -7,10 +7,29 @@ def main(q):
     if not (root/'poc/dt_metadata.py').is_file():raise ValueError('Install GarlicTransfer 0.4.0 or newer first')
     sys.path.insert(0,str(root))
     if q['op']=='users':
-        from poc.dt_resign import account_id_hex
         metadata=Path(q['metadata']).resolve()
-        with sqlite3.connect(metadata.as_uri()+'?mode=ro',uri=True) as db:
-            rows=db.execute('SELECT user_id,user_name,login_id,online_id FROM user_info_tbl').fetchall()
+        if metadata.name=='manifest.json':
+            from poc.dt_console_manifest import manifest_users
+            rows=manifest_users(metadata)
+            users=[]
+            for row in rows:
+                account=row.get('accountId')
+                if not isinstance(account,str) or len(account)!=16:continue
+                try:
+                    if not int(account,16):continue
+                except ValueError:continue
+                users.append({'id':row['id'],'name':row['name'],'account':account.lower()})
+            return {'users':users,'format':'console-manifest','unavailable':len(rows)-len(users)}
+        from poc.dt_resign import account_id_hex
+        # Upstream handles Unicode/OneDrive SQLite paths with a readable-copy fallback.
+        try:
+            from poc.dt_resign import _robust_query
+        except ImportError:
+            _robust_query=None
+        sql='SELECT user_id,user_name,login_id,online_id FROM user_info_tbl'
+        if _robust_query:rows=_robust_query(metadata,sql)
+        else:
+            with sqlite3.connect(metadata.as_uri()+'?mode=ro',uri=True) as db:rows=db.execute(sql).fetchall()
         users=[]
         for ident,name,login,online in rows:
             uid=f'{ident:08x}'
@@ -19,7 +38,7 @@ def main(q):
                 if len(account)!=16 or int(account,16)==0:continue
             except Exception:continue
             users.append({'id':uid,'name':name or login or online or uid,'account':account.lower()})
-        return {'users':users}
+        return {'users':users,'format':'legacy-sqlite','unavailable':len(rows)-len(users)}
     if q['op']=='prepare':
         from poc.dt_export_zip import extract_for_upload
         from poc.dt_metadata import create_external_save
