@@ -25,12 +25,12 @@ GOLD = 4
 LINES = {
     'videogames': "Video games played", 'meditation': 'Meditation spots', 'hoops': 'Basketball hoops',
     'racechallenges': 'Race challenge gold medals', 'shootingranges': 'Shooting range gold medals',
-    'races': "Unique races won + Hit 'n' Run VC records (underglow unlock unresolved)", 'pool': 'Pool opponents defeated',
+    'races': "Unique races won + Hit 'n' Run VC (front/rear underglow)", 'pool': 'Pool opponents defeated',
     'minigolf': 'Mini golf locations played', 'drones': 'Drone time trials', 'bret': "Bret's target decks",
 }
 HOOP_COUNTIES = {'basketballhoopsvicedalecounty': 49, 'basketballhoopsmarianacounty': 18, 'basketballhoopskellycounty': 14,
                  'basketballhoopsleonardcounty': 14, 'basketballhoopslummoxcounty': 5}
-RACE_GROUPS = {'vcgroup': 9, 'thrillbillymudclubgroup': 8, 'gellhornracewaygroup': 11, 'hamletboonespeedwaygroup': 2,
+RACE_GROUPS = {'vcgroup': 10, 'thrillbillymudclubgroup': 8, 'gellhornracewaygroup': 11, 'hamletboonespeedwaygroup': 2,
                'ambrosiagroup': 2, 'lcgroup': 8}
 RACE_CHALLENGES = {0x5f1c728d, 0x751cc590, 0x83bc934e, 0x9caae678, 0xf1ce4060, 0x5d16f293} | {J(n) for n in (
     'gellhornracewaydragstrip', 'mountkalagadownhillmtb', 'hamletbackyardbmx', 'mudclubairtime', 'mudclubhillclimb',
@@ -46,7 +46,9 @@ DRONE_VENUES = {'ambrosia', 'balsero', 'buckskinswamp', 'capri', 'daltonisland',
 # Hit 'n' Run VC best finishes (ContentPools pool 84f50707 and ScriptContentPersistent), as a game save holds them
 POOLS, PERSISTENT, VC_POOL = 0xba7a26ca, 0xc5c89169, '0x84f50707'
 FINISHED, FIRST, SECOND, THIRD = 0x5bf7f75e, 0x6d65fff1, 0x7437b693, 0xafe8c284
-VC_CONTENT = (6334385001094751131, 521774534752102351, 3380810845478347079, 373054022393986083, 3450806930772571095,
+# Ten VC race IDs, matched to the raced reference; full write confirmed in game 2026-12-05.
+VC_CONTENT = (566092368577751366, 5011198388505251623, 6317117338289436623,
+              6334385001094751131, 521774534752102351, 3380810845478347079, 373054022393986083, 3450806930772571095,
               2413104552787650522, 5902656830207047447)
 VC_BEST = (0x7a5097fc, 0x46c130e2, 0xa798728b, 0x6ad2f905, 0x6fcc02f7, 0xb4c441aa, 0x13977f4f)
 HOOP_TABLE_BLOCK = 0xe4fcc5fa
@@ -117,9 +119,10 @@ def _plan(data, keys):
         per_race = lambda i, h: i and not i.endswith('group')
         races = q.pick('raceswon', item=per_race, scope=story)
         at_least(races, 1); at_least(q.pick('racesplayed', item=per_race, scope=story), 1)
+        at_least(q.pick('racescompleted', item=per_race, scope=story), 1)
         for group, size in RACE_GROUPS.items():
             g = lambda i, h, n=group: i == n
-            for stat in ('uniqueraceswon', 'uniqueracesplayed', 'firstplacereached', 'raceswon', 'racesplayed'):
+            for stat in ('uniqueraceswon', 'uniqueracesplayed', 'firstplacereached', 'raceswon', 'racesplayed', 'racescompleted'):
                 at_least(q.pick(stat, item=g, scope=story), size)
         at_least(q.pick('uniqueraceswon', item=lambda i, h: i == '', scope=story), len(races))
     if 'pool' in keys:
