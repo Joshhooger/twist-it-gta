@@ -6,7 +6,8 @@ checks={
  'provenance.py':["PREFIX='86000006669'",'def scan(data):'],
  'cars/gta6-cars.js':['let next = 8600000666900000000n','8600000666999999999n'],
  'cars/native/native-street.bundle.js':['let o=8600000666900000000n','o<=8600000666999999999n'],
- 'engine.cjs':["op:'brand_icons'","operation==='encrypt'",'this.preparing.delete(s.id)'],
+ 'backend.py':['normalize_ps5_allocation(files)','branded,icons=replace_icons(normalized'],
+ 'engine.cjs':["op:'prepare_encryption'","operation==='encrypt'",'this.preparing.delete(s.id)'],
 }
 for name,fragments in checks.items():
  text=(APP/name).read_text(encoding='utf-8')

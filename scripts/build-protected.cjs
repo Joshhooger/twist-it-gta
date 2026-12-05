@@ -47,7 +47,7 @@ function replace(text,a,b){if(!text.includes(a))throw Error('Build integration a
   count++;console.log('Packaged readable JavaScript:',path.relative(STAGE,file));
  }
  const sourceHash=crypto.createHash('sha256').update(fs.readFileSync(path.join(APP,'engine.cjs'))).digest('hex');
- write(path.join(STAGE,'BUILD-INFO.json'),JSON.stringify({version:JSON.parse(fs.readFileSync(path.join(APP,'package.json'))).version,releaseLabel:'2.2',channel:'release',buildId:stamp,editingCore:'Nuitka native compiled',interface:'readable JavaScript',obfuscated:false,javascriptFiles:count,sourceEngineSha256:sourceHash,signed:false},null,2));
+ write(path.join(STAGE,'BUILD-INFO.json'),JSON.stringify({version:JSON.parse(fs.readFileSync(path.join(APP,'package.json'))).version,releaseLabel:JSON.parse(fs.readFileSync(path.join(APP,'package.json'))).version,channel:'release',buildId:stamp,editingCore:'Nuitka native compiled',interface:'readable JavaScript',obfuscated:false,javascriptFiles:count,sourceEngineSha256:sourceHash,signed:false},null,2));
  fs.mkdirSync(OUT,{recursive:true});
  for(const e of fs.readdirSync(TEMPLATE,{withFileTypes:true}))if(e.name!=='resources')fs.cpSync(path.join(TEMPLATE,e.name),path.join(OUT,e.name),{recursive:true});
  fs.mkdirSync(path.join(OUT,'resources'),{recursive:true});
