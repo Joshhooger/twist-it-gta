@@ -12,6 +12,8 @@
   $('account').disabled=repairing;$('customAccount').disabled=repairing;
  }
  button.onclick=()=>act(()=>api('repairCloud',{id:activeId,account:targetAccount(),revision:active()?.revision}),'Cloud repair started. Progress updates here automatically.');
+ const importButton=document.createElement('button');importButton.id='encryptedImportRepair';importButton.className='secondary';importButton.textContent='Fix cloud download instead';$('encryptedImportLater').before(importButton);
+ importButton.onclick=()=>{const dialog=$('encryptedImportDialog'),id=dialog.dataset.session;dialog.close();if(id!==activeId)return;showTab('finish');window.dispatchEvent(new CustomEvent('twist-cloud-repair-selected'));$('account').focus();status('Check the receiving player, then click Fix cloud download.');};
  const previousButtons=buttonState;buttonState=function(){previousButtons();state();};
  const previousRender=render;render=function(){previousRender();state();};
  window.addEventListener('twist-account-changed',state);state();

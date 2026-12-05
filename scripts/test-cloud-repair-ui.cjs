@@ -13,7 +13,7 @@ const ROOT=path.resolve(__dirname,'..'),BUILD=path.join(ROOT,'build'),info=requi
  document.querySelectorAll('dialog[open]').forEach(d=>d.close());
  const id='11111111-1111-4111-8111-111111111111',target='2222222222222222';
  const test={id,name:'Cloud repair UI test.zip',revision:0,format:'encrypted',history:[],jobs:[],hasMetadata:false,summary:{files:1,encrypted_containers:1,encrypted_names:['sdimg_SAVEDATASARC0000'],saves:[],accounts:[]}};
- sessions.set(id,test);choose(id);showTab('finish');$('customAccount').value='';$('account').value='';buttonState();
+ sessions.set(id,test);choose(id);await new Promise(r=>setTimeout(r,100));const importShortcutAvailable=!!$('encryptedImportRepair');$('encryptedImportDialog').dataset.session=id;$('encryptedImportRepair').onclick();showTab('finish');$('customAccount').value='';$('account').value='';buttonState();
  const requiresPlayer=$('fixCloudSave').disabled;$('customAccount').value=target;buttonState();
  if($('fixCloudSave').disabled)throw Error('Repair button not enabled');
  const originalApi=api,calls=[];api=async function(op,q){if(op==='repairCloud'){calls.push(q);return {...test,jobs:[{id:'repair-test',operation:'cloudrepair',phase:'decrypting',status:'processing',ready:false,started:new Date().toISOString()}]};}if(op==='poll'&&q.id===id)return active();return originalApi(op,q);};
@@ -23,10 +23,11 @@ const ROOT=path.resolve(__dirname,'..'),BUILD=path.join(ROOT,'build'),info=requi
  const controlsLocked=$('fixCloudSave').disabled&&$('account').disabled&&$('customAccount').disabled;
  setSession({...active(),jobs:[{...active().jobs[0],phase:'encrypting'}]});
  const encryptionShown=$('cloudRepairStatus').textContent.includes('encrypting');
- setSession({...active(),revision:1,signedAccount:target,history:[{label:'Fixed cloud save'}],jobs:[{...active().jobs[0],phase:'complete',status:'done',ready:true}]});
+ setSession({...active(),revision:1,finishedOutput:true,signedAccount:target,history:[{label:'Fixed cloud save'}],jobs:[{...active().jobs[0],phase:'complete',status:'done',ready:true}]});
  const completionShown=$('cloudRepairStatus').textContent.includes('Checked and encrypted')&&!$('customAccount').disabled;
  const friendlyLabel=$('jobs').textContent.includes('Fix cloud download');
- return {requiresPlayer,oneClickStarted,openingShown,controlsLocked,encryptionShown,completionShown,friendlyLabel};})()`);
+ if($('coachSkip'))$('coachSkip').click();document.querySelectorAll('dialog[open]').forEach(d=>d.close());
+ return {importShortcutAvailable,requiresPlayer,oneClickStarted,openingShown,controlsLocked,encryptionShown,completionShown,friendlyLabel};})()`);
  for(const [key,value] of Object.entries(report))assert(value,key);
  const widths=[];for(const width of [1400,1050]){await command('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});assert(await ev('document.documentElement.scrollWidth<=innerWidth'),'Overflow');widths.push(width);}
  let screenshot=false;try{const shot=await command('Page.captureScreenshot',{format:'png',fromSurface:true});fs.writeFileSync(path.join(BUILD,'cloud-repair-ui.png'),Buffer.from(shot.data,'base64'));screenshot=true;}catch(e){console.warn('Screenshot unavailable: '+e.message);}

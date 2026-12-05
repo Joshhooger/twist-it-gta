@@ -62,7 +62,7 @@
   if($('loaded').classList.contains('preparing')){card.hidden=true;clear();return;}
   if(job){show('#fileState',job.operation==='decrypt'?'Unlocking your save':'Preparing your console copy',window.twistJobText(job)+'. Editing and sending stay blocked while this job runs.',{kind:'WAIT',next:job.canStopWaiting?()=>window.twistStopWaiting():null,label:'Stop waiting'});return;}
   if(!s){if(prefs.coreDone){card.hidden=true;clear();return;}show('#getGta','Get your GTA VI save','Start here to download from your PS5. Already have a ZIP? Open ZIPs is also fine.');return;}
-  if(s.finishedOutput&&s.format==='encrypted'){fileAcknowledged=s.id;phase='finish';if(tab!=='finish')showTab('finish');}
+  if(s.finishedOutput&&s.format==='encrypted'){cloudRepairRequested=false;fileAcknowledged=s.id;phase='finish';if(tab!=='finish')showTab('finish');}
   if(fileAcknowledged!==s.id&&!prefs.coreDone){show('#fileName','This is your imported file','This is your save. We kept your original safe.',{next:()=>{fileAcknowledged=s.id;phase='slots';tick();}});return;}
   if(s.format==='encrypted'&&phase!=='finish'&&tab!=='finish'){
    show('#decryptQuick','Unlock it before editing','Click Decrypt to edit. A downloaded save normally does this automatically. This uses your own GarlicSaves key.');return;
@@ -72,6 +72,7 @@
    phase='finish';openedFinish=true;
    if($('consoleResignRequired')&&!$('consoleResignRequired').hidden){show('#consoleResignTarget','Prepare for the receiving player','The PS5 player differs from the account used for this package. Click the highlighted button to resign for that selected PS5 player. We will return to the transfer review when it finishes.');return;}
    if(!/^(?!0{16}$)[0-9a-f]{16}$/i.test(targetAccount())){const details=$('customAccount').closest('details');if(details.open){show('#customAccount','Add the player’s account ID','Paste the 16-character hexadecimal PSN account ID. This is not a username, password or GarlicSaves API key.');return;}show('#account','Choose the destination player','Choose a saved account. For a different person, open Add another player and paste their 16-character PSN account ID—not an API key.',{next:()=>{details.open=true;$('customAccount').focus();tick();},label:'Add another player'});return;}
+   if(cloudRepairRequested&&$('fixCloudSave')){show('#fixCloudSave','Fix cloud download','Click once. Twist It opens, checks and encrypts the save for the player above. Your original is kept.');return;}
    if(s.format!=='encrypted'){show('#encrypt','Encrypt for the selected player',s.consoleSource?.account===targetAccount().toLowerCase()?'Click Encrypt edits. Your downloaded player is already selected. No extra resign step is needed.':'Check the player above, then click Encrypt edits. This also signs the save for that player.');return;}
    if(s.signedAccount&&s.signedAccount!==targetAccount().toLowerCase()){show('#resign','You changed the destination player','This package was prepared for a different account. Click Resign for the newly selected account.');return;}
    const ownershipKey=s.id+':'+s.revision+':'+targetAccount();
@@ -107,6 +108,8 @@
  window.addEventListener('twist-console-state',e=>{transfer=e.detail;tick();});
  window.addEventListener('twist-upload-completed',()=>{prefs.coreDone=true;save();enabled=false;card.hidden=true;clear();});
  window.addEventListener('resize',position);window.addEventListener('scroll',position,true);
+ let cloudRepairRequested=false;
+ window.addEventListener('twist-cloud-repair-selected',()=>{cloudRepairRequested=true;fileAcknowledged=activeId;phase='finish';tick();});
  let started=false;
  const interval=setInterval(async()=>{if(!started){try{const r=await window.gta.run('startupStatus');if(!r.data?.finished)return;started=true;}catch{return;}}tick();},600);
  window.twistWalkthrough={status:()=>({enabled,phase,tab,step,highlight:anchor?.id||anchor?.getAttribute('data-tab')||null}),refresh:tick};
