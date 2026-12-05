@@ -154,7 +154,12 @@ function renderAmmo(){const el=$('ammoBody');el.replaceChildren();if(!amData)ret
  const fill=document.createElement('button');fill.className='secondary';fill.textContent='Fill every known type';panelEdit(fill,ctx);
  fill.onclick=()=>act(async()=>{const r=await api('ammoSet',{...checkedPanel(ctx),fill:true});
   setSession(r);amData=null;await reloadAmmo();return r;},'Ammunition topped up. Your original is retained.');
- el.append(fill);let who='';
+ el.append(fill);
+ const repair=document.createElement('button');repair.className='secondary';repair.textContent='Make owned weapon variants usable';panelEdit(repair,ctx);
+ repair.onclick=()=>act(async()=>{const r=await api('ammoSet',{...checkedPanel(ctx),repairVariants:true});setSession(r);await reloadAmmo();const result=document.createElement('p');result.className='muted';result.textContent=(r.report?.variantsFixed||0)+' owned variant states repaired.'+(r.report?.unlisted?.length?' '+r.report.unlisted.length+' owned variants are not in the save’s unlock lists; those were left unchanged.':'');$('ammoBody').prepend(result);return r;},'Owned variant unlock states checked.');el.append(repair);
+ const note=document.createElement('p');note.className='muted';note.textContent='Fill tops up existing ammo. Add missing ammo creates the ten ordinary ammo types for the chosen character; experimental. It does not add guns or explosives.';el.append(note);
+ for(const [ci,name] of [[0,'Lucia'],[1,'Jason']]){const add=document.createElement('button');add.className='secondary';add.textContent='Add missing ammo · '+name;panelEdit(add,ctx);add.onclick=()=>act(async()=>{const r=await api('ammoSet',{...checkedPanel(ctx),addMissing:true,characters:[ci]});setSession(r);await reloadAmmo();return r;},'Missing ordinary ammo checked.');el.append(add);}
+ let who='';
  for(const a of amData.ammo){if(a.who!==who){who=a.who;const h=document.createElement('p');h.style.margin='12px 0 2px';h.style.fontWeight='600';h.textContent=who;el.append(h);}
   const row=document.createElement('div');row.className='owned-row';
   const t=document.createElement('span');t.style.flex='1';t.textContent=a.label;

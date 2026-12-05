@@ -2,8 +2,8 @@
 
 Ammo is an ordinary inventory item: a row in inventory 0 (Lucia) or 1 (Jason) whose item id is the
 JOAAT of 'ammo_<type>' and whose slot is the JOAAT of 'slotid_ammo'. The quantity column is the
-number of rounds. Nothing is inserted: only the quantity of a row the character already has is
-changed, so a type they have never picked up stays absent.
+number of rounds. This module fills existing rows. weapon_inventory_fixes separately adds missing ordinary ammo
+using validated inventory rows and the character root.
 
 A full load is what the game itself refills to and will not sell past. The game clips anything
 higher when it loads the save, so this module only edits recognized types with known full-load

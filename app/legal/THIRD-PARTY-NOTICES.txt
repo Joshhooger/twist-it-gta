@@ -21,3 +21,5 @@ The software licence does not relicense separately supplied images, game artwork
 - Electron, Node.js, Python and Nuitka retain their respective upstream licences; packaged runtime licence files remain alongside the application. GarlicTransfer is installed and used separately; it is not relicensed by Twist It.
 
 This is a community tool, not endorsed by Rockstar Games, Take-Two, Sony, or the credited upstream authors. No warranty; see LICENSE.
+
+Weapon inventory fixes: ammo row creation and packed variant-state rules based on Save Garage by NotHGM, upstream dcdb5efa49f12a928abc99b80f22f10319478c39, engine/ammo.py and engine/weaponunlocks.py. variant-kit-ids.json is derived from its itemcatalog.py. GPL-3.0 with applicable unchanged NOTICE terms. Modified to use Twist It inventory validation and marked unique IDs. https://github.com/NotHGM/save-garage

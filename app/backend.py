@@ -10,7 +10,7 @@ MAX=512*1024*1024
 CATALOG=json.loads((ROOT/'weapon-catalog.json').read_text(encoding='utf8'))
 def _load(name):
  spec=importlib.util.spec_from_file_location(name,ROOT/(name+'.py'));mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod);return mod
-PLAYER=_load('gta6_player');VITALS=_load('vitals');WEAPONS=_load('weapons');DIAG=_load('diagnose');STATSN=_load('stats_named');MODS=_load('vehicle_mods');WMODS=_load('weapon_mods');LEVELS=_load('levels');EXTRAS=_load('extras');PROGRESS=_load('progress');AMMO=_load('ammo')
+PLAYER=_load('gta6_player');VITALS=_load('vitals');WEAPONS=_load('weapons');DIAG=_load('diagnose');STATSN=_load('stats_named');MODS=_load('vehicle_mods');WMODS=_load('weapon_mods');LEVELS=_load('levels');EXTRAS=_load('extras');PROGRESS=_load('progress');AMMO=_load('ammo');WREPAIR=_load('weapon_inventory_fixes')
 WEAPON_LIBRARY=json.loads((ROOT/'weapons-library.json').read_text(encoding='utf8'))
 CLOTH_CATALOG=_load('clothing_catalog');REMOVE_WEAPON=_load('weapon_removal');COMPARE=_load('save_compare');CLOTHING=_load('clothing');VEXTRA=_load('vehicle_extras');TOOLS=_load('tool_flags');CARCARE=_load('car_care');COMPLETE=_load('completion_lines');COMPENDIUM=_load('compendium');CHAREX=_load('character_extras');GUNFIN=_load('gun_finishes')
 def sha(b):return hashlib.sha256(b).hexdigest()
@@ -313,7 +313,11 @@ def main(q):
   after,extra=PROGRESS.set_line(before,str(q['line']),q['value'])
   m.Save(after)
  elif q['op']=='ammo_set':
-  after,extra=(AMMO.fill(before) if q.get('fill') else AMMO.set_ammo(before,q['changes']))
+  if q.get('repair_variants'):
+   after,extra=WREPAIR.repair_variants(before)
+  elif q.get('add_missing'):
+   after,added=WREPAIR.add_missing_ammo(before,q.get('characters',[0,1]));extra={'added':added}
+  else:after,extra=(AMMO.fill(before) if q.get('fill') else AMMO.set_ammo(before,q['changes']))
   m.Save(after)
  elif q['op']=='weapon_mod_set':
   import named_weapon_mods
@@ -360,8 +364,8 @@ def main(q):
    library={**WEAPON_LIBRARY,'weapons':kept}
    def specs(es):return {r['data'][WEAPONS.SPEC]&0xffffffff for e in es for r in e['rows']}
    allowed=specs(kept.values())-specs(e for e in entries.values() if int(e['spec'],16) in excluded)
-  after,extra=WEAPONS.add_all(before,library);after,unl=WEAPONS.sync_unlocks(after,allowed);m.Save(after)
-  if not any(c['added'] or c.get('variants') for c in extra) and not unl['unlocks_added'] and not any(unl['roster_added']):
+  after,extra=WEAPONS.add_all(before,library);after,unl=WEAPONS.sync_unlocks(after,allowed);after,packed=WREPAIR.repair_variants(after);m.Save(after)
+  if not any(c['added'] or c.get('variants') for c in extra) and not unl['unlocks_added'] and not any(unl['roster_added']) and not packed['variantsFixed']:
    why=[s for c in extra for s in c['skipped']]
    raise ValueError('No guns were added: '+('both characters already have every gun in the selected library.' if not why else '; '.join(why[:3])))
  elif q['op']=='money':
