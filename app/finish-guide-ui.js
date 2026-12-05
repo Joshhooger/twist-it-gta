@@ -4,11 +4,12 @@
  const tracked=['decrypt','encrypt','resign','decryptQuick','encryptedImportGo','sendPs5','getGtaGo','applyProposal'];
  const labels={decrypt:'Decrypt',encrypt:'Encrypt edits',resign:'Resign'};
  for(const id of tracked){const b=$(id);if(!b)continue;const wrap=document.createElement('div');wrap.className='job-button-wrap';b.before(wrap);wrap.append(b);const p=document.createElement('div');p.id=id+'JobStatus';p.className='job-under-button';p.setAttribute('role','status');wrap.append(p);}
+ const allocationHint=document.createElement('p');allocationHint.id='cloudAllocationHint';allocationHint.className='muted';allocationHint.textContent='For cloud-download errors, use Decrypt, then Encrypt edits for the selected player to check the save allocation. Resign alone only changes the owner.';$('resign').closest('.finish-buttons').after(allocationHint);
  const origins=new Map();
  document.addEventListener('click',e=>{const id=e.target.closest('button')?.id;if(!tracked.includes(id))return;const s=active();if(s)origins.set(s.id,id);},true);
  function jobText(j){const name=labels[j.operation]||j.operation;const parts=j.parts?' · '+j.partsDone+' of '+j.parts+' files ready':'';if(j.ready)return name+' complete.';if(j.error)return name+': '+j.error+(j.status==='submission-uncertain'?' Do not submit again; check this job or export troubleshooting logs.':'');return name+': '+({queued:'Waiting for GarlicSaves',processing:'GarlicSaves is processing your save',submitting:'Sending to GarlicSaves',done:'Preparing the finished package'}[j.status]||j.status)+parts+'.';}
  function update(){
-  const s=active();for(const b of document.querySelectorAll('.next-action'))b.classList.remove('next-action');
+  const s=active();allocationHint.hidden=!s||s.format!=='encrypted';for(const b of document.querySelectorAll('.next-action'))b.classList.remove('next-action');
   for(const id of tracked)if($(id+'JobStatus'))$(id+'JobStatus').textContent='';
   if(!s){guide.textContent='Open your save first.';return;}
   for(const op of ['decrypt','encrypt','resign']){const j=s.jobs.findLast(j=>j.operation===op);if(j)$(op+'JobStatus').textContent=jobText(j);}

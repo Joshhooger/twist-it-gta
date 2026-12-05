@@ -3,6 +3,7 @@ import sys,json,struct,zipfile,hashlib,importlib.util,io,base64,re
 from pathlib import Path,PurePosixPath
 from datetime import datetime,timezone
 from save_branding import replace_icons
+from ps5_allocation import normalize as normalize_ps5_allocation
 ROOT=Path(__file__).resolve().parent
 spec=importlib.util.spec_from_file_location('money',ROOT/'gta6_money.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
 MAX=512*1024*1024
@@ -68,7 +69,7 @@ def inspect(p):
    try:missions[str(PurePosixPath(n).parent)]=mission_header(b)
    except (ValueError,UnicodeDecodeError,struct.error):pass
  encrypted_names=[PurePosixPath(n).name for n,b in files if PurePosixPath(n).name.startswith('sdimg_') and b[:4]==b'\x02\0\0\0']
- out={'mission_labels_version':1,'pocket_cash_version':1,'files':len(files),'encrypted_containers':len(encrypted_names),'encrypted_names':encrypted_names,'saves':[],'accounts':accounts}
+ out={'mission_labels_version':1,'pocket_cash_version':1,'files':len(files),'encrypted_containers':len(encrypted_names),'encrypted_names':encrypted_names,'encrypted_sizes':{PurePosixPath(n).name:len(b) for n,b in files if PurePosixPath(n).name in encrypted_names},'saves':[],'accounts':accounts}
  for n,b in files:
   if b[:4]!=b'JSAV':continue
   meta=metadata.get(str(PurePosixPath(n).parent),{});base=PurePosixPath(n).name;match=re.fullmatch(r'SARC(\d{4})',base)
@@ -157,6 +158,12 @@ def main(q):
   write_zip(Path(q['output']),files)
   return {'out':q['output'],'count':len(files)}
  files=members(q['input'])
+ if q['op']=='prepare_encryption':
+  normalized,allocation=normalize_ps5_allocation(files)
+  branded,icons=replace_icons(normalized,(ROOT/'assets/save-icon.png').read_bytes())
+  changed=allocation['changed'] or icons['changed']
+  if not changed:return {'output':q['input'],'changed':False,'allocation':allocation,'icons':icons}
+  return {**write_zip(q['output'],branded),'changed':True,'allocation':allocation,'icons':icons}
  if q['op']=='brand_icons':
   branded,report=replace_icons(files,(ROOT/'assets/save-icon.png').read_bytes())
   if not report['changed']:return {'output':q['input'],**report}
