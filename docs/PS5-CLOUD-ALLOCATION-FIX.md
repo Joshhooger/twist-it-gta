@@ -27,11 +27,13 @@ This is not the earlier compressed-versus-uncompressed packing hypothesis. The f
 
 ## Twist It behavior
 
+For users: choose the receiving player and click **Fix cloud download**. The app decrypts an encrypted input, checks/corrects allocation, and re-encrypts for that captured player automatically. A decoded input skips decryption. One visible job shows progress, resumes after restart, and keeps the original with one Undo on success. Accepted child job IDs are retained; uncertain submissions are not duplicated. Stopping waiting stops the local chain, not an already accepted remote job.
+
 Before **Encrypt edits**, `ps5_allocation.normalize` checks every available PS5 SFO against its `chives.json` image geometry. Matching declarations are untouched. Only the observed extra-system-region pattern is repaired, with matching PS5 PFS version/mode/system-region metadata. The helper changes only the bytes of `SAVEDATA_BLOCKS`. Gameplay, account, `SYSTEM_BLOCKS`, opaque `PARAMS`, icons, keystones and ASAV templates are preserved by this helper. Existing separately authorized save-icon preparation still runs as before.
 
 The preparation is staged, revision-guarded and undoable. Unknown inconsistencies are refused before any service submission. The encrypted result is also refused if its reported outer image sizes differ from the checked source geometry. Missing geometry is explicitly reported as unchecked and is never invented. Tests cover no-ops, the known repair, malformed tables, unknown geometry, atomic failure, idempotence, gameplay preservation, Undo and a final revision race. No live service is used by these tests.
 
-**Direct Resign on an already encrypted ZIP cannot inspect or correct its hidden SFO locally.** For an existing encrypted problem save, use Decrypt → select the destination → Encrypt edits. This version does not silently run additional decrypt/encrypt jobs behind the Resign button. Sending an externally prepared encrypted ZIP unchanged also does not inspect its allocation. A backend-side repair is needed to cover all clients and direct resign jobs.
+**Direct Resign on an already encrypted ZIP cannot inspect or correct its hidden SFO locally.** For an existing encrypted problem save, use **Fix cloud download** (or the manual Decrypt → Encrypt edits route). The separate Fix cloud download action clearly runs those steps; the existing Resign button retains its ownership-only behavior. Sending an externally prepared encrypted ZIP unchanged also does not inspect its allocation. A backend-side repair is needed to cover all clients and direct resign jobs.
 
 ## Handoff for Garlic / earthonion
 
