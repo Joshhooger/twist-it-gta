@@ -42,7 +42,10 @@ function refreshGarlicSetup(force=false){
  if(setupReady)message=garlicProcess.running?(garlicProcess.visible?'We found your saved sign-in and save library. You can close GarlicTransfer now, then return here.':garlicProcess.unknown?'Could not check whether GarlicTransfer closed. Close it completely and click Check setup.':'We found your saved sign-in and library. Its window is closed, but GarlicTransfer is still running in the background. Wait a moment; if this persists, end GarlicTransfer in Task Manager, then click Check setup.'):'GarlicTransfer is closed. Saved sign-in and library found — ready to find your PS5. Pairing is checked when you choose the console.';
  return garlicSetupSnapshot={garlicProcess,setupReady,busy:false,installed:true,version:installed.version,configFound:saved.found,hasKey:!!garlic,gemini:!!gemini,keyFromGarlic:garlicOrigin==='garlic',canDiscover:setupReady&&!garlicProcess.running,message,status:consoleTransfer.snapshot()};
 }
+const releaseUpdates=require('./release-updates.cjs').createChecker({current:app.getVersion()});
 async function handle(op,q={}){
+ if(op==='checkReleaseUpdate')return releaseUpdates.check();
+ if(op==='downloadReleaseUpdate')return releaseUpdates.download(url=>shell.openExternal(url));
  if(op==='geminiOpenKeyPage')return shell.openExternal(GeminiSetup.KEY_PAGE);
  if(op==='geminiKeyStatus')return {loaded:!!gemini,tested:!!gemini&&gemini===geminiTestedKey};
  if(op==='geminiPasteKey'){const key=clipboard.readText();diagnostics.register(key);return {key:GeminiSetup.normalizeKey(key)};}
