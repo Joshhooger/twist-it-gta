@@ -1,5 +1,12 @@
 # GitHub release notifications
 
+IMPORTANT (December 6): 2.2.6 is the first bootstrap verified through the actual Electron
+in-app offer/install path. 2.2.4 and 2.2.5 use Electron virtual fs to hash app.asar, which
+fails and hides the small-update offer. They need a corrected full installer once. The
+fix uses original-fs for raw archive hashing while retaining virtual fs for embedded assets.
+The initial standalone Node/PowerShell tests did not establish in-app offer compatibility.
+Run scripts/test-updater-electron.cjs on every packaged release as well as unit tests.
+
 ## Small Windows updates (2.2.4 onward)
 
 2.2.4 bootstraps a signed, optional changed-file updater. Everyone on an earlier version
