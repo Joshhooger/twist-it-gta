@@ -191,10 +191,10 @@ function inspectInventory(storyBytes, engine) {
   return { layout, save, groups, primary, table, register, indexTokens, index, occupied };
 }
 
-export function availableNativeGarages(storyBytes, engine = globalThis.GTA6Cars) {
+export function availableNativeGarages(storyBytes, engine = globalThis.GTA6Cars, includeOccupied = false) {
   const { primary, register, index, occupied } = inspectInventory(storyBytes, engine);
   return garageProfiles
-    .filter(profile => (globalThis.ALLOW_OCCUPIED || !occupied.has(profile.garage)) && findPurchase(primary[TABLE1], register, index, profile))
+    .filter(profile => (includeOccupied || globalThis.ALLOW_OCCUPIED || !occupied.has(profile.garage)) && findPurchase(primary[TABLE1], register, index, profile))
     .map(profile => ({ id: hex(profile.garage), label: "Garage " + hex(profile.garage) }));
 }
 
@@ -291,7 +291,7 @@ export const nativeVehicles = Object.freeze([LANDSTALKER_XL]);
 
 export function mintNativeVehicle(storyBytes, {
   engine = globalThis.GTA6Cars, preset = LANDSTALKER_XL, allowGarageTrial = false,
-  garageId = hex(LANDSTALKER_XL.garage),
+  garageId = hex(LANDSTALKER_XL.garage), streetPlacement = false,
 } = {}) {
   requireThat(typeof engine?.open === "function" && typeof engine?._internal?.parseJSON === "function",
     "Load the HTOS GTA6Cars engine before running the native-vehicle proof.");
@@ -319,7 +319,7 @@ export function mintNativeVehicle(storyBytes, {
   const context = save.cars.map(readPacked);
   const vehicleIds = new Set(save.cars.map(entry => u32(integer(entry[ENTRY_ID]))));
   requireThat(vehicleIds.size === save.cars.length, "The save has duplicate packed vehicle IDs.");
-  requireThat(globalThis.ALLOW_OCCUPIED || !occupied.has(garage), "The tested garage already contains a vehicle. No save was changed.");
+  requireThat(streetPlacement || globalThis.ALLOW_OCCUPIED || !occupied.has(garage), "The tested garage already contains a vehicle. No save was changed.");
   const path = findPurchase(primary[TABLE1], register, index, profile);
   requireThat(path, "The tested garage does not have one unambiguous owned purchase chain in this save.");
   const storyCrc = crc32(storyBytes);
@@ -331,6 +331,18 @@ export function mintNativeVehicle(storyBytes, {
     [CAR]: ids.vehicle | 0, "$0x28ce0fff": 48, "$0xfb1eff6a": 0, [GARAGE]: garage | 0,
     "$0xa0481ea1": 0, "$0xcba9e511": 0, "$0x953769aa": true, "$0x6a775761": garageValue | 0,
   };
+  // Construct the final street row before serializing; never create a second garage occupant.
+  if (streetPlacement) {
+    const ref = save.carRows().find(k => {
+      const d = save.describeRow(k); return d.garage === "0" && d.hasData;
+    });
+    requireThat(ref !== undefined, "No existing street vehicle provides a placement template.");
+    rowFields[PARENT] = integer(col(table, PARENT)[ref]);
+    rowFields[GARAGE] = 0;
+    rowFields["$0xc63eb2eb"] = 0;
+    rowFields["$0x63b44f39"] = true;
+  }
+  const appendRegister = !streetPlacement && path.appendRegister;
   const fields = Object.keys(table), row = col(table, ITEM).length;
   requireThat(fields.length === Object.keys(rowFields).length && fields.every(c =>
     Object.hasOwn(rowFields, c) && Array.isArray(col(table, c)) && col(table, c).length === row),
@@ -349,7 +361,7 @@ export function mintNativeVehicle(storyBytes, {
   }));
   const originalInventory = dump(save.blocks[INVENTORY_BLOCK]);
   const originalVehicles = dump(save.blocks[VEHICLE_BLOCK]);
-  if (path.appendRegister) register.push(path.purchase.rawId);
+  if (appendRegister) register.push(path.purchase.rawId);
   indexTokens.push(parseJSON(String((row << 4) | 2)));
   for (const field of fields) col(table, field).push(parseJSON(String(rowFields[field])));
   save.cars.push(entry);
@@ -365,7 +377,7 @@ export function mintNativeVehicle(storyBytes, {
   save.cars.pop();
   for (const field of fields) col(table, field).pop();
   indexTokens.pop();
-  if (path.appendRegister) register.pop();
+  if (appendRegister) register.pop();
   requireThat(dump(save.blocks[INVENTORY_BLOCK]) === originalInventory &&
     dump(save.blocks[VEHICLE_BLOCK]) === originalVehicles, "Existing inventory or vehicle data changed.");
 
@@ -376,7 +388,7 @@ export function mintNativeVehicle(storyBytes, {
     vehicleId: hex(ids.vehicle), inventoryItemId: ids.item.toString(), bodyCrc32: hex(checksum),
     footer: hex(generated.terminal), vehicleCountBefore: beforeCount, vehicleCountAfter: beforeCount + 1,
     table1Rows: [path.property.row, path.intermediate.row, path.purchase.row],
-    inventoryRow: row, registerPosition: path.registerPosition, registerAppended: path.appendRegister,
+    inventoryRow: row, registerPosition: Number(rowFields[PARENT]), registerAppended: appendRegister,
     changedBlocks: [INVENTORY_BLOCK, VEHICLE_BLOCK], unchangedBlocks: BLOCK_COUNT - 2,
     sourceBytes: storyBytes.length, outputBytes: output.length, experimental, garageTrial,
     assumptions: experimental ? [

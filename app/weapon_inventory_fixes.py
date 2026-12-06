@@ -11,7 +11,8 @@ from save_blocks import block, replace, records
 from provenance import allocate
 
 INV = 0xd3f59a5e
-ORDINARY = ('pistol','revolver','smg','rifle','shotgun','sniper','marksman','mg','minigun','sporting')
+# Stun ammo uses this same table/slot/character-root shape in game-written rows.
+ORDINARY = ('pistol','revolver','smg','rifle','shotgun','sniper','marksman','mg','minigun','sporting','special_stun')
 
 def typed(value,kind):
     if not isinstance(value,dict) or value.get('$content')!=kind:raise ValueError('Unknown packed unlock array type')

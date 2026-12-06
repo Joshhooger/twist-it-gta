@@ -12,7 +12,7 @@ import { NATIVE_NAMES, BLANK_NAME, BORROWED_NAMES } from './nickname-labels.mjs'
 // the aircraft. Scooter Bros then drops the real aircraft on the nearest road, and a jet can take off from
 // it. A nickname ("Flying <word>") is written so the entry does not read as the borrowed car.
 // Confirmed on PS5: Buzzard, Lazer, Duster; a real car sharing the borrowed id still delivers correctly.
-import { mintNativeVehicle, garageProfiles } from "./nvm2.mjs";
+import { mintNativeVehicle, garageProfiles, availableNativeGarages } from "./nvm2.mjs";
 import { experimentalVehicles } from "./native-catalog.mjs";
 import { LANDSTALKER_XL } from "./landstalker-xl.mjs";
 const deliveryPresets = Object.freeze([LANDSTALKER_XL, ...experimentalVehicles]);
@@ -165,7 +165,8 @@ export function plan(G, bytes, lib) {
   const vehicles = s.carRows().length, indexUsed = Math.max((s.inv["$0xabb1e011"].$data ?? s.inv["$0xabb1e011"]).length, s.reg.length);
   const owned = new Set(s.cars.map(e => s.modelOf(e)));
   const template = s.carRows().find(k => { const d = s.describeRow(k); return d.garage === "0" && d.hasData; });
-  const garages = deriveProfiles(G, bytes);
+  deriveProfiles(G, bytes);
+  const garages = availableNativeGarages(bytes, G, true);
   const slotsLeft = Math.max(0, VEHICLE_LIMIT - vehicles);
   const itemRoom = slotsLeft; // No observed total inventory ceiling; the delivery cap remains separate.
   const problems = [];
@@ -188,13 +189,11 @@ export function addStreetVehicles(G, bytes, lib, names, plates) {
   const wanted = [...new Set(names)];
   if (wanted.length > p.maxAdd) throw new Error(`Only ${p.maxAdd} more vehicle(s) fit in this save.`);
   const baseline = new Set(G.open(bytes, lib).validate());
-  const empty=new Set(G.open(bytes,lib).garages().filter(g=>!g.car).map(g=>String(g.hash)));
-  const garage=deriveProfiles(G,bytes).find(g=>empty.has(String(g)));
-  if(!garage)throw new Error("The generator needs one empty owned garage slot to work through.");
+  deriveProfiles(G, bytes);
+  const garage = availableNativeGarages(bytes, G, true)[0];
+  if (!garage) throw new Error("No unambiguous owned garage purchase chain is available.");
   let src = bytes; const added = [], skipped = [], nicknames = {};
   const nickWords = Object.keys(NICK_SECOND); let nickUsed = 0;
-  const prev = globalThis.ALLOW_OCCUPIED; globalThis.ALLOW_OCCUPIED = true;
-  try {
     for (const name of wanted) {
       const preset = deliveryPresets.find(v => v.name === name);
       const isAir = aircraftPresets().some(x => x.name === name);
@@ -203,7 +202,7 @@ export function addStreetVehicles(G, bytes, lib, names, plates) {
 
       try {
         const n0 = G.open(src, lib).tableLen(T0);
-        const r = mintNativeVehicle(src, { engine: G, preset, allowGarageTrial: true, garageId: "0x" + garage.toString(16).toUpperCase().padStart(8,"0") });
+        const r = mintNativeVehicle(src, { engine: G, preset, allowGarageTrial: true, garageId: garage.id, streetPlacement: true });
         const v = G.open(r.bytes, lib);
         const proto = Object.getPrototypeOf(v.col(T1, C.garage)[0]); const mk = s => { const o = Object.create(proto); o.r = String(s); return o; };
         const newId = BigInt(parseInt(r.report.vehicleId, 16));
@@ -253,7 +252,6 @@ export function addStreetVehicles(G, bytes, lib, names, plates) {
         src = v.toBytes(); added.push(name); p.owned.add(info.model);
       } catch (e) { skipped.push(name + " (" + e.message.slice(0, 80) + ")"); }
     }
-  } finally { globalThis.ALLOW_OCCUPIED = prev; }
   const after = G.open(src, lib), newProblems = after.validate().filter(x => !baseline.has(x));
   if (newProblems.length) throw new Error("Safety check failed, nothing changed: " + newProblems.join(", "));
   if (after.carRows().length > VEHICLE_LIMIT) throw new Error("Safety check failed: over the vehicle limit.");

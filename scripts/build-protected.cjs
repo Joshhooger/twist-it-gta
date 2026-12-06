@@ -34,9 +34,8 @@ function replace(text,a,b){if(!text.includes(a))throw Error('Build integration a
  main=replace(main,"exports:'C:/TwistIt/Uploads'","exports:path.join(app.getPath('downloads'),'Twist It GTA Exports')");
  main=replace(main,'contextIsolation:true,nodeIntegration:false,sandbox:true','contextIsolation:true,nodeIntegration:false,sandbox:true,devTools:!!process.env.TWIST_GTA_TEST_DIR');
  write(path.join(STAGE,'main.cjs'),main);
- const bundle=fs.readFileSync(path.join(APP,'cars/native/native-street.bundle.js'),'utf8');
- const labels=bundle.match(/W2N=(\{[^}]*\})/);if(!labels)throw Error('Standout labels were not found; refusing to lose names.');
- const labelData=JSON.parse(labels[1]);if(Object.keys(labelData).length<10)throw Error('Incomplete Standout labels.');
+ const {NATIVE_NAMES:labelData}=await import(require('url').pathToFileURL(path.join(APP,'cars/native/nickname-labels.mjs')).href);
+ if(Object.keys(labelData).length<10)throw Error('Incomplete Standout labels.');
  write(path.join(STAGE,'cars/native/standout-labels.json'),JSON.stringify(labelData));
  cp.execFileSync(PYTHON,[path.join(ROOT,'scripts/check-engine-names.py'),STAGE],{stdio:'inherit'});
  // Runtime uses the bundled car engine; readable ESM sources are build inputs only.
