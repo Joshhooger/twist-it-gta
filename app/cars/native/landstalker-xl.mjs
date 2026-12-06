@@ -3,6 +3,7 @@
 // The catalog's trailing 0x41C9FAC3 marker was excluded before the verified PS5 trial.
 export const LANDSTALKER_XL = Object.freeze({
   name: "Landstalker XL",
+  category: "SUVs",
   model: 0xCE0B9F22,
   variant: 0x31976EFF,
   config: 0x0E744229,

@@ -14,6 +14,8 @@ import { NATIVE_NAMES, BLANK_NAME, BORROWED_NAMES } from './nickname-labels.mjs'
 // Confirmed on PS5: Buzzard, Lazer, Duster; a real car sharing the borrowed id still delivers correctly.
 import { mintNativeVehicle, garageProfiles } from "./nvm2.mjs";
 import { experimentalVehicles } from "./native-catalog.mjs";
+import { LANDSTALKER_XL } from "./landstalker-xl.mjs";
+const deliveryPresets = Object.freeze([LANDSTALKER_XL, ...experimentalVehicles]);
 
 export const VEHICLE_LIMIT = 40;            // the phone list stops at 40 vehicles
 const BLOCKED_CLASSES = new Set(["Aircraft", "Watercraft", "Trains", "Trailers", "Unclassified"]);
@@ -40,11 +42,11 @@ function borrowedIdentity(v) {
   return BORROWED_NAMES.has(v.name) || AIRCRAFT_NAMES.has(v.name) || BLOCKED_CLASSES.has(v.category);
 }
 export function landPresets() {
-  return experimentalVehicles.filter(v=>completeDefinition(v)&&!borrowedIdentity(v))
+  return deliveryPresets.filter(v=>completeDefinition(v)&&!borrowedIdentity(v))
     .map(v=>({name:v.name,category:v.category,model:String(v.model>>>0),inventoryType:v.inventoryType>>>0,...(v.make?{make:v.make}:{}),recipeSource:"native"}));
 }
 export function aircraftPresets() {
-  return experimentalVehicles.filter(v=>completeDefinition(v)&&borrowedIdentity(v)&&!!NATIVE_NAMES[v.name])
+  return deliveryPresets.filter(v=>completeDefinition(v)&&borrowedIdentity(v)&&!!NATIVE_NAMES[v.name])
     .map(v=>({name:v.name,category:v.category||"Aircraft",model:String(v.model>>>0),aircraft:true,recipeSource:"native"}));
 }
 
@@ -194,7 +196,7 @@ export function addStreetVehicles(G, bytes, lib, names, plates) {
   const prev = globalThis.ALLOW_OCCUPIED; globalThis.ALLOW_OCCUPIED = true;
   try {
     for (const name of wanted) {
-      const preset = experimentalVehicles.find(v => v.name === name);
+      const preset = deliveryPresets.find(v => v.name === name);
       const isAir = aircraftPresets().some(x => x.name === name);
       const info = preset && (landPresets().find(x => x.name === name) || aircraftPresets().find(x => x.name === name));
       if (!info) { skipped.push(name + " (not a supported vehicle)"); continue; }
