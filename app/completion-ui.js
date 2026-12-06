@@ -4,7 +4,7 @@
  const pane=document.getElementById('pane-progress');if(!pane)return;
  const el=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;};
  const card=el('section','card car-care completion-card');
- card.innerHTML='<div class="pane-heading"><div><h3>Complete activities for real</h3><p>Writes what the game writes when you finish each one: every hoop, meditation spot, course and race, not just the counter. Progress you already have is never lowered.</p></div><button id="loadCompletion" class="secondary">Check activities</button></div>'+
+ card.innerHTML='<div class="pane-heading"><div><h3>Complete supported activities</h3><p>Choose from the activity groups listed below. This does not finish every side mission or story mission, and does not guarantee overall 100% completion. Existing progress is never lowered.</p></div><button id="loadCompletion" class="secondary">Check activities</button></div>'+
   '<div id="completionList" class="care-list"></div>'+
   '<label class="online-consent"><input id="completionAccept" type="checkbox"> I have a backup. Underglow (Hit \'n\' Run VC) and these rows follow game-written saves but still need an in-game check.</label>'+
   '<div class="care-actions"><button id="completionApply" disabled>Complete selected</button><button id="completionAll" class="secondary" disabled>Select all not done</button></div>';
