@@ -1,10 +1,19 @@
 """Offline regression against installed GarlicTransfer; synthetic profiles/payload only."""
 import importlib.util,json,sqlite3,sys,tempfile,zipfile
+import subprocess
 from pathlib import Path
 from contextlib import closing
 root=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('transfer_helper',root/'app/console-transfer.py')
 m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+if len(sys.argv)>2:
+    executable=sys.argv[2]
+    def native_main(q):
+        result=subprocess.run([executable,'--console'],input=json.dumps(q),text=True,capture_output=True)
+        response=json.loads(result.stdout.strip().splitlines()[-1])
+        if not response['ok']:raise ValueError(response['error'])
+        return response['data']
+    m.main=native_main
 resources=Path(sys.argv[1]);sys.path.insert(0,str(resources))
 from poc.dt_metadata import TEMPLATE,create_external_save
 

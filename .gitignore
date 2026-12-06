@@ -17,3 +17,5 @@ profiles/
 saves/
 uploads/
 *.zip
+
+!app/update-public-key.pem

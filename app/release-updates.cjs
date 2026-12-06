@@ -9,7 +9,7 @@ function select(release,current){
  const valid=url=>{try{const u=new URL(url);return u.href.startsWith(prefix)&&!u.username&&!u.password&&!u.search&&!u.hash;}catch{return false;}};
  const asset=(Array.isArray(release.assets)?release.assets:[]).find(a=>/^Twist-It-GTA-[A-Za-z0-9._-]*Setup\.exe$/i.test(a.name)&&a.state==='uploaded'&&a.size>0&&valid(a.browser_download_url)&&a.browser_download_url.startsWith(prefix+'download/'));
  if(!asset)return {available:false,current};
- return {available:true,current,version:release.tag_name.replace(/^v/,''),notes:String(release.body||'').slice(0,6000),downloadUrl:asset.browser_download_url};
+ return {available:true,current,version:release.tag_name.replace(/^v/,''),notes:String(release.body||'').slice(0,6000),downloadUrl:asset.browser_download_url,assets:release.assets};
 }
 function createChecker({current,fetcher=globalThis.fetch,now=Date.now}){
  let cached=null,checkedAt=0,pending=null;
