@@ -41,7 +41,6 @@ def main(q):
         return {'users':users,'format':'legacy-sqlite','unavailable':len(rows)-len(users)}
     if q['op']=='prepare':
         from poc.dt_export_zip import extract_for_upload
-        from poc.dt_metadata import create_external_save
         job=Path(q['job']).resolve()
         images=job/'images'
         title=extract_for_upload(q['archive'],images)
@@ -49,10 +48,25 @@ def main(q):
         if title and selected and title!=selected:raise ValueError('The selected title ID does not match the archive')
         title=title or selected
         if not title:raise ValueError('Select the game title ID shown on the original save folder')
-        create_external_save(str(job/'metadata.db'),q['userId'],title,str(images),str(job/'assets'),
-                             user_name=q['userName'],manifest_output=str(job/'manifest.json'),source_metadata=q['metadata'])
+        metadata=Path(q['metadata']).resolve()
+        registry=None
+        if metadata.name=='manifest.json':
+            # Current GarlicTransfer profiles are JSON, never SQLite input.
+            try:
+                from poc.dt_console_upload import create_console_metadata
+            except ImportError as exc:
+                raise ValueError('Update GarlicTransfer, browse this PS5 again, then Refresh players in Twist It.') from exc
+            registry=str(job/'user-registry.json')
+            create_console_metadata(str(job/'metadata.db'),q['userId'],str(images),str(metadata),
+                                    user_name=q['userName'],manifest_output=str(job/'manifest.json'),
+                                    registry_output=registry,payload_output=str(job/'assets'),
+                                    external_image=str(images),title_id=title)
+        else:
+            from poc.dt_metadata import create_external_save
+            create_external_save(str(job/'metadata.db'),q['userId'],title,str(images),str(job/'assets'),
+                                 user_name=q['userName'],manifest_output=str(job/'manifest.json'),source_metadata=str(metadata))
         return {'title':title,'files':sorted(p.name for p in images.iterdir()),'metadata':str(job/'metadata.db'),
-                'manifest':str(job/'manifest.json'),'assets':str(job/'assets')}
+                'manifest':str(job/'manifest.json'),'assets':str(job/'assets'),'registry':registry}
     raise ValueError('Unknown console operation')
 
 if __name__=='__main__':

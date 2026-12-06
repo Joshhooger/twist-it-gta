@@ -124,7 +124,7 @@ class ConsoleTransfer {
    const {startRemoteOracle}=this.requireModule(path.join(i.asar,'electron/remote_oracle.cjs'));
    session.relay=await startRemoteOracle({serverUrl:c.serverUrl||'https://garlicsaves.com',workerKey:this.key,onLog:line=>this.log(line)});
    if(this.active!==session){this.stopRelay(i,session);return this.snapshot();}
-   const env={...process.env,PYTHONPATH:i.resources,DT_METADATA:p.staged.metadata,DT_ASSETS:p.staged.assets,DT_MANIFEST:p.staged.manifest,
+   const env={...process.env,PYTHONPATH:i.resources,DT_METADATA:p.staged.metadata,DT_ASSETS:p.staged.assets,DT_MANIFEST:p.staged.manifest,DT_USER_REGISTRY:p.staged.registry||'',
     DT_UPLOAD_KIND:'external',DT_LOG:path.join(p.job,'transfer.log'),DT_PAIRING_PREFIX:p.prefix,DT_EXPECTED_HOST_ID:p.console.hostId,
     DT_EXIT_ON_EOF:'1',DT_AUTO_POWER:'1',DT_PORT:String(Number(c.sourcePort)||1004),DT_DATA_PORT:String(Number(c.dataPort)||1005),
     DT_DISCOVERY_PORT:String(Number(c.discoveryPort)||1006),DT_HOST_NAME:'Twist It GTA - Garlic',
