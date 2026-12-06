@@ -44,6 +44,10 @@ Twist It GTA is released under the **GNU General Public License version 3**, tog
 
 Built with information and code from [Save Garage](https://github.com/NotHGM/save-garage).
 
+Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage)
+
+Includes Save Garage code and tables, with modifications. This is not the official Save Garage. NotHGM does not make, check or support Twist It GTA.
+
 Save Garage-derived code and tables are present in `app/`, including the levels and activity-completion modules; attribution is not limited to `reference-data/`. Our earlier description was inaccurate and was corrected on December 4, 2026. See [the correction record](docs/LICENSING-CORRECTION-2026-12-04.md).
 
 New build scripts bundle `Corresponding-Source.zip` from the exact clean source commit, plus `SOURCE.json`, GPL text and the unchanged Save Garage NOTICE. In-app legal notices are available before opening a save, and from Credits. Older installers predate this correction and are superseded; do not assume the current source archive reproduces those historical binaries.

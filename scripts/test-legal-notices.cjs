@@ -6,7 +6,7 @@ assert.equal(read('LICENSE'),read('reference-data/hash-names/licences/Save-Garag
 assert.equal(read('NOTICE'),read('reference-data/hash-names/licences/Save-Garage-NOTICE.txt'));
 assert.equal(read('LICENSE'),read('app/legal/GPL-3.0.txt'));assert.equal(read('NOTICE'),read('app/legal/Save-Garage-NOTICE.txt'));
 assert(read('README.md').includes('Built with information and code from [Save Garage]'));assert(!read('README.md').includes('for the explicitly attributed reference facts in reference-data only'));
-assert(!read('app/legal-notices-ui.js').includes('Twist It GTA is a modified version of Save Garage'));
+assert(read('app/legal-notices-ui.js').includes('Includes Save Garage code and tables, with modifications.'));
 const legal=require('../app/legal-notices.cjs').legalTexts();assert(legal.notice.includes(line)&&legal.license.includes('GNU GENERAL PUBLIC LICENSE'));
 for(const name of ['package.json','app/package.json'])assert.equal(JSON.parse(read(name)).license,'GPL-3.0-only');
 for(const script of ['scripts/build-protected.cjs','scripts/build-linux.cjs'])assert(read(script).includes('stageDistributionLegal(ROOT,'));
