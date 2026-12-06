@@ -52,3 +52,17 @@ Download update opens the approved GitHub installer URL in the user's browser. I
 The GitHub check sends no save files, accounts, API keys or local paths. It uses a fixed public API endpoint, ten-second timeout, response size limit, request deduplication and short cache. Download URLs must belong to this repository's GitHub release-download path and are selected again in the main process; renderer-supplied URLs are never accepted. This is an update notification and browser download flow, not Electron's automatic installer updater or proof of binary authenticity.
 
 Verification: `node scripts/test-release-updates.cjs` uses fake responses and opens no browser or network connection.
+
+
+## Bootstrap note: 2.2.4 to 2.2.5
+
+The 2.2.4 release checker requires a genuine installer asset before it evaluates a signed
+small-update manifest. Therefore the first hotfix includes a real full-installer fallback
+as well as the small package; users choosing Install update & restart download only the
+package. Never use an empty/renamed old installer to bypass this requirement.
+
+From 2.2.5, the checker also accepts an uploaded manifest whose filename matches the
+current base version and newer target. The main process offers it only after signature,
+exact-build and installed-file verification. A patch-only release may omit the installer.
+Without a matching verified patch or installer, no unusable install offer is shown.
+Publish packages for each supported base or provide a genuine full installer for the rest.

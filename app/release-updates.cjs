@@ -8,8 +8,9 @@ function select(release,current){
  const prefix=`https://github.com/${REPO}/releases/`;
  const valid=url=>{try{const u=new URL(url);return u.href.startsWith(prefix)&&!u.username&&!u.password&&!u.search&&!u.hash;}catch{return false;}};
  const asset=(Array.isArray(release.assets)?release.assets:[]).find(a=>/^Twist-It-GTA-[A-Za-z0-9._-]*Setup\.exe$/i.test(a.name)&&a.state==='uploaded'&&a.size>0&&valid(a.browser_download_url)&&a.browser_download_url.startsWith(prefix+'download/'));
- if(!asset)return {available:false,current};
- return {available:true,current,version:release.tag_name.replace(/^v/,''),notes:String(release.body||'').slice(0,6000),downloadUrl:asset.browser_download_url,assets:release.assets};
+ const patch=(release.assets||[]).find(a=>a.name===`Twist-It-GTA-${release.tag_name.replace(/^v/,'')}-from-${current}-update.json`&&a.state==='uploaded'&&a.size>0&&a.size<600000&&valid(a.browser_download_url)&&a.browser_download_url.startsWith(prefix+'download/'));
+ if(!asset&&!patch)return {available:false,current};
+ return {available:true,current,version:release.tag_name.replace(/^v/,''),notes:String(release.body||'').slice(0,6000),downloadUrl:asset?.browser_download_url||null,assets:release.assets};
 }
 function createChecker({current,fetcher=globalThis.fetch,now=Date.now}){
  let cached=null,checkedAt=0,pending=null;
@@ -25,7 +26,7 @@ function createChecker({current,fetcher=globalThis.fetch,now=Date.now}){
   })().then(result=>{cached=result;checkedAt=now();return result;}).finally(()=>{pending=null;});
   return pending;
  }
- async function download(open){const result=await check();if(!result.available)throw Error('No newer Windows installer is available.');await open(result.downloadUrl);return {opened:true};}
+ async function download(open){const result=await check();if(!result.available||!result.downloadUrl)throw Error('No newer Windows installer is available. Use the verified small update if offered.');await open(result.downloadUrl);return {opened:true};}
  return {check,download};
 }
 module.exports={version,newer,select,createChecker};
