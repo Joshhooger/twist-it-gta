@@ -1,6 +1,8 @@
 'use strict';
 const fs=require('fs'),path=require('path'),crypto=require('crypto'),zlib=require('zlib');
 const {newer}=require('./release-updates.cjs');
+// Electron's virtual ASAR filesystem cannot read the archive itself as raw bytes.
+let diskFs;try{diskFs=require('original-fs');}catch{diskFs=fs;}
 const REPO='Joshhooger/twist-it-gta',PREFIX=`https://github.com/${REPO}/releases/download/`;
 const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
 const allowed=p=>typeof p==='string'&&p.length<240&&!p.includes('\\')&&!p.split('/').some(x=>!x||x==='.'||x==='..')&&/^(?:resources\/app\.asar|resources\/core\/[A-Za-z0-9_./-]+|Corresponding-Source\.zip|SOURCE\.json|LICENSE\.txt|NOTICE\.txt|THIRD_PARTY_NOTICES\.md)$/.test(p);
@@ -16,7 +18,7 @@ function verify(envelope,key,{current,buildId,electron}){
  return m;
 }
 function target(root,relative){if(!allowed(relative))throw Error('Unsafe update path.');const p=path.resolve(root,...relative.split('/'));if(!p.startsWith(path.resolve(root)+path.sep))throw Error('Update escaped installation.');let parent=p;while(parent!==path.resolve(root)){if(fs.existsSync(parent)&&fs.lstatSync(parent).isSymbolicLink())throw Error('Update links are not supported.');parent=path.dirname(parent);}return p;}
-function checkBase(root,m){for(const f of m.files){const p=target(root,f.path);if((fs.existsSync(p)?hash(fs.readFileSync(p)):null)!==f.before)throw Error('Installed files differ from this update. Use the full installer.');}}
+function checkBase(root,m){for(const f of m.files){const p=target(root,f.path);if((diskFs.existsSync(p)?hash(diskFs.readFileSync(p)):null)!==f.before)throw Error('Installed files differ from this update. Use the full installer.');}}
 async function readURL(url,max,fetcher=globalThis.fetch,redirect='error'){
  const r=await fetcher(url,{redirect,signal:AbortSignal.timeout(180000),headers:{'User-Agent':'Twist-It-GTA-update'}});if(!r.ok)throw Error('Update download failed. Try again or use the full installer.');
  if(r.url){const u=new URL(r.url);if(u.protocol!=='https:'||!['github.com','release-assets.githubusercontent.com','objects.githubusercontent.com'].includes(u.hostname))throw Error('Unexpected update download host.');}
