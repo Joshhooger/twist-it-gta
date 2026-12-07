@@ -21,8 +21,20 @@ patch('console-transfer.cjs',' installed(){'," installed(){\n  throw Error('Linu
 patch('transfer-paths.cjs','base=process.env.LOCALAPPDATA',"base=process.env.XDG_CACHE_HOME||path.join(require('os').homedir(),'.cache')");
 patch('index.html','</body>','<script src="linux-editor-ui.js"></script></body>');
 fs.copyFileSync(path.join(ROOT,'scripts/linux-editor-ui.js'),path.join(STAGE,'linux-editor-ui.js'));
-fs.writeFileSync(path.join(STAGE,'BUILD-INFO.json'),JSON.stringify({version:'2.2.0',releaseLabel:'2.2 Linux editor',platform:'linux',arch:'x64',obfuscated:false,consoleTransfers:'Use GarlicTransfer separately',buildId:process.env.TWIST_BUILD_ID||new Date().toISOString()},null,2));
+// Platform-specific release downloads: Linux offers the AppImage and keeps Windows patch manifests out.
+patch('release-updates.cjs', '/^Twist-It-GTA-[A-Za-z0-9._-]*Setup\\.exe$/i', '/^Twist-It-GTA-[A-Za-z0-9._-]*Linux-(?:x64|x86_64)\\.AppImage$/i');
+patch('release-updates.cjs', 'const patch=(release.assets||[]).find(', 'const patch=null;const ignoredWindowsPatch=(release.assets||[]).find(');
+patch('release-updates.cjs', 'No newer Windows installer is available.', 'No newer Linux AppImage is available.');
+{
+ const file=path.join(STAGE,'release-updates-ui.js');
+ const text=fs.readFileSync(file,'utf8').replaceAll('Windows release','Linux release').replaceAll('full installer','Linux AppImage').replaceAll('Full installer','Linux AppImage').replaceAll('the installer','the AppImage').replaceAll('run it to update','replace your previous AppImage and run the new one to update');
+ fs.writeFileSync(file,text);
+}
+
+const version=JSON.parse(fs.readFileSync(path.join(ROOT,'app/package.json'),'utf8')).version;
+fs.writeFileSync(path.join(STAGE,'BUILD-INFO.json'),JSON.stringify({version,releaseLabel:version+' Linux editor',platform:'linux',arch:'x64',obfuscated:false,consoleTransfers:'Use GarlicTransfer separately',buildId:process.env.TWIST_BUILD_ID||new Date().toISOString()},null,2));
 cp.execFileSync('python3',[path.join(ROOT,'scripts/check-engine-names.py'),STAGE],{stdio:'inherit'});
 cp.execFileSync('python3',[path.join(ROOT,'scripts/check-branding.py'),path.join(ROOT,'app')],{stdio:'inherit'});
-stageDistributionLegal(ROOT,STAGE);
+const source=stageDistributionLegal(ROOT,STAGE);
+const info=JSON.parse(fs.readFileSync(path.join(STAGE,'BUILD-INFO.json'),'utf8'));info.sourceCommit=source.commit;info.license='GPL-3.0-only; see NOTICE';fs.writeFileSync(path.join(STAGE,'BUILD-INFO.json'),JSON.stringify(info,null,2));
 console.log('Linux application, corresponding source and readable Python backend staged.');
