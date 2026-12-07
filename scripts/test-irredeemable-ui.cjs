@@ -11,7 +11,7 @@ const ROOT=path.resolve(__dirname,'..'),BUILD=path.join(ROOT,'build'),info=requi
  await command('Runtime.enable');for(let i=0;i<100;i++){if(await ev("document.readyState==='complete'&&!!document.getElementById('openLegalNotices')"))break;await pause(200);}
  const report=await ev(`(async()=>{
  document.querySelectorAll('dialog[open]').forEach(d=>d.close());if($('coachSkip'))$('coachSkip').click();
- const opened=await api('open',{files:[${JSON.stringify(process.env.WEAPON_FIXTURE)}]});for(const row of opened)setSession(row);choose(opened[0].id);showTab('player');buttonState();
+ const opened=await api('open',{files:[${JSON.stringify(process.env.WEAPON_FIXTURE)}]});for(const row of opened)setSession(row);choose(opened[0].id);showTab('player');window.twistFocusedSections.player('profile');buttonState();
  const initiallyDisabled=$('setIrredeemable').disabled;
  $('irredeemableCharacter').value='jason';$('irredeemableCharacter').onchange();
  $('irredeemableAck').checked=true;$('irredeemableAck').onchange();const enabledAfterAck=!$('setIrredeemable').disabled;
