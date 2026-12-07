@@ -349,10 +349,13 @@ def main(q):
   extra={'stat':q.get('label') or '','value':q['value']}
  elif q['op']=='playerOption':
   kind=q.get('kind')
-  if kind not in ('relationship','criminal'):raise ValueError('Unknown player option')
-  after,extra=PLAYER.fill(before,health=False,armour=False,skills=False,relationship=kind=='relationship',criminal=kind=='criminal',relationship_value=q.get('value',100) if kind=='relationship' else 100,criminal_value=q.get('value',4) if kind=='criminal' else 4)
-  if kind=='relationship' and extra['relationship'] is None:raise ValueError('Relationship field not found; no changes made')
-  if kind=='criminal' and len(extra['criminal'])!=2:raise ValueError('Expected criminal profile for both characters; no changes made')
+  if kind=='irredeemable':
+   after,extra=PLAYER.set_irredeemable(before,q.get('character'),q.get('acknowledged',False))
+  else:
+   if kind not in ('relationship','criminal'):raise ValueError('Unknown player option')
+   after,extra=PLAYER.fill(before,health=False,armour=False,skills=False,relationship=kind=='relationship',criminal=kind=='criminal',relationship_value=q.get('value',100) if kind=='relationship' else 100,criminal_value=q.get('value',4) if kind=='criminal' else 4)
+   if kind=='relationship' and extra['relationship'] is None:raise ValueError('Relationship field not found; no changes made')
+   if kind=='criminal' and len(extra['criminal'])!=2:raise ValueError('Expected criminal profile for both characters; no changes made')
   m.Save(after)
  elif q['op']=='guns':
   chapter=q.get('chapter1',False)

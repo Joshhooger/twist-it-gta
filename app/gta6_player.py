@@ -136,3 +136,53 @@ def fill(data: bytes, health=True, armour=True, relationship=True, skills=True, 
         raise ValueError('Header changed')
     return bytes(out), report
 
+
+
+def set_irredeemable(data, character, acknowledged=False):
+    """Experimental witnessed state; exact edits to one character, never clears the breaking point."""
+    from save_blocks import block, replace
+    if acknowledged is not True:
+        raise ValueError('Acknowledge that Irredeemable may be permanent and keep an original backup')
+    names = {'lucia': '0x2fe5af54', 'jason': '0x257e5bac'}
+    if character not in names:
+        raise ValueError('Choose Lucia or Jason')
+    code = 0x22a87829
+    raw = block(data, code).decode('utf-8')
+    marker = '"$0xdad204f6":['
+    if raw.count(marker) != 1:
+        raise ValueError('Expected one player-character list; nothing changed')
+    pos = raw.index(marker) + len(marker)
+    decoder = json.JSONDecoder()
+    matches = []
+    while True:
+        while pos < len(raw) and raw[pos] in ' \r\n\t,': pos += 1
+        if pos >= len(raw): raise ValueError('Unterminated player-character list')
+        if raw[pos] == ']': break
+        record, end = decoder.raw_decode(raw, pos)
+        if not isinstance(record, dict): raise ValueError('Unknown player-character record')
+        if record.get('$0xacec22be', {}).get('$data') == names[character]:
+            matches.append((pos, end, record))
+        pos = end
+    if len(matches) != 1:
+        raise ValueError('Expected exactly one selected character; nothing changed')
+    start, end, record = matches[0]
+    before = {key: record.get(key) for key in ('$0x177caa16', '$0x5a5b3473')}
+    if type(before['$0x177caa16']) not in (int, float) or type(before['$0x5a5b3473']) is not int:
+        raise ValueError('Unknown criminal-profile fields; nothing changed')
+    segment = raw[start:end]
+    for key, value in [('$0x177caa16', '-100.000000'), ('$0x5a5b3473', '3')]:
+        pattern = re.compile(r'("' + re.escape(key) + r'":)(-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?)(?=[,}])')
+        if len(list(pattern.finditer(segment))) != 1:
+            raise ValueError('Criminal-profile field is ambiguous; nothing changed')
+        segment = pattern.sub(lambda m: m.group(1) + value, segment)
+    expected = dict(record)
+    expected.update({'$0x177caa16': -100.0, '$0x5a5b3473': 3})
+    if json.loads(segment) != expected:
+        raise ValueError('Unexpected character change; nothing changed')
+    updated = (raw[:start] + segment + raw[end:]).encode('utf-8')
+    output = replace(data, {code: updated})
+    if block(output, code) != updated:
+        raise ValueError('Irredeemable state failed read-back')
+    return output, {'character': character, 'score': {'before': before['$0x177caa16'], 'after': -100},
+                    'breakingPoint': {'before': before['$0x5a5b3473'], 'after': 3},
+                    'experimental': True, 'mayBePermanent': True}
