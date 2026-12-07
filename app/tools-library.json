@@ -74,6 +74,41 @@
       "equivalentSpecs": [
         3350386485
       ]
+    },
+    {
+      "key": "slim_jim",
+      "label": "Slim jim",
+      "spec": 2980300625,
+      "equivalentSpecs": [
+        2980300625
+      ],
+      "unlockFlag": 6
+    },
+    {
+      "key": "snap_gun",
+      "label": "Snap gun",
+      "spec": 4002506336,
+      "equivalentSpecs": [
+        4002506336
+      ],
+      "unlockFlag": 6
+    },
+    {
+      "key": "cutoff_tool",
+      "label": "Cutoff tool",
+      "spec": 1166348890,
+      "equivalentSpecs": [
+        1166348890
+      ],
+      "unlockFlag": 6
+    },
+    {
+      "key": "police_scanner",
+      "label": "Police scanner",
+      "spec": 3418100080,
+      "equivalentSpecs": [
+        3418100080
+      ]
     }
   ],
   "recipes": {
@@ -428,6 +463,126 @@
           "parent": "character",
           "values": {
             "$0xbe8e255c": 3350386485,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "slim_jim:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2980300625,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "slim_jim:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 2980300625,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "snap_gun:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 4002506336,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "snap_gun:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 4002506336,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "cutoff_tool:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 1166348890,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "cutoff_tool:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 1166348890,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "police_scanner:0": {
+      "character": 0,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 3418100080,
+            "$0x12ae4287": 3302890499,
+            "$0xe3fead7a": 1,
+            "$0x63b44f39": false
+          }
+        }
+      ]
+    },
+    "police_scanner:1": {
+      "character": 1,
+      "rows": [
+        {
+          "table": 1,
+          "parent": "character",
+          "values": {
+            "$0xbe8e255c": 3418100080,
             "$0x12ae4287": 3302890499,
             "$0xe3fead7a": 1,
             "$0x63b44f39": false

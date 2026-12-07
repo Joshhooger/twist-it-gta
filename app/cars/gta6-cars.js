@@ -28,6 +28,7 @@
   const TABLES = ['$0xfc8f2620', '$0x6ebbccb1', '$0xc500ddf4', '$0x9098d12e', '$0x1085013f'];
   const C = { id1: '$0xb4bfeab1', parent: '$0xc5730137', id2: '$0xbe8e255c', id3: '$0x12ae4287',
               value: '$0xe3fead7a', carId: '$0xd65b1f97', garage: '$0xb4ca9f4d' };
+  const AVAILABLE = '$0x953769aa', STATUS = '$0x28ce0fff';
   // count each problem so an edit can't add more of one the save already had
   const tally = list => { const m = new Map(); for (const p of list) m.set(p, (m.get(p) || 0) + 1); return m; };
   const NO_GARAGE_CLASSES = new Set(['Boats', 'Planes', 'Helicopters', 'Military', 'Industrial', 'Trains', 'Trailers', 'Unknown']);
@@ -199,6 +200,13 @@
       cid.forEach((v, k) => { if (big(v) !== 0n) out.push(k); });
       return out;
     }
+    // Every vehicle row parked on a garage spot, including factory cars with car id 0
+    // (no customisation record yet). Those still hold their spot in game.
+    parkedRows() {
+      const g = this.col(TABLES[1], C.garage), out = [];
+      g.forEach((v, k) => { if (u32(big(v)) !== 0n) out.push(k); });
+      return out;
+    }
     entryFor(carId) { return this.cars.find(c => u32(big(c['$0x1b60404d'])) === u32(carId)); }
     modelOf(entry) {
       const d = arr(entry['$0x08ccb621']).slice(20, 24).map(v => Number(big(v)) & 255);
@@ -213,7 +221,7 @@
     }
     garages() {
       const owned = this.ownedProperties(), occ = {};
-      for (const k of this.carRows()) { const d = this.describeRow(k); if (d.garage !== '0') occ[d.garage] = d; }
+      for (const k of this.parkedRows()) { const d = this.describeRow(k); if (!occ[d.garage]) occ[d.garage] = d; }
       let list = this.ownedGarages().filter(h => this.findGaragePurchase(h) >= 0 || occ[h]);   // only garages the car can be linked to
       if (!list.length) list = [...owned].filter(h => this.knownGarages.has(h) || occ[h]);
       for (const h of Object.keys(occ)) if (!list.includes(h) && owned.has(h)) list.push(h);
@@ -324,6 +332,11 @@
       const t2 = TABLES[1];
       const row = Object.fromEntries(Object.entries(lc.row).map(([k, v]) => [k, parseJSON(v)]));
       row[C.carId] = mk(s32(carId));
+      // Library rows keep the state of the save they were copied from. Two values from such a
+      // save hid an added Sandking from Scooter Bros (in-game confirmed Dec 7): the "available"
+      // flag must be true and the status bits must include 0x20, as on every listed car.
+      row[AVAILABLE] = mk('true');
+      if (row[STATUS] === undefined || (Number(big(row[STATUS])) & 0x20) === 0) row[STATUS] = mk(48n);
       row[C.garage] = mk(street ? 0n : s32(BigInt(garageHash)));
       // Parent = the purchase record under THIS garage (garage group -> garage -> intermediate -> purchase).
       // That chain is what places the car in a garage in game; street cars keep the generic purchase link.
@@ -374,7 +387,7 @@
         }
       }
       this.dropRows(removed, gone);
-      const ci = this.cars.findIndex(c => u32(big(c['$0x1b60404d'])) === carId);
+      const ci = carId === 0n ? -1 : this.cars.findIndex(c => u32(big(c['$0x1b60404d'])) === carId);
       if (ci >= 0) this.cars.splice(ci, 1);
     }
     dropRows(removed, goneIds) {
@@ -420,6 +433,9 @@
       const g = this.garages().find(x => x.hash === String(garageHash));
       if (!g) throw new Error('The player does not own that garage.');
       if (g.car && String(lc.modelId >>> 0) === g.car.modelId) throw new Error('That garage already has a ' + lc.name + '.');
+      if (lc.street) throw new Error(lc.name + ' copy is for street parking.');
+      // Check before removing anything, so a failed add never leaves the garage emptied.
+      if (this.findGaragePurchase(String(garageHash)) < 0) throw new Error('This garage has no purchase record in the save, so its car cannot be replaced here.');
       if (g.car) this.removeCarInGarage(garageHash);
       this.addCar(libKey, garageHash);
     }
@@ -438,7 +454,7 @@
       const rows = new Set(this.carRows().map(k => String(u32(big(this.col(TABLES[1], C.carId)[k])))));
       for (const r of rows) if (!this.cars.some(c => String(u32(big(c['$0x1b60404d']))) === r)) problems.push('garage row without vehicle data');
       const occ = {};
-      for (const k of this.carRows()) { const g = this.describeRow(k).garage; if (g !== '0') { occ[g] = (occ[g] || 0) + 1; if (occ[g] > 1) problems.push('two cars in one garage'); } }
+      for (const k of this.parkedRows()) { const g = this.describeRow(k).garage; occ[g] = (occ[g] || 0) + 1; if (occ[g] > 1) problems.push('two cars in one garage'); }
       return problems;
     }
     toBytes() {

@@ -5,7 +5,8 @@ import gta6_money as m
 import weapons as w
 import car_care as cc
 from clothing import _walk
-from save_blocks import block, records
+from save_blocks import block, records, replace
+import tool_flags
 
 LIB=json.loads((Path(__file__).with_name('tools-library.json')).read_text(encoding='utf-8'))
 TOOLS={x['key']:x for x in LIB['tools']}
@@ -35,6 +36,24 @@ def state(inv, ci, tool):
         return {'owned':bool(owned),'canGive':not owned,'reason':'','variants':len(owned)}
     except (ValueError,KeyError,IndexError,TypeError) as e:
         return {'owned':False,'canGive':False,'reason':str(e),'variants':0}
+
+def _unlock(data, keys):
+    """Set the game's own unlock value for tools whose flag is still 0 (values seen in game-written saves)."""
+    want={TOOLS[k]['spec']:TOOLS[k]['unlockFlag'] for k in keys if 'unlockFlag' in TOOLS[k]}
+    changes={};changed=[]
+    if not want:return data,changes,changed
+    for code in tool_flags.BLOCKS:
+        raw=block(data,code);obj=json.loads(raw)
+        if w.dumps(obj)!=raw:raise ValueError('Tool unlock block does not round-trip exactly')
+        n=0
+        for table in tool_flags.tables(obj):
+            ids=w.arr(table['$0xc17a88eb']);values=w.arr(table['$0xd681b464'])
+            if len(ids)!=len(values):raise ValueError('Tool unlock arrays differ in length')
+            for i,ident in enumerate(ids):
+                spec=tool_flags._number(ident)&0xffffffff
+                if spec in want and values[i]==0:values[i]=want[spec];n+=1;changed.append(spec)
+        if n:changes[code]=w.dumps(obj)
+    return (replace(data,changes) if changes else data),changes,changed
 
 def read(data):
     save=m.Save(data);chars=[]
@@ -74,9 +93,11 @@ def give(data, character, keys):
     if not added:raise ValueError('Selected tools are already in inventory; nothing changed')
     if any(invs[i]!=v for i,v in enumerate(before) if i not in cis):raise ValueError('Another character inventory changed')
     out=save.to_bytes();code=save.records[save.block_no][0]
+    out,flagBlocks,flagged=_unlock(out,keys)
     for rec in records(data):
-        if rec[0]!=code and block(out,rec[0])!=block(data,rec[0]):raise ValueError('An unrelated save block changed')
+        if rec[0]!=code and rec[0] not in flagBlocks and block(out,rec[0])!=block(data,rec[0]):raise ValueError('An unrelated save block changed')
     after=read(out)
     for ci in cis:
         if any(not t['owned'] for t in after['characters'][ci]['tools'] if t['key'] in keys):raise ValueError('Tool inventory read-back failed')
-    return out,{'added':added,'alreadyOwned':retained,'experimental':True,'unlockFlagsChanged':False,'acquiredStatsChanged':False}
+    labels={TOOLS[k]['spec']:TOOLS[k]['label'] for k in TOOLS}
+    return out,{'added':added,'alreadyOwned':retained,'experimental':True,'unlockFlagsChanged':bool(flagged),'unlockFlagsSet':sorted({labels[x] for x in flagged}),'acquiredStatsChanged':False}

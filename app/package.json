@@ -1,7 +1,7 @@
 {
   "name": "twist-it-gta",
   "productName": "Twist It GTA",
-  "version": "2.2.11",
+  "version": "2.2.12",
   "private": true,
   "main": "main.cjs",
   "license": "GPL-3.0-only"
