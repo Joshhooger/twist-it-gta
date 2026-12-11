@@ -4,8 +4,14 @@ from save_blocks import block,replace
 
 APPEARANCE=0x9653b39d
 ACTORS={'lucia':0xd058819f,'jason':0x072b3ff4}
-CURRENT_OUTFIT=25
-SLOTS=(8,12,15,17,19,20,22,23,29,30)
+# Saved outfits: 11 slots per character in the save's order (keys 563e915a 6d89bedc 880274e1 9c0b9d3b 9dc7a0b3
+# a1205245 b8a05664 ca6379ea e251a9c6 fd375f91 fefd631d). The game's wardrobe lists at most 10 and never lists
+# a1205245 (group 20), so nothing is written there. The outfit being worn is the group the character's
+# ActiveOutfitSlot ($0x6a7e136d) points at; it is not a fixed group.
+SLOTS=(8,12,15,17,19,22,23,25,29,30)
+HIDDEN_SLOT=20
+OUTFIT_SLOTS=tuple(sorted(SLOTS+(HIDDEN_SLOT,)))
+ACTIVE_KEY='$0x6a7e136d'
 LABELS={0x7ef06adb:'Colossus',0xbae85d3d:'Officer XXX',0x819df5f2:'Diver',0x214a3550:'Diver',0xa1c4c511:'Everyday Casual',0x59d2b6b9:'Leonida Woman',0xbc77fc9b:'Fishing Gear',0xd54c587f:'SWAT',0x473dc3de:'Football',0xe4cdbfa1:'Nudist 2'}
 OBSERVED_LABELS={'lucia':{0x1d4c359d:'Loungewear',0x421300d2:'Beach',0x42153f8b:'Minimalist',0x4ea07f02:'Underwear',0x7332ab2e:'Party',0x7e756dca:'Work'},'jason':{0x58025cd5:'Hiker'}}
 WS = b' \t\r\n'
@@ -106,6 +112,12 @@ def _groups(raw,actor):
     return result
 
 
+def active_group(raw,actor):
+    """Key of the outfit group this character is wearing (ActiveOutfitSlot), or None."""
+    node=_actors(raw)[actor];hits=[x for x in node[1] if x[0]==ACTIVE_KEY]
+    return u(raw,(hits[0][1],hits[0][2])) if hits else None
+
+
 def read(data):
     raw=block(data,APPEARANCE);characters=[]
     for name,actor in ACTORS.items():
@@ -113,7 +125,9 @@ def read(data):
         for i in SLOTS:
             g=groups[i];pieces=get(g['node'],'$0xfb5bb20d')[3][1]
             slots.append({'group':str(g['key']),'slot':i,'label':g['label'],'name':OBSERVED_LABELS.get(name,{}).get(g['label']) or LABELS.get(g['label'],('Outfit %08X'%g['label']) if g['label'] else 'Empty slot'),'pieces':len(pieces)})
-        characters.append({'key':name,'name':name.title(),'slots':slots})
+        h=groups[HIDDEN_SLOT];hp=get(h['node'],'$0xfb5bb20d')[3][1]
+        hidden={'group':str(h['key']),'slot':HIDDEN_SLOT,'label':h['label'],'pieces':len(hp),'note':'The game never lists this slot'} if (h['label'] or hp) else None
+        characters.append({'key':name,'name':name.title(),'slots':slots,'hiddenSlot':hidden})
     return {'characters':characters,'missingGarmentRule':'experimental; not automatically granting garments'}
 
 
@@ -121,7 +135,8 @@ def copy_outfit(data,donor,character,target_group,donor_group):
     if character not in ACTORS:raise ValueError('Choose Lucia or Jason')
     actor=ACTORS[character];traw=block(data,APPEARANCE);draw=block(donor,APPEARANCE)
     tg=_groups(traw,actor);dg=_groups(draw,actor)
-    targets=[tg[i] for i in SLOTS if tg[i]['key']==int(target_group)]
+    worn=active_group(traw,actor)
+    targets=[tg[i] for i in SLOTS if tg[i]['key']==int(target_group) and tg[i]['key']!=worn]
     sources=[dg[i] for i in SLOTS if dg[i]['key']==int(donor_group) and dg[i]['label']]
     if len(targets)!=1 or len(sources)!=1:raise ValueError('Choose an outfit and a valid target slot')
     t,d=targets[0],sources[0];dk=get(d['node'],'$key');tk=get(t['node'],'$key')
@@ -137,9 +152,9 @@ def copy_outfit(data,donor,character,target_group,donor_group):
 def merge_ownership(data,donor):
     traw=block(data,APPEARANCE);draw=block(donor,APPEARANCE);changes=[];added=0
     for actor in ACTORS.values():
-        targets=_groups(traw,actor);sources={g['key']:g for i,g in enumerate(_groups(draw,actor)) if i not in (*SLOTS,CURRENT_OUTFIT) and not g['label']}
+        targets=_groups(traw,actor);sources={g['key']:g for i,g in enumerate(_groups(draw,actor)) if i not in OUTFIT_SLOTS and not g['label']}
         for i,t in enumerate(targets):
-            if i in (*SLOTS,CURRENT_OUTFIT) or t['label'] or t['key'] not in sources:continue
+            if i in OUTFIT_SLOTS or t['label'] or t['key'] not in sources:continue
             d=sources[t['key']];ta=get(t['node'],'$0xfb5bb20d');da=get(d['node'],'$0xfb5bb20d')
             def signature(raw,node):
                 a=get(node,'$0x65121749');b=get(node,'$0x3eaddcd7')

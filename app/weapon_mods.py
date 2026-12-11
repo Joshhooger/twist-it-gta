@@ -54,6 +54,10 @@ def part_name(item):
     named = PARTS.get(item, (None, ''))[1] or _text(item)
     if named:
         return named
+    from hash_names import label as reference_label
+    reference = reference_label(item, 'weaponmod_')
+    if reference:
+        return reference
     cat = PARTS.get(item, (None,))[0]
     return '%s %08X' % (CATEGORIES.get(cat, 'Part'), item)
 

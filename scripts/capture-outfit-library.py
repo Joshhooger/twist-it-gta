@@ -17,7 +17,7 @@ def capture(inputs,labels):
                 _,_,_,inv,ward,children=cc.inventory(data,who)
                 allrows=w.rows(inv);reg=w.arr(inv[w.REG])
                 for index,g in enumerate(c._groups(raw,actor)):
-                    if index not in c.SLOTS or not g['label']:continue
+                    if index not in c.OUTFIT_SLOTS or not g['label']:continue
                     group=json.loads(raw[g['start']:g['end']]);group.pop('$key')
                     pieces=group['$0xfb5bb20d']
                     if not pieces:continue

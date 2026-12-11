@@ -9,6 +9,9 @@ from provenance import allocate
 CATALOG=json.loads((Path(__file__).parent/'clothing-catalog.json').read_text(encoding='utf-8'))
 ENTRIES={e['id']:e for e in CATALOG['entries']}
 OWNERS={'lucia':0xc0000002,'jason':0xc0000003}
+# The game expects exactly one entry in these barber slots. They are styles,
+# not collectible garments; granting every style can lock the barber menu.
+BARBER_SLOTS={0x68146fbf,0xc428c925,0x1eeeb258,0x104ddb0a,0xda736954}
 
 def inventory(data,character):
     if character not in OWNERS:raise ValueError('Choose Lucia or Jason')
@@ -30,8 +33,16 @@ def read(data,character):
     rows=[]
     for entry in CATALOG['entries']:
         if entry['character']!=character:continue
+        # Replace placeholders only; never overwrite a known game/display name.
+        display=entry
+        if entry['name'].lower().startswith(('unnamed ', 'unknown ')):
+            from hash_names import label as reference_label
+            name=reference_label(entry['spec'], 'garment_') or reference_label(entry['spec'], 'cosmetic_')
+            if name:display={**entry,'name':name}
         recipe=CATALOG['recipes'].get(entry['id']);schema=bool(recipe and w.TABLES[recipe['table']-1] in inv and set(recipe['values'])|{w.ID,w.PARENT}==set(inv[w.TABLES[recipe['table']-1]]))
-        rows.append({**entry,'owned':entry['spec'] in have,'supported':schema,'reason':'' if schema else 'Reference only: no compatible recorded entry'})
+        barber=bool(recipe and recipe['values'].get(w.CAT,0)&0xffffffff in BARBER_SLOTS)
+        rows.append({**display,'owned':entry['spec'] in have,'supported':schema and not barber,
+                     'reason':'Change this style at the barber in game' if barber else '' if schema else 'Reference only: no compatible recorded entry'})
     return {'character':character,'entries':rows,'ownedCount':len(children),'uniqueOwned':len(have),'catalogueEntries':len(ENTRIES),'namedReferenceEntries':CATALOG['namedReferenceEntries'],'recordedRecipes':len(CATALOG['recipes']),'inventoryProblem':problem,'experimental':True}
 
 def add(data,character,ids,repair=False):

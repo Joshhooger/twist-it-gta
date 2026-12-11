@@ -6,8 +6,9 @@
   the game writes; all four are raised to it together.
 * Consumables a character carries are main-list rows at slotid_pocket under the character's own row
   (item 0x4f31c2d3 at slotid_character_0 for Lucia, _1 for Jason). The most the game writes on its own
-  rows: Adrenaline 3, Zombix 5, Cigarettes 40, Macizo Cigar 3, Driip Vape 2, Joint 1,
-  and each Manifestick 5. A row is raised in place or added.
+  rows: Adrenaline 3, Zombix 5, Cigarettes 40, Macizo Cigar 3, Driip Vape 2, Joint 2,
+  and each Manifestick 5; Coke Baggie 1. Joint 2 is witnessed in the locally tested save,
+  not asserted as an absolute carry limit. A row is raised in place or added; higher counts stay.
 * Gym memberships are rows document_membership_gym_<gym> at slotid_document under Lucia's sp_player
   row; gymmembershipowned counts them ('GYM MEMBERSHIPS PURCHASED x / 8'). All eight occur in saves.
 Values are only raised; every other block is verified unchanged.
@@ -27,7 +28,9 @@ BAR_MAX = 100
 RE_ATTR = re.compile(rb'("\$0x749dbb9e":\{"\$content":"int_array","\$data":\[)([0-9,\-]*)(\])')
 CONSUMABLES = {0x11b52f05: ('Adrenaline', 3), 0x2d06662e: ('Zombix', 5),
                J('consumable_pocket_cigarettes_001'): ('Cigarettes', 40), J('consumable_pocket_cigars_001'): ('Macizo Cigar', 3),
-               J('consumable_pocket_vape_001'): ('Driip Vape', 2), J('consumable_pocket_weed_420'): ('Joint', 1),
+               J('consumable_pocket_vape_001'): ('Driip Vape', 2), J('consumable_pocket_weed_420'): ('Joint', 2),
+               # Witnessed pocket row; game text confirms the label, internal token unknown.
+               0x86c4f67d: ('Coke Baggie', 1),
                J('consumable_pocket_manifestick_001'): ('Manifestick', 5),
                J('consumable_pocket_manifestick_002'): ('Manifestick Pure', 5)}
 CHARACTER_ROW, S_POCKET = 0x4f31c2d3, J('slotid_pocket')

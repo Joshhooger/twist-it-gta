@@ -16,7 +16,8 @@ def _state(data,who):
     save,invs,index,inv,ward,children=cc.inventory(data,who)
     raw=block(data,c.APPEARANCE);groups=c._groups(raw,c.ACTORS[who])
     slots=[groups[i] for i in c.SLOTS]
-    empty=[g for g in slots if not g['label'] and not c.get(g['node'],'$0xfb5bb20d')[3][1]]
+    worn=c.active_group(raw,c.ACTORS[who])
+    empty=[g for g in slots if not g['label'] and not c.get(g['node'],'$0xfb5bb20d')[3][1] and g['key']!=worn]
     return save,invs,index,inv,ward,children,raw,groups,slots,empty
 
 def _missing(entry,inv,children):

@@ -9,9 +9,11 @@
  hint.textContent='Download the installer, finish any active jobs, then close Twist It and run it to update. Your saves stay where they are.';
  download.id='downloadReleaseUpdate';download.textContent='Download update';later.textContent='Later';later.className='secondary';later.onclick=()=>prompt.close();
  prompt.append(title,notes,hint,download,later);document.body.append(prompt);
- const full=document.createElement('button');full.id='downloadFullInstaller';full.textContent='Full installer instead';full.className='secondary';full.onclick=async()=>{try{const r=await window.gta.run('downloadReleaseUpdate');if(!r.ok)throw Error(r.error);}catch(e){hint.textContent=e.message;}};prompt.append(full);
+ const full=document.createElement('button');full.id='downloadFullInstaller';full.textContent='Full installer instead';full.className='secondary';full.onclick=async()=>{full.disabled=true;try{hint.textContent='Getting the full installer. This can take a minute.';const r=await window.gta.run('downloadReleaseUpdate');if(!r.ok)throw Error(r.error);hint.textContent=state.textContent=installerMessage(r.data);}catch(e){hint.textContent=e.message;}finally{full.disabled=false;}};
+ // What happened after the installer button: started by the app (Windows) or opened in the browser.
+ function installerMessage(d){return d&&d.installerStarted?'The installer is opening. Twist It will close now; follow the installer, then Twist It starts again.':'Download opened in your browser. When it finishes, close Twist It and run the downloaded file.';}prompt.append(full);
  let small=false;
- download.onclick=async()=>{download.disabled=true;later.disabled=true;try{hint.textContent=small?'Downloading and checking the update. Twist It will restart when ready.':'Opening the full installer download…';const r=await window.gta.run(small?'installSmallUpdate':'downloadReleaseUpdate');if(!r.ok)throw Error(r.error);state.textContent=small?'Restarting to install the update…':'Installer download opened in your browser.';prompt.close();}catch(e){hint.textContent=e.message+' You can use the full installer instead.';state.textContent=e.message;}finally{download.disabled=false;later.disabled=false;}};
+ download.onclick=async()=>{download.disabled=true;later.disabled=true;try{hint.textContent=small?'Downloading and checking the update. Twist It will restart when ready.':'Getting the full installer. This can take a minute.';const r=await window.gta.run(small?'installSmallUpdate':'downloadReleaseUpdate');if(!r.ok)throw Error(r.error);state.textContent=small?'Restarting to install the update…':installerMessage(r.data);prompt.close();}catch(e){hint.textContent=e.message+' You can use the full installer instead.';state.textContent=e.message;}finally{download.disabled=false;later.disabled=false;}};
  let checking=false;
  async function run(manual){
   if(checking)return;checking=true;check.disabled=true;if(manual)state.textContent='Checking GitHub…';
@@ -21,5 +23,10 @@
   }catch{if(manual)state.textContent='Could not check for updates. Check your connection and try again.';}finally{checking=false;check.disabled=false;}
  }
  check.onclick=()=>run(true);
+ // Report how the last small update ended (the restart script used to fail silently).
+ const result=document.createElement('dialog');result.id='updateResult';result.style.maxWidth='560px';const resultText=document.createElement('p'),resultOk=document.createElement('button');resultOk.textContent='OK';resultOk.onclick=()=>result.close();result.append(resultText,resultOk);document.body.append(result);
+ (async()=>{try{const r=await window.gta.run('lastUpdateResult');const u=r&&r.ok&&r.data;if(!u||!u.kind)return;
+  resultText.textContent=u.kind==='updated'?`Twist It was updated to ${u.to||u.current}.`:u.kind==='broken'?`The update to ${u.to} stopped partway${u.detail?' ('+u.detail+')':''}. Please download and run the full installer from Settings > Check for updates.`:`The update to ${u.to} did not install${u.detail?' ('+u.detail+')':''}. You are still on ${u.current}. Try again, or use the full installer from Settings > Check for updates.`;
+  state.textContent=resultText.textContent;const show=()=>{if(!document.querySelector('dialog[open]'))result.showModal();else setTimeout(show,2000);};show();}catch{}})();
  if(!window.gta.testMode)setTimeout(()=>run(false),12000);
 })();

@@ -43,6 +43,10 @@ UPGRADES = {
     # Engine level 4 as the mod shop wrote it on the tester Schutzen (Dec 3): row 0xe76c57be at slotid_vmod_<model>_base_engine;
     # record word 0x05f7b77f is common to all 28 records carrying that row and to no other engine.
     'engine': {'label': 'Engine level 4', 'slot': 'engine', 'item': 0xe76c57be, 'word': 0x05f7b77f, 'replace': True},
+    # In-game-tested package: windows row plus all three protection record words.
+    # Vehicle body armour was also confirmed in game by the tester.
+    'bulletproof': {'label': 'Bulletproof package', 'slot': 'windows', 'item': 0x8e14f61f,
+                    'word': 0xb8f23806, 'words': (0xb8f23806, 0x814a5969, 0x06f8b9a9)},
 }
 # Other engine rows and the one record word unique to each (same correlation over 102 saves); dropped when level 4 replaces them.
 ENGINE_WORDS = {0x76796976: 0x2894c4fc, 0xb045325d: 0x77b196af, 0x50d68c1b: 0x21d5a89c, 0xb38a3a8f: 0x83fd8e1a, 0xf73945bd: 0xaf0083dc,
@@ -133,8 +137,11 @@ def read(data):
             except (ValueError, KeyError, TypeError): rec = None
         ups = {}
         for k, u in UPGRADES.items():
-            ups[k] = {'label': u['label'], 'installed': u['word'] in words, 'experimental': k == 'engine',
-                      'canAdd': rec is not None and _is_road(model) and u['word'] not in words}
+            fitted = all(h in words for h in u.get('words', (u['word'],)))
+            if k == 'bulletproof':
+                fitted = fitted and slots.get(J('slotid_vmod_%s_base_windows' % (model and model['token']))) == u['item']
+            ups[k] = {'label': u['label'], 'installed': fitted, 'experimental': k == 'engine',
+                      'canAdd': rec is not None and _is_road(model) and not fitted}
         out.append({'row': row, 'modelId': items[row] & 0xffffffff, 'token': model and model['token'],
                     'advancedTracker': ADVANCED_TRACKER in words or INTEGRATED_TRACKER in words or any(i in TRACKER_ITEMS for i in slots.values()),
                     'name': model and model['name'], 'road': _is_road(model), 'hasRecord': rec is not None,
@@ -277,6 +284,43 @@ def _move_tracking(data, old, new):
     return replace(data, {TRACKING: out}), len(hits)
 
 
+def apply_batch(data, actions):
+    """Apply a reviewed selection atomically; follow vehicle IDs through row repairs."""
+    if not isinstance(actions, list) or not 1 <= len(actions) <= 4096:
+        raise ValueError('Select at least one vehicle change')
+    initial = read(data)
+    ids = w.arr(_inv(money.Save(data))[VEH][w.ID])
+    plan, seen = [], set()
+    for action in actions:
+        if not isinstance(action, dict): raise ValueError('Invalid vehicle selection')
+        kind = action.get('kind')
+        if kind in ('register', 'apps'):
+            key = (kind,)
+            entry = (kind, None, None, None)
+        elif kind == 'upgrade':
+            row, upgrade = action.get('row'), action.get('upgrade')
+            if type(row) is not int or not 0 <= row < len(ids) or upgrade not in UPGRADES:
+                raise ValueError('Invalid vehicle upgrade selection')
+            car = initial['vehicles'][row]
+            if action.get('modelId') != car['modelId'] or not car['upgrades'][upgrade]['canAdd']:
+                raise ValueError('Vehicle changed or upgrade unavailable; refresh the list')
+            key = (kind, ids[row], upgrade)
+            entry = (kind, ids[row], car['modelId'], upgrade)
+        else: raise ValueError('Unknown vehicle change')
+        if key in seen: raise ValueError('Duplicate vehicle change')
+        seen.add(key); plan.append(entry)
+    result, reports = data, []
+    for kind, ident, model, upgrade in plan:
+        if kind == 'register': result, report = register_cars(result)
+        elif kind == 'apps': result, report = unlock_phone_apps(result)
+        else:
+            current_ids = w.arr(_inv(money.Save(result))[VEH][w.ID])
+            if current_ids.count(ident) != 1: raise ValueError('Vehicle identity became ambiguous; nothing saved')
+            result, report = add_upgrade(result, current_ids.index(ident), model, upgrade)
+        reports.append(report)
+    return result, {'changesApplied': len(reports), 'changes': reports}
+
+
 def add_upgrade(data, row, model_id, kind):
     if kind not in UPGRADES: raise ValueError('Unknown upgrade')
     u = UPGRADES[kind]
@@ -303,7 +347,8 @@ def add_upgrade(data, row, model_id, kind):
         if any(r['data'][w.SPEC] & 0xffffffff not in ENGINE_WORDS and r['data'][w.SPEC] & 0xffffffff != u['item'] for r in engines):
             raise ValueError('Existing engine is not mapped; cannot safely replace its record word')
         drop = {ENGINE_WORDS[r['data'][w.SPEC] & 0xffffffff] for r in engines if r['data'][w.SPEC] & 0xffffffff in ENGINE_WORDS}
-    keep = [h for h in hashes if h not in drop] + [u['word']]
+    keep = [h for h in hashes if h not in drop]
+    keep += [h for h in u.get('words', (u['word'],)) if h not in keep]
     new = bytearray(blob[:42] + struct.pack('<%dI' % len(keep), *keep) + blob[42 + 4 * len(hashes):])
     struct.pack_into('<Q', new, 0, len(new)); struct.pack_into('<I', new, 30, 4 + 4 * len(keep))
     struct.pack_into('<I', new, 38, len(keep)); vx.sections(bytes(new))
@@ -314,6 +359,8 @@ def add_upgrade(data, row, model_id, kind):
     used = w._all_ids(invs); vid = w.arr(inv[VEH][w.ID])[row]
     rows, _, reg = _walk(inv); slot = J('slotid_vmod_%s_base_%s' % (car['token'], u['slot']))
     existing = [r for r in rows if reg[r['data'][w.PARENT]] == vid and r['data'][w.CAT] & 0xffffffff == slot]
+    if kind == 'bulletproof' and existing and (len(existing) != 1 or existing[0]['data'][w.SPEC] & 0xffffffff != u['item']):
+        raise ValueError('This car has an unmapped windows part; nothing changed')
     if existing and u.get('replace'):
         r = existing[0]; colx = w.arr(inv[w.TABLES[r['table'] - 1]][w.SPEC]); colx[r['position']] = _store(colx, u['item'])
     elif not existing:
@@ -327,7 +374,7 @@ def add_upgrade(data, row, model_id, kind):
     check = read(data3)['vehicles'][row]
     if not check['upgrades'][kind]['installed']: raise ValueError('%s failed read-back; nothing was saved' % u['label'])
     return data3, {'row': row, 'rowMoved': bool(repaired), 'upgrade': u['label'], 'newSerial': '%08x' % new_serial, 'currentVehicleMoved': bool(moved),
-                   'orderRepaired': bool(repaired), 'experimental': kind not in ('nitrous', 'turbo', 'transmission')}
+                   'orderRepaired': bool(repaired), 'experimental': kind not in ('nitrous', 'turbo', 'transmission', 'bulletproof')}
 
 
 def _phones(obj):

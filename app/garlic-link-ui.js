@@ -17,7 +17,8 @@
   }catch(e){$('garlicSetupState').textContent=e.message;$('garlicLinkState').textContent=e.message;}
   finally{refreshing=false;}
  }
- $('garlicCheckSetup').onclick=()=>refresh();$('garlicUseSaved').onclick=()=>refresh(true);
+ $('garlicCheckSetup').onclick=()=>refresh();
+ if($('chooseGarlicFolder'))$('chooseGarlicFolder').onclick=async()=>{try{const r=await window.gta.run('chooseGarlicFolder');if(!r.ok)throw Error(r.error);if(r.data&&r.data.chosen)await refresh(true);}catch(e){$('garlicSetupState').textContent=e.message;$('garlicLinkState').textContent=e.message;}};$('garlicUseSaved').onclick=()=>refresh(true);
  const oldGet=$('getGta').onclick;$('getGta').onclick=async()=>{await oldGet();await refresh();};
  const oldSettings=$('settingsOpen').onclick;$('settingsOpen').onclick=()=>{oldSettings();refresh();};
  window.addEventListener('focus',()=>{if($('getGtaDialog').open||$('settings').open)refresh();});

@@ -3,7 +3,7 @@ from pathlib import Path
 import shutil, subprocess, re, json, sys,hashlib
 ROOT=Path(__file__).resolve().parents[1]
 APP=ROOT/'app'; BUILD=ROOT/'build'; STAGE=BUILD/'core-src'
-data_files=['variant-kit-ids.json','weapon-catalog.json','weapons-library.json','weapon-unlocks.json','clothing-catalog.json','compendium-data.json','gun-finishes.json','mod-names.json','tools-library.json','outfits-library.json']
+data_files=['variant-kit-ids.json','weapon-catalog.json','weapons-library.json','weapon-unlocks.json','clothing-catalog.json','compendium-data.json','gun-finishes.json','mod-names.json','tools-library.json','outfits-library.json','looks-library.json','verified-hash-names.json']
 tracked=[*APP.glob('*.py'),*[APP/name for name in data_files],APP/'assets/save-icon.png',APP/'cars/game-vehicle-roster.json']
 fingerprint=lambda:{p.relative_to(APP).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in tracked}
 source_hashes=fingerprint()

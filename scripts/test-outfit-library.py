@@ -12,9 +12,11 @@ def refused(fn,text):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('package');p.add_argument('--member',required=True);p.add_argument('--only-new',action='store_true');q=p.parse_args()
     path=Path(q.package);original=path.read_bytes();data=backend.one(backend.members(path),q.member)
-    assert c.CURRENT_OUTFIT==25 and 25 not in c.SLOTS and len(c.SLOTS)==10
-    worn=c._groups(c.block(data,c.APPEARANCE),c.ACTORS['jason'])[25]
-    refused(lambda:c.copy_outfit(data,data,'jason',worn['key'],worn['key']),'valid target slot')
+    assert len(c.SLOTS)==10 and 25 in c.SLOTS and c.HIDDEN_SLOT==20 and 20 not in c.SLOTS and len(c.OUTFIT_SLOTS)==11
+    raw=c.block(data,c.APPEARANCE);wk=c.active_group(raw,c.ACTORS['jason'])
+    hidden=c._groups(raw,c.ACTORS['jason'])[c.HIDDEN_SLOT]
+    refused(lambda:c.copy_outfit(data,data,'jason',hidden['key'],hidden['key']),'valid target slot')
+    if wk is not None:refused(lambda:c.copy_outfit(data,data,'jason',wk,wk),'valid target slot')
     checked=[]
     selected={e['id'] for e in json.loads((ROOT/'build/outfits-new-options.json').read_text())['added']} if q.only_new else set(o.ENTRIES)
     for entry in o.LIBRARY['entries']:

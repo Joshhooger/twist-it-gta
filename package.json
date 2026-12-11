@@ -1,6 +1,6 @@
 {
   "name": "twist-it-gta-private-build",
-  "version": "2.2.12",
+  "version": "2.2.13",
   "private": true,
   "description": "Desktop save editor build tooling",
   "devDependencies": {

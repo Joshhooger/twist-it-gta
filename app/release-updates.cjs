@@ -27,6 +27,32 @@ function createChecker({current,fetcher=globalThis.fetch,now=Date.now}){
   return pending;
  }
  async function download(open){const result=await check();if(!result.available||!result.downloadUrl)throw Error('No newer Windows installer is available. Use the verified small update if offered.');await open(result.downloadUrl);return {opened:true};}
- return {check,download};
+ // Windows: fetch the installer from the release itself, check it, and save it so the app can start it.
+ // Before this, the button only opened the browser, and people expected it to install by itself.
+ async function saveInstaller({dir,fsImpl=require('fs'),pathImpl=require('path')}){
+  const result=await check();if(!result.available||!result.downloadUrl)throw Error('No newer Windows installer is available. Use the verified small update if offered.');
+  const asset=(result.assets||[]).find(a=>a.browser_download_url===result.downloadUrl);
+  if(!asset||!Number.isSafeInteger(asset.size)||asset.size<1||asset.size>1024*1024*1024||!/^[A-Za-z0-9._-]+\.exe$/.test(asset.name))throw Error('The installer details from GitHub are incomplete.');
+  let expected=null;const sums=(result.assets||[]).find(a=>a.name==='SHA256SUMS.txt'&&a.state==='uploaded'&&a.size>0&&a.size<65536&&releaseURL(a.browser_download_url));
+  if(sums){for(const line of (await readAsset(fetcher,sums.browser_download_url,65536)).toString('utf8').split(/\r?\n/)){const m=/^([a-f0-9]{64})\s+\*?(.+)$/i.exec(line.trim());if(m&&m[2].trim()===asset.name)expected=m[1].toLowerCase();}}
+  const bytes=await readAsset(fetcher,asset.browser_download_url,asset.size);
+  if(bytes.length!==asset.size)throw Error('The installer download was incomplete.');
+  const digest=require('crypto').createHash('sha256').update(bytes).digest('hex');
+  if(expected&&digest!==expected)throw Error('The installer download failed its checksum.');
+  fsImpl.mkdirSync(dir,{recursive:true});const file=pathImpl.join(dir,asset.name),part=file+'.part';
+  fsImpl.writeFileSync(part,bytes);fsImpl.renameSync(part,file);
+  return {file,version:result.version,sha256:digest,checksumListed:!!expected};
+ }
+ return {check,download,saveInstaller};
+}
+const DOWNLOAD_HOSTS=['github.com','release-assets.githubusercontent.com','objects.githubusercontent.com'];
+function releaseURL(url){try{const u=new URL(url);return u.href.startsWith(`https://github.com/${REPO}/releases/download/`)&&!u.username&&!u.password&&!u.search&&!u.hash;}catch{return false;}}
+async function readAsset(fetcher,url,max){
+ if(!releaseURL(url))throw Error('Unexpected installer address.');
+ const r=await fetcher(url,{redirect:'follow',signal:AbortSignal.timeout(600000),headers:{'User-Agent':'Twist-It-GTA-update'}});
+ if(!r.ok)throw Error('The installer download failed. Check your connection and try again.');
+ if(r.url){const u=new URL(r.url);if(u.protocol!=='https:'||!DOWNLOAD_HOSTS.includes(u.hostname))throw Error('Unexpected installer download host.');}
+ const chunks=[];let n=0;for await(const c of r.body){n+=c.length;if(n>max)throw Error('The installer download is larger than expected.');chunks.push(c);}
+ return Buffer.concat(chunks);
 }
 module.exports={version,newer,select,createChecker};

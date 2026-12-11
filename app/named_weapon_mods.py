@@ -27,7 +27,9 @@ def token(value):
     # Collision candidates are not promoted into a single asserted name.
     s = names().get(str(value & 0xffffffff), '')
     from clothing import _joaat
-    return s if re.fullmatch(r'[a-z0-9_]+', s) and _joaat(s) == value & 0xffffffff else ''
+    if re.fullmatch(r'[a-z0-9_]+', s) and _joaat(s) == value & 0xffffffff:return s
+    from hash_names import token as reference_token
+    return reference_token(value, 'weaponmod_') or reference_token(value, 'slotid_weaponmod_')
 
 
 def words(s):
@@ -41,6 +43,10 @@ def part_label(part):
     label = PARTS.get(part, (None, ''))[1] or _text(part)
     if label:
         return label, False
+    from hash_names import label as reference_label
+    reference = reference_label(part, 'weaponmod_')
+    if reference:
+        return reference, True
     s = token(part)
     if s.startswith('weaponmod_'):
         return words('_'.join(s.split('_')[3:])), True

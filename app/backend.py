@@ -169,6 +169,18 @@ def main(q):
   if not report['changed']:return {'output':q['input'],**report}
   return {**write_zip(q['output'],branded),**report}
  if q['op']=='import_slot':return import_slot(q,files)
+ if q['op']=='delete_slot':
+  if q.get('acknowledged') is not True:raise ValueError('Confirm the save slot deletion first')
+  one(files,q['member'])
+  name=PurePosixPath(q['member']).name
+  if not re.fullmatch(r'SARC\d{4}',name):raise ValueError('Only manual save slots can be deleted')
+  manual=[n for n,b in files if re.fullmatch(r'SARC\d{4}',PurePosixPath(n).name) and b[:4]==b'JSAV']
+  if len(manual)<=1:raise ValueError('Keep at least one manual save slot in the package')
+  parent=str(PurePosixPath(q['member']).parent)
+  if not re.fullmatch(r'sdimg_SAVEDATASARC\d{4}',PurePosixPath(parent).name):raise ValueError('Unsupported save container layout')
+  kept=[(n,b) for n,b in files if not n.startswith(parent+'/')]
+  result=write_zip(q['output'],kept)
+  return {**result,'deletedSlot':name,'removedFiles':len(files)-len(kept)}
  if q['op']=='split_encrypted':
   if not files:raise ValueError('No encrypted containers were found')
   for name,data in files:
@@ -235,6 +247,9 @@ def main(q):
  if q['op']=='outfit_library_read':
   import outfit_library
   return outfit_library.read(before)
+ if q['op']=='looks_read':
+  import looks
+  return looks.read(before)
  if q['op']=='vehicle_extra_read':return VEXTRA.read(before)
  if q['op']=='car_care_read':return CARCARE.read(before)
  if q['op']=='completion_read':return COMPLETE.read(before)
@@ -285,9 +300,10 @@ def main(q):
   lines=q.get('lines')
   if not isinstance(lines,list) or not lines or not all(isinstance(x,str) for x in lines):raise ValueError('Choose at least one activity')
   after,extra=COMPLETE.apply(before,lines);m.Save(after)
- elif q['op'] in ('car_register','car_upgrade','phone_apps','car_order'):
+ elif q['op'] in ('car_register','car_upgrade','car_batch','phone_apps','car_order'):
   if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge this edit first')
-  if q['op']=='car_register':after,extra=CARCARE.register_cars(before)
+  if q['op']=='car_batch':after,extra=CARCARE.apply_batch(before,q.get('actions'))
+  elif q['op']=='car_register':after,extra=CARCARE.register_cars(before)
   elif q['op']=='car_upgrade':after,extra=CARCARE.add_upgrade(before,int(q['row']),q.get('model_id'),str(q.get('upgrade')))
   elif q['op']=='car_order':
    after,n=CARCARE.repair_order(before)
@@ -295,6 +311,10 @@ def main(q):
    extra={'orderRepaired':True}
   else:after,extra=CARCARE.unlock_phone_apps(before)
   m.Save(after)
+ elif q['op']=='look_apply':
+  if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the look change first')
+  import looks
+  after,extra=looks.apply(before,q.get('lucia_look') or None,q.get('jason_look') or None);m.Save(after)
  elif q['op']=='outfit_library_add':
   if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the outfit addition first')
   import outfit_library
@@ -342,6 +362,20 @@ def main(q):
   after,extra=MODS.set_part(before,int(q['row']),int(q['index']),q['part'],q.get('model_id'))
   if not extra.get('changed'):raise ValueError('That part is already fitted; nothing was changed')
   m.Save(after)
+ elif q['op']=='player_max':
+  if q.get('acknowledged') is not True:raise ValueError('Review Max all first')
+  after,health=VITALS.fill(before,skills=False)
+  after,skills=LEVELS.set_levels(after,{who:dict(LEVELS.LEVEL_MAX) for who in ('lucia','jason')})
+  shape_choice={c['key']:12 for c in LEVELS.read_shape(after)['characters'] if c['value']!=12}
+  body=[]
+  if shape_choice:after,body=LEVELS.set_shape(after,shape_choice)
+  after,profile=PLAYER.fill(after,health=False,armour=False,skills=False,relationship=True,criminal=True,criminal_value=4)
+  extras=CHAREX.read(after);bars=None;pockets=None
+  if extras.get('barsProblem'):raise ValueError(extras['barsProblem'])
+  if any(b['lowest'] is None for b in extras['bars']):raise ValueError('Bar lengths could not be read')
+  if any(b['lowest']<b['max'] for b in extras['bars']):after,bars=CHAREX.fill_bars(after)
+  if any(c['have']<c['most'] for c in extras['consumables']):after,pockets=CHAREX.fill_consumables(after)
+  extra={'health':health,'skills':skills,'body':body,'profile':profile,'bars':bars,'pockets':pockets,'breakingPointUnchanged':True};m.Save(after)
  elif q['op']=='vitals':after,extra=VITALS.fill(before,skills=False);m.Save(after)  # skills edit not working reliably in game: left out
  elif q['op']=='stats_set':
   after=STATSN.set_value(before,str(q['table']),int(q['index']),q['value'],q.get('expected'))

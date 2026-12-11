@@ -12,11 +12,11 @@ const ROOT=path.resolve(__dirname,'..'),BUILD=path.join(ROOT,'build'),info=requi
  const report=await ev(`(async()=>{
  document.querySelectorAll('dialog[open]').forEach(d=>d.close());if($('coachSkip'))$('coachSkip').click();
  const opened=await api('open',{files:[${JSON.stringify(process.env.WEAPON_FIXTURE)}]});for(const row of opened)setSession(row);choose(opened[0].id);showTab('player');
- const card=$('irredeemableCard'),initiallyHidden=card.hidden&&getComputedStyle(card).display==='none';
+ const card=$('irredeemableCard'),initiallyVisible=!card.hidden&&getComputedStyle(card).display!=='none';
  const checked=[];
- for(const b of $('pane-player').querySelectorAll('.section-switcher button')){b.click();const section=$('pane-player').dataset.section;const visible=!card.hidden&&getComputedStyle(card).display!=='none';if(visible!==(section==='profile'))throw Error('Irredeemable visibility incorrect in '+section);checked.push(section);}
+ for(const b of $('pane-player').querySelectorAll('.section-switcher button')){b.click();const section=$('pane-player').dataset.section;const visible=!card.hidden&&getComputedStyle(card).display!=='none';if(visible!==(section==='skills'))throw Error('Irredeemable visibility incorrect in '+section);checked.push(section);}
  window.twistFocusedSections.player('profile');card.scrollIntoView({block:'start'});
- return {initiallyHidden,onlyProfile:checked.length===5,oneControl:document.querySelectorAll('#setIrredeemable').length===1,profileVisible:!card.hidden};})()`);
+ return {initiallyVisible,onlyPlayer:checked.length===3,oneControl:document.querySelectorAll('#setIrredeemable').length===1,profileVisible:!card.hidden};})()`);
  for(const [key,value] of Object.entries(report))assert(value,key);
  const widths=[];for(const width of [1400,1050]){await command('Emulation.setDeviceMetricsOverride',{width,height:1000,deviceScaleFactor:1,mobile:false});assert(await ev('document.documentElement.scrollWidth<=innerWidth'),'Overflow');widths.push(width);}
  let screenshot=false;try{const shot=await command('Page.captureScreenshot',{format:'png',fromSurface:true});fs.writeFileSync(path.join(BUILD,'irredeemable-sections-ui.png'),Buffer.from(shot.data,'base64'));screenshot=true;}catch(e){console.warn('Screenshot unavailable: '+e.message);}

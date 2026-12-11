@@ -59,6 +59,10 @@ def option_name(part):
     k = KIT_OF.get(part)
     if k is None:
         return 'Part %08X' % part
+    from hash_names import label as reference_label
+    reference = reference_label(part, 'vehiclemod_')
+    if reference:
+        return reference
     label, ps = KITS[k]
     return '%s %d of %d' % (MOD_TYPES[label], ps.index(part) + 1, len(ps))
 

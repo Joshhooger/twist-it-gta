@@ -48,4 +48,22 @@ function create({current,buildId,electron,installRoot,updatesRoot,fetcher=global
  }
  return {offer,prepare};
 }
-module.exports={hash,allowed,urlOK,verify,target,checkBase,readURL,stage,create};
+// How the last small update ended, read once from the status the apply script leaves in its folder.
+// The update script writes complete / rolled-back / not-installed / recovery-needed; the app never saw these before.
+function lastResult(updatesRoot,current,now=Date.now()){
+ let dirs=[];
+ try{dirs=fs.readdirSync(updatesRoot,{withFileTypes:true}).filter(d=>d.isDirectory()&&/^[a-f0-9-]{36}$/.test(d.name)).map(d=>path.join(updatesRoot,d.name)).filter(d=>fs.existsSync(path.join(d,'status.txt'))&&!fs.existsSync(path.join(d,'reported'))).map(d=>({d,t:fs.statSync(path.join(d,'status.txt')).mtimeMs})).sort((a,b)=>b.t-a.t);}catch{return null;}
+ if(!dirs.length)return null;
+ const {d,t}=dirs[0];const raw=fs.readFileSync(path.join(d,'status.txt'),'utf8').trim();
+ let to='';try{to=String(JSON.parse(fs.readFileSync(path.join(d,'plan.json'),'utf8')).to||'');}catch{}
+ const cut=raw.indexOf(':'),state=(cut<0?raw:raw.slice(0,cut)).trim(),detail=cut<0?'':raw.slice(cut+1).trim().slice(0,300);
+ let kind;
+ if(state==='complete'||state==='starting'&&to===current)kind='updated';
+ else if(state==='rolled-back'||state==='not-installed')kind='failed';
+ else if(state==='recovery-needed')kind='broken';
+ else if(state==='applying'||state==='starting'){if(now-t<5*60000)return null;return markAll(dirs,{kind:'failed',to,current,detail:'the update was interrupted',when:new Date(t).toISOString()});}
+ else kind='failed';
+ return markAll(dirs,{kind,to,current,detail,when:new Date(t).toISOString()});
+}
+function markAll(dirs,result){for(const x of dirs)try{fs.writeFileSync(path.join(x.d,'reported'),'');}catch{}return result;}
+module.exports={hash,allowed,urlOK,verify,target,checkBase,readURL,stage,create,lastResult};

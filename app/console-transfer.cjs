@@ -11,13 +11,14 @@ class ConsoleTransfer {
   this.state={status:'idle',message:'Choose a console and user before starting.',logs:[]};
  }
  installed(){
-  const executable=process.env.GARLIC_TRANSFER_EXE||path.join(process.env.LOCALAPPDATA||'','Programs/GarlicTransfer/GarlicTransfer.exe');
-  const resources=path.join(path.dirname(executable),'resources'),asar=path.join(resources,'app.asar');
-  if(!fs.existsSync(asar)||!fs.existsSync(path.join(resources,'python/python.exe')))throw Error('Install GarlicTransfer 0.4.0 or newer, open it and authenticate first.');
+  const found=require('./garlic-install.cjs').findGarlicInstall();
+  if(!found.dir)throw Error('Install GarlicTransfer 0.4.0 or newer, open it and authenticate first. Twist It could not find GarlicTransfer in: '+(found.checked.join('; ')||'no folders')+'. If it is installed somewhere else, click "GarlicTransfer is in another folder…" and choose GarlicTransfer.exe.');
+  const executable=path.join(found.dir,'GarlicTransfer.exe');
+  const resources=path.join(found.dir,'resources'),asar=path.join(resources,'app.asar');
   const pkg=JSON.parse(fs.readFileSync(path.join(asar,'package.json'),'utf8'));
   const [major,minor]=pkg.version.split('.').map(Number);
   if(!(major>0||minor>=4))throw Error('Update GarlicTransfer to 0.4.0 or newer first.');
-  return {resources,asar,version:pkg.version,python:path.join(resources,'python/python.exe'),profile:path.join(this.appData,pkg.name||'garlic-transfer'),profileName:pkg.name||'garlic-transfer'};
+  return {resources,asar,executable,installDir:found.dir,foundBy:found.source,version:pkg.version,python:path.join(resources,'python/python.exe'),profile:path.join(this.appData,pkg.name||'garlic-transfer'),profileName:pkg.name||'garlic-transfer'};
  }
  config(i=this.installed()){
   const saved=readOwnSettings({appData:this.appData,documents:this.documents,resources:i.resources,profileName:i.profileName});

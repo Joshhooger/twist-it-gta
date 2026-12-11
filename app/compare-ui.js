@@ -4,12 +4,12 @@
  const selection=()=>({sourceId:$('compareSourceFile').value,sourceMember:$('compareSourceSlot').value,targetId:$('compareTargetFile').value,targetMember:$('compareTargetSlot').value});
  function fill(select,rows){const old=select.value;select.replaceChildren();option(select,'','Choose…');for(const [value,label] of rows)option(select,value,label);if(rows.some(r=>r[0]===old))select.value=old;}
  function slots(side){const file=sessions.get($('compare'+side+'File').value);fill($('compare'+side+'Slot'),(file?.summary.saves||[]).filter(r=>!r.error).map(r=>[r.member,slotLabel(r)]));}
- function reset(message='Compare the slots to see what can be copied.') {generation++;comparison=null;selected.clear();page=0;$('compareResults').hidden=true;$('compareAccept').checked=false;$('compareStatus').textContent=message;state();}
+ function reset(message='Compare the slots to see what can be copied.') {generation++;comparison=null;selected.clear();page=0;$('compareResults').hidden=true;void 0;$('compareStatus').textContent=message;state();}
  function sameContext(){if(!comparison)return false;const q=selection();return ['source','target'].every(side=>q[side+'Id']===comparison[side].id&&q[side+'Member']===comparison[side].member&&sessions.get(q[side+'Id'])?.revision===comparison[side].revision);}
  function state(){
   const q=selection(),ready=q.sourceId&&q.targetId&&q.sourceMember&&q.targetMember;
   $('compareLoad').disabled=busy||!ready||(q.sourceId===q.targetId&&q.sourceMember===q.targetMember);
-  $('compareCopy').disabled=busy||!sameContext()||!selected.size||!$('compareAccept').checked;
+  $('compareCopy').disabled=busy||!sameContext()||!selected.size||!true;
   for(const side of ['Source','Target'])for(const type of ['Open','File','Slot'])$('compare'+side+type).disabled=busy;
   for(const check of $('compareRows').querySelectorAll('input[type=checkbox]'))check.disabled=busy||check.dataset.copyable!=='true';
  }
@@ -23,7 +23,7 @@
  function display(row,side){const v=row[side];if(v===null||v===undefined)return 'Not present';if(row.category==='Levels')return 'Level '+(Number(v)+1);if(row.category==='Body')return ({0:'Lean',8:'Ripped',12:'Shredded'})[v]||'Unknown shape';if(row.category==='Weapons'&&typeof v==='object')return 'Owned · '+v.parts+' saved parts'+(row.different?' · different equipment':'');if(row.category==='Outfits'&&typeof v==='object')return v.pieces+' pieces · '+(row.different?'different outfit':'same outfit');if(row.category==='World'&&Array.isArray(v))return v.map(x=>String(x).padStart(2,'0')).join(':');if(row.category==='Profile'&&Array.isArray(v))return 'Lucia '+v[0]+' · Jason '+v[1];return value(v);}
  function visible(){const query=$('compareSearch').value.trim().toLowerCase(),category=$('compareCategory').value;return (comparison?.entries||[]).filter(r=>(category==='all'||r.category===category)&&(!$('compareDifferences').checked||r.different)&&(!query||(r.label+' '+r.category+' '+r.detail).toLowerCase().includes(query)));}
  function review(){
-  $('compareAccept').checked=false;
+  void 0;
   $('compareReview').textContent=comparison?`${selected.size} selected. Copy FROM ${comparison.source.name} (${comparison.source.member.split('/').pop()}) INTO ${comparison.target.name} (${comparison.target.member.split('/').pop()}). One undo step; original backups retained.`:'';
   $('compareSelected').replaceChildren();for(const r of comparison?.entries||[])if(selected.has(r.id)){const li=document.createElement('li');li.textContent=r.label+' → '+display(r,'source');$('compareSelected').append(li);}state();
  }
@@ -47,7 +47,7 @@
  for(const id of ['compareSearch','compareCategory','compareDifferences'])$(id).oninput=()=>{page=0;rows();};
  $('comparePrevious').onclick=()=>{page--;rows();};$('compareNext').onclick=()=>{page++;rows();};$('compareClear').onclick=()=>{selected.clear();rows();};
  $('compareSelectPage').onclick=()=>{for(const r of visible().slice(page*100,(page+1)*100))if(r.copyable&&selected.size<100)selected.add(r.id);rows();};$('compareAccept').onchange=state;
- $('compareCopy').onclick=()=>act(async()=>{if(!sameContext())throw Error('Compare again before copying');const targetSlot=comparison.target.member;const result=await api('compareApply',{token:comparison.token,items:[...selected],accepted:$('compareAccept').checked});sessions.set(result.id,result);choose(result.id);member=targetSlot;render();reset('Copied into the destination. Undo is available. Compare again to review more changes.');showTab('compare');refresh();return result;},'Selected items copied into the destination.');
+ $('compareCopy').onclick=()=>act(async()=>{if(!sameContext())throw Error('Compare again before copying');const targetSlot=comparison.target.member;const result=await api('compareApply',{token:comparison.token,items:[...selected],accepted:true});sessions.set(result.id,result);choose(result.id);member=targetSlot;render();reset('Copied into the destination. Undo is available. Compare again to review more changes.');showTab('compare');refresh();return result;},'Selected items copied into the destination.');
  const oldTab=showTab;showTab=function(name){oldTab(name);document.body.classList.toggle('comparing',name==='compare');};
  const oldRender=render;render=function(){oldRender();refresh();};const oldState=buttonState;buttonState=function(){oldState();state();};refresh();
 })();

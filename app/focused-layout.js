@@ -7,7 +7,8 @@
   for(const item of items){const b=document.createElement('button');b.type='button';b.className='secondary';b.textContent=item.label;b.onclick=()=>select(item.key);buttons.set(item.key,b);nav.append(b);}select(initial);return select;
  }
  const player=$('pane-player'),card=id=>$(id).closest('.card');
- const selectPlayer=sections(player,[{key:'skills',label:'Skills & body',nodes:[card('loadLevels'),card('loadBody')]},{key:'vitals',label:'Health & vitals',nodes:[card('fillVitals')]},{key:'profile',label:'Relationship & profile',nodes:[card('maxRelationship'),card('lowCriminal'),card('setIrredeemable')]},{key:'tools',label:'Tools',nodes:[card('loadToolFlags')]},{key:'cheats',label:'Cheats',nodes:[card('cheatCheck')]}],'skills');
+ const selectPlayerSection=sections(player,[{key:'skills',label:'Player',nodes:[card('loadLevels'),card('loadBody'),card('fillVitals'),card('maxRelationship'),card('lowCriminal'),card('setIrredeemable')]},{key:'tools',label:'Tools',nodes:[card('loadToolFlags')]},{key:'cheats',label:'Cheats',nodes:[card('cheatCheck')]}],'skills');
+ const selectPlayer=key=>selectPlayerSection(['profile','vitals'].includes(key)?'skills':key);
  card('loadLevels').classList.add('focused-skills');card('loadBody').classList.add('focused-skills');
  const cars=$('pane-cars'),catalog=card('addCars'),owned=card('garageApply'),donor=$('learnCars').closest('.donor-line'),experiments=card('loadVehicleExtras');
  const selectVehicles=sections(cars,[{key:'owned',label:'Your vehicles',nodes:[owned]},{key:'catalog',label:'Add vehicles',nodes:[catalog,donor]},{key:'experiments',label:'Fixes & upgrades',nodes:[experiments]}],'owned');
