@@ -37,6 +37,10 @@ def read(data):
     for who in c.ACTORS:
         try:
             _,_,_,inv,_,children,raw,_,slots,empty=_state(data,who)
+            worn=c.active_group(raw,c.ACTORS[who])
+            info=next(x for x in c.read(data)['characters'] if x['key']==who)
+            slot_views=[{'group':str(g['key']),'slot':i+1,'name':info['slots'][i]['name'],
+                         'empty':g in empty,'writable':g['key']!=worn} for i,g in enumerate(slots)]
             occupied=[_group(raw,g) for g in slots if g['label']]
             order_problem=''
             try:c._walk(copy.deepcopy(inv))
@@ -47,21 +51,30 @@ def read(data):
                 owned=entry['group'] in occupied;reason='';missing=[]
                 try:missing=_missing(entry,inv,children)
                 except ValueError as e:reason=str(e)
+                can_replace=not reason and not owned and any(s['writable'] for s in slot_views)
                 if owned:reason='Already in saved outfits'
                 elif not empty:reason='All 10 outfit slots are filled'
-                entries.append({k:entry[k] for k in ('id','name','description','label')}|{'alreadySaved':owned,'canAdd':not reason,'reason':reason,'wardrobeItemsToAdd':len(missing)})
-            characters.append({'key':who,'name':who.title(),'emptySlots':len(empty),'entries':entries,'inventoryProblem':order_problem})
+                entries.append({k:entry[k] for k in ('id','name','description','label')}|{'alreadySaved':owned,'canAdd':not reason,'canReplace':can_replace,'reason':reason,'wardrobeItemsToAdd':len(missing)})
+            characters.append({'key':who,'name':who.title(),'emptySlots':len(empty),'slots':slot_views,'entries':entries,'inventoryProblem':order_problem})
         except (ValueError,KeyError,AssertionError) as e:
             characters.append({'key':who,'name':who.title(),'emptySlots':0,'entries':[],'reason':str(e)})
     return {'characters':characters,'experimental':True,'evidence':LIBRARY['gameEvidence']}
 
-def add(data,who,key):
+def add(data,who,key,target_group=None,replace_confirmed=False):
     if who not in c.ACTORS:raise ValueError('Choose Lucia or Jason')
     entry=ENTRIES.get(key)
     if not entry or entry['character']!=who:raise ValueError('Choose a prebuilt outfit for this character')
     save,invs,index,inv,ward,children,raw,groups,slots,empty=_state(data,who)
     if any(_group(raw,g)==entry['group'] for g in slots if g['label']):raise ValueError('This outfit is already saved; nothing changed')
-    if not empty:raise ValueError('All 10 outfit slots are filled; nothing was overwritten')
+    if target_group is None:
+        if not empty:raise ValueError('All 10 outfit slots are filled; choose a slot to replace')
+        target=empty[0]
+    else:
+        if isinstance(target_group,bool):raise ValueError('Choose a valid outfit slot')
+        targets=[g for g in slots if g['key']==int(target_group) and g['key']!=c.active_group(raw,c.ACTORS[who])]
+        if len(targets)!=1:raise ValueError('Choose a listed slot that is not currently worn')
+        target=targets[0]
+        if target not in empty and replace_confirmed is not True:raise ValueError('Confirm replacing this saved outfit first')
     missing=_missing(entry,inv,children) # Validate all recipes before changing anything.
     other=copy.deepcopy(invs[:index]+invs[index+1:])
     before_rows={r['data'][w.ID]:copy.deepcopy(r['data']) for r in w.check(inv)}
@@ -80,7 +93,7 @@ def add(data,who,key):
         c._walk(inv,repair=True)
         result=save.to_bytes()
     else:result=data
-    target=empty[0];newgroup=copy.deepcopy(entry['group'])
+    newgroup=copy.deepcopy(entry['group'])
     newgroup={'$key':json.loads(raw[c.get(target['node'],'$key')[1]:c.get(target['node'],'$key')[2]]),**newgroup}
     newbytes=json.dumps(newgroup,separators=(',',':'),ensure_ascii=True).encode()
     appearance=raw[:target['start']]+newbytes+raw[target['end']:]
@@ -99,4 +112,25 @@ def add(data,who,key):
     for rec in records(data):
         if rec[0] not in (inventory_id,c.APPEARANCE) and block(result,rec[0])!=block(data,rec[0]):raise ValueError('An unrelated block changed')
     return result,{'character':who,'outfit':entry['name'],'slot':c.SLOTS.index(next(i for i in c.SLOTS if groups[i]['key']==target['key']))+1,
-                   'wardrobeItemsAdded':len(missing),'filledSlotsPreserved':True,'experimental':True,'gameTestedVariant':False}
+                   'wardrobeItemsAdded':len(missing),'filledSlotsPreserved':target in empty,'replaced':target not in empty,'experimental':True,'gameTestedVariant':False}
+
+def delete(data,who,target_group):
+    if who not in c.ACTORS:raise ValueError('Choose Lucia or Jason')
+    _,_,_,_,_,_,raw,_,slots,empty=_state(data,who)
+    if isinstance(target_group,bool):raise ValueError('Choose a valid outfit slot')
+    targets=[g for g in slots if g['key']==int(target_group) and g['key']!=c.active_group(raw,c.ACTORS[who])]
+    if len(targets)!=1:raise ValueError('Choose a listed slot that is not currently worn')
+    target=targets[0]
+    if target in empty:raise ValueError('That outfit slot is already empty')
+    current=_group(raw,target)
+    if set(current)!={'$0xfb5bb20d','$0x890aca98','$0xce95106e','$0xd690d968'}:raise ValueError('Unknown outfit layout; nothing changed')
+    # Empty group shape witnessed in game-written saved outfits. Owned garments remain.
+    new={'$key':json.loads(raw[c.get(target['node'],'$key')[1]:c.get(target['node'],'$key')[2]]),
+         '$0xfb5bb20d':[],'$0x890aca98':[],'$0xce95106e':{'$data':'0x00000000'},'$0xd690d968':0}
+    encoded=json.dumps(new,separators=(',',':')).encode();appearance=raw[:target['start']]+encoded+raw[target['end']:]
+    after=replace(data,{c.APPEARANCE:appearance});state=_state(after,who)
+    if not any(g['key']==target['key'] for g in state[9]):raise ValueError('Empty slot did not read back')
+    for rec in records(data):
+        if rec[0]!=c.APPEARANCE and block(after,rec[0])!=block(data,rec[0]):raise ValueError('Unrelated block changed')
+    if block(after,c.APPEARANCE)!=appearance:raise ValueError('Unrelated appearance data changed')
+    return after,{'character':who,'slot':slots.index(target)+1,'deleted':True,'wardrobeItemsKept':True}

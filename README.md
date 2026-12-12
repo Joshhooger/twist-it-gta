@@ -64,3 +64,7 @@ Outfits Test 2 corrects the layout to ten saved slots. Group 25 is the worn outf
 Export filenames retain the uploaded base name and end in `-edited-dec` or `-edited-enc`, derived from the current package format. Old terminal format labels are removed; collision numbers precede the suffix.
 
 December 4 outfit update: 56 variants (34 Lucia, 22 Jason), including the additional named options from in-game observations. Names are character-specific; descriptive user names are marked in the reference data.
+
+### Built-in transfer test
+
+Windows test builds include GarlicTransfer v0.4.26 backend components. Sign in with GarlicSaves inside Twist It (browser approval returns the installation key automatically), discover the PS5, pair it and load its players before downloading a save. Existing Garlic settings and pairings can be copied into a separate Twist It profile; the original settings remain unchanged. This integration is not the official GarlicTransfer application. See THIRD_PARTY_NOTICES.md and vendor/garlic-transfer/UPSTREAM.json. Build tooling verifies every vendored file and the separate Python runtime before packaging; set TWIST_GARLIC_PYTHON to the pinned 0.4.26 runtime folder. No sign-in, console metadata or pairing credentials belong in source/distributables.

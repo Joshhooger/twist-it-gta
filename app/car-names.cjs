@@ -33,9 +33,11 @@ function carNames(bytes,lib,bundlePath){
         else if(body.length>=42&&view.getUint32(26,true)===1){const count=view.getUint32(38,true);if(count<=512&&42+count*4<=body.length){const parts=new Set(Array.from({length:count},(_,i)=>view.getUint32(42+i*4,true)));if(parts.has(0xbae6a806)&&parts.has(0x454727a6))recipeNames.set(id,'Tempesta (police look)');}}
       }}
     const L=labels(bundlePath),names=(lib&&lib.names)||{};
+    const variantNames=require('./cars/save-garage-variants.json').vehicles,configs=dataOf(vt['$0x851442d9'])||[];
     const cars=dataOf(vt['$0xd65b1f97']),n1=dataOf(vt['$0xb3d46c50'])||[];
     cars.forEach((c,i)=>{const id=Number(c)>>>0,model=modelOf.get(id);const w=Number(n1[i]||0)>>>0;
-      let name=L.get(w)||recipeNames.get(id)||null;
+      const recorded=variantNames.find(v=>v.model===model&&v.config===(Number(configs[i])>>>0));
+      let name=L.get(w)||recipeNames.get(id)||recorded?.name||null;
       if(!name&&model!=null&&names[String(model)])name=names[String(model)][0];
       const e={name,model:model==null?null:String(model),category:model!=null&&names[String(model)]?names[String(model)][1]:null};
       out.set(String(id),e);out.set(String(id|0),e);});

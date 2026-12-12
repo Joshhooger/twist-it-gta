@@ -1,0 +1,204 @@
+{
+  "source": {
+    "repository": "https://github.com/NotHGM/save-garage",
+    "commit": "e6cd34b07126572b20a7e3047eb8767d4bae48b3",
+    "files": [
+      "engine/garagevariants.py",
+      "engine/garagestock.py",
+      "engine/garagedata.py"
+    ]
+  },
+  "addedExperimentalNamedVariants": [
+    "Comet S2 Hardtop",
+    "'90 Elegy Widebody",
+    "Dubsta Widebody",
+    "Pig Police '95 Impaler SZ",
+    "Anime Akane",
+    "Cheetah 1010"
+  ],
+  "missionVariantsNotImported": [
+    {
+      "name": "Sugoi rally (mission version, config 0)",
+      "model": "3adb9758",
+      "configuration": "55146a0d",
+      "parts": 172,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Sugoi rally (mission version, config 1)",
+      "model": "3adb9758",
+      "configuration": "42d64591",
+      "parts": 172,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Sugoi rally (mission version, config 2)",
+      "model": "3adb9758",
+      "configuration": "78c03164",
+      "parts": 172,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Sugoi rally (mission version, config 3)",
+      "model": "3adb9758",
+      "configuration": "667b0cda",
+      "parts": 173,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Bison 3800 bull bar (mission version)",
+      "model": "50a8bee2",
+      "configuration": "8c999749",
+      "parts": 134,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Bison 3800 off-road (mission version)",
+      "model": "50a8bee2",
+      "configuration": "9d82444c",
+      "parts": 156,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "'70 Reclaimer Tow (config 0)",
+      "model": "b9ab1496",
+      "configuration": "6d06eb97",
+      "parts": 132,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "'70 Reclaimer Tow (config 1)",
+      "model": "b9ab1496",
+      "configuration": "7dd98d3c",
+      "parts": 129,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "'70 Reclaimer Tow (config 2)",
+      "model": "b9ab1496",
+      "configuration": "8793a0b0",
+      "parts": 135,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "'70 Reclaimer Tow (config 3)",
+      "model": "b9ab1496",
+      "configuration": "b44bfa20",
+      "parts": 133,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "'70 Reclaimer Tow (config 4)",
+      "model": "b9ab1496",
+      "configuration": "c4049995",
+      "parts": 120,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "'70 Reclaimer (mission version 74b7bc25)",
+      "model": "b9ab1496",
+      "configuration": "ed7782e3",
+      "parts": 123,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "'70 Reclaimer (mission version ee6d0531)",
+      "model": "b9ab1496",
+      "configuration": "a1d2082c",
+      "parts": 121,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Transient (mission version 88790415)",
+      "model": "737daec2",
+      "configuration": "ae1b56c6",
+      "parts": 148,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Speedy Boomazoom (mission version, config 0)",
+      "model": "a9cd7aa5",
+      "configuration": "35384df0",
+      "parts": 49,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Boomazoom (mission version 42bd8f69, config 1)",
+      "model": "a9cd7aa5",
+      "configuration": "700cc398",
+      "parts": 52,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Boxville (mission version b0fa08f4, config 0)",
+      "model": "898eccea",
+      "configuration": "ee8728ed",
+      "parts": 114,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Boxville (mission version b0fa08f4, config 1)",
+      "model": "898eccea",
+      "configuration": "405b4c88",
+      "parts": 118,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    },
+    {
+      "name": "Brigade (mission version dd9ae4f2)",
+      "model": "5a9ec131",
+      "configuration": "e88ccbbd",
+      "parts": 117,
+      "status": "reference only: mission version needs separate compatibility/game testing"
+    }
+  ],
+  "stockModelsNotImported": [
+    {
+      "name": "Asterope GZ",
+      "model": "d3d366b1",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    },
+    {
+      "name": "Blast",
+      "model": "194c4397",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    },
+    {
+      "name": "FAN-E",
+      "model": "015e402d",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    },
+    {
+      "name": "'78 Journey",
+      "model": "f8d48e7a",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    },
+    {
+      "name": "Sojourn",
+      "model": "ed7eada4",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    },
+    {
+      "name": "Nimbe",
+      "model": "a91f52d1",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    },
+    {
+      "name": "Ragno",
+      "model": "8a7c7ac3",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    },
+    {
+      "name": "Transient",
+      "model": "737daec2",
+      "status": "reference only: uses configuration 0; not imported into positive-configuration native generator"
+    }
+  ],
+  "alreadyNamedButDifferentConfiguration": [
+    "Azalea Street Blazer",
+    "Chrome Street Blazer",
+    "Tormentor Street Blazer"
+  ],
+  "existingIdentityDifferences": 71,
+  "ordinaryStockRecipeModelsCovered": 237,
+  "note": "Comparison includes pre-import native definitions, explicit Landstalker XL and recorded builds. Having a recorded build does not guarantee it is compatible with every save. Existing differing item/configuration mappings were not overwritten."
+}

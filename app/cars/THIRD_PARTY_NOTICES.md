@@ -17,3 +17,7 @@ Changes: only the vehicle model-name and category fields were extracted, convert
 
 ## Vehicle generator
 The native vehicle generator and its 259-preset catalog (`native/nvm2.mjs`, `native/native-catalog.mjs`, `native/landstalker-xl.mjs`) are by Malygos (https://www.saverift.com/, GitHub: ggrande), from HTOS-web pull request #12, used with his involvement.
+
+## Additional named vehicle configurations
+
+The Pig Police Impaler, Comet S2 Hardtop, Elegy Widebody, Dubsta Widebody, Anime Akane and Cheetah 1010 recipes are adapted from Save Garage engine/garagevariants.py at commit e6cd34b07126572b20a7e3047eb8767d4bae48b3, copyright2026 NotHGM, GPL-3.0 with its NOTICE terms. Exact part order and child item/slot/flag records are preserved; instance IDs and packed-record CRC are generated for the new save. No player save data is included. These additions require in-game testing. See app/cars/save-garage-variants.json and app/legal/Save-Garage-Variants-NOTICE.txt.

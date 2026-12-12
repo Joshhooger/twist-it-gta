@@ -51,6 +51,7 @@ function replace(text,a,b){if(!text.includes(a))throw Error('Build integration a
  for(const e of fs.readdirSync(TEMPLATE,{withFileTypes:true}))if(e.name!=='resources')fs.cpSync(path.join(TEMPLATE,e.name),path.join(OUT,e.name),{recursive:true});
  fs.mkdirSync(path.join(OUT,'resources'),{recursive:true});
  fs.cpSync(native,path.join(OUT,'resources/core'),{recursive:true});
+ require('./stage-garlic-backend.cjs').stageGarlicBackend(ROOT,OUT);
  const licenceRoot=path.join(OUT,'Third-party licences');
  fs.mkdirSync(licenceRoot,{recursive:true});
  fs.copyFileSync(path.join(ROOT,'build/tooling/python/LICENSE.txt'),path.join(licenceRoot,'Python.txt'));

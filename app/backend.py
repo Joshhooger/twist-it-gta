@@ -315,10 +315,12 @@ def main(q):
   if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the look change first')
   import looks
   after,extra=looks.apply(before,q.get('lucia_look') or None,q.get('jason_look') or None);m.Save(after)
- elif q['op']=='outfit_library_add':
+ elif q['op'] in ('outfit_library_add','outfit_library_delete'):
   if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the outfit addition first')
   import outfit_library
-  after,extra=outfit_library.add(before,q.get('character'),q.get('outfit_id'));m.Save(after)
+  if q['op']=='outfit_library_delete':after,extra=outfit_library.delete(before,q.get('character'),q.get('target_group'))
+  else:after,extra=outfit_library.add(before,q.get('character'),q.get('outfit_id'),q.get('target_group'),q.get('replace_confirmed') is True)
+  m.Save(after)
  elif q['op']=='inventory_tools_give':
   if q.get('acknowledged') is not True:raise ValueError('Review and acknowledge the tool inventory edit first')
   import inventory_tools

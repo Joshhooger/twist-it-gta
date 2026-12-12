@@ -6,18 +6,20 @@ const GeminiSetup=require('./gemini-setup.cjs');let geminiTesting=false,geminiTe
 const seenDiagnosticJobs=new Set();
 const {Diagnostics}=require('./diagnostics.cjs');const {signedAccount}=require('./account-context.cjs');let diagnostics;
 const {startSplash}=require('./splash.cjs');let startupSplash;
-const {GtaJourney:ConsoleTransfer}=require('./gta-journey.cjs');let consoleTransfer;
+const {IntegratedTransfer:ConsoleTransfer}=require('./integrated-transfer.cjs');let consoleTransfer,deviceLogin;
 const {app,BrowserWindow,ipcMain,dialog,shell,clipboard}=require('electron');
 const fs=require('fs'),path=require('path'),{Engine}=require('./engine.cjs');
 const {missionPlan}=require('./mission-plans.cjs');
 const {createPlanner}=require('./plan-runner.cjs');
 const Locations=require('./locations.cjs');
 let locFile,loc;
-app.setName('Twist It GTA');app.setPath('userData',process.env.TWIST_GTA_TEST_DIR||process.env.TWIST_GTA_USER_DATA||app.commandLine.getSwitchValue('twist-user-data')||path.join(app.getPath('appData'),'Twist It GTA'));
+const freshTest=app.commandLine.hasSwitch('twist-fresh-test');
+const freshProfile=freshTest?path.join(app.getPath('appData'),'Twist It GTA Fresh Tests',require('crypto').randomUUID()):null;
+app.setName('Twist It GTA');app.setPath('userData',freshProfile||process.env.TWIST_GTA_TEST_DIR||process.env.TWIST_GTA_USER_DATA||app.commandLine.getSwitchValue('twist-user-data')||path.join(app.getPath('appData'),'Twist It GTA'));
 app.commandLine.appendSwitch('autoplay-policy','no-user-gesture-required');
 let win,engine,garlic='',gemini='';
 const missionQuestions=new Map();
-function savedProfiles(){try{return (JSON.parse(fs.readFileSync(path.join(app.getPath('appData'),'garlic-transfer/account-list.json'))).accounts||[]).filter(a=>typeof a.name==='string'&&/^[0-9a-f]{16}$/i.test(a.id));}catch{return [];}}
+function savedProfiles(){const rows=[];for(const file of [consoleTransfer&&path.join(consoleTransfer.bundledProfile.root,'account-list.json'),!freshTest&&path.join(app.getPath('appData'),'garlic-transfer/account-list.json')].filter(Boolean))try{rows.push(...(JSON.parse(fs.readFileSync(file)).accounts||[]));}catch{}return rows.filter((a,n)=>typeof a.name==='string'&&/^[0-9a-f]{16}$/i.test(a.id)&&rows.findIndex(b=>b.id===a.id)===n);} 
 let planner;
 const plannerKeys={garlic:()=>garlic,gemini:()=>gemini,profiles:savedProfiles,selfNames:()=>[]};
 // No confirmation pop-ups: every action keeps originals + undo, so just do it.
@@ -25,14 +27,24 @@ async function confirm(){return true;}
 async function confirmAsk(message,detail){return (await dialog.showMessageBox(win,{type:'question',buttons:['Cancel','Continue'],defaultId:0,cancelId:0,message,detail})).response===1;}
 // Setup checks run often in the background, so only a changed result is written to the diagnostics log.
 let lastGarlicSetupLog='';function logGarlicSetup(o){try{const t=JSON.stringify(o);if(t!==lastGarlicSetupLog&&diagnostics){lastGarlicSetupLog=t;diagnostics.record('garlic.setup',o);}}catch{}}
+function integratedLogin(){
+ const i=consoleTransfer.installed();if(!i.bundled)throw Error('The built-in transfer backend is not available.');
+ if(!deviceLogin)deviceLogin=new (require('./garlic-bundled.cjs').DeviceLogin)({profile:consoleTransfer.bundledProfile,authorize:require(path.join(i.asar,'electron/device_auth.cjs')).authorizeDevice,openExternal:uri=>shell.openExternal(uri),registerSecret:key=>diagnostics.register(key)});
+ return deviceLogin;
+}
 function refreshGarlicSetup(force=false){
  const busy=!!consoleTransfer.active||engine.list().some(s=>s.jobs.some(j=>!j.ready&&!['done','failed','rejected','abandoned'].includes(j.status)));
  if(busy&&garlic){if(force)throw Error('Wait for the current job before changing sign-in.');return {...(garlicSetupSnapshot||{}),busy:true,hasKey:!!garlic,gemini:!!gemini,message:'The current job is still running. Saved sign-in will refresh afterward.',status:consoleTransfer.snapshot()};}
 
  let installed;try{installed=consoleTransfer.installed();}catch(e){logGarlicSetup({installed:false,message:e.message});return {installed:false,canDiscover:false,hasKey:!!garlic,gemini:!!gemini,message:e.message,status:consoleTransfer.snapshot()};}
- const saved=readOwnSettings({appData:app.getPath('appData'),documents:app.getPath('documents'),resources:installed.resources,profileName:installed.profileName});
+ const saved=consoleTransfer.savedSettings(installed);
  if(saved.key){diagnostics.register(saved.key);if(force||!garlic||garlicOrigin==='garlic'){garlic=saved.key;garlicOrigin='garlic';}}
  else if(garlicOrigin==='garlic'){garlic='';garlicOrigin='';}
+ if(installed.bundled){
+  const garlicProcess=require('./garlic-process.cjs').inspect(),setupReady=!!garlic&&saved.libraryFound;
+  const message=!garlic?'Sign in with GarlicSaves. Your key will be saved automatically.':garlicProcess.running?'Close GarlicTransfer before using the built-in transfer.':'Garlic transfer is built in. Find your PS5; pair and load its players below.';
+  return garlicSetupSnapshot={bundled:true,garlicProcess,setupReady,installed:true,version:installed.version,configFound:saved.found,hasKey:!!garlic,gemini:!!gemini,busy:false,canDiscover:setupReady&&!garlicProcess.running,message,status:consoleTransfer.snapshot()};
+ }
  let message;
  if(!saved.found)message='Open GarlicTransfer and sign in once. Return here; Twist It will detect its saved key automatically. You do not need Generate key on the website.';
  else if(!saved.key&&!garlic)message='GarlicTransfer settings found, but sign-in is not complete. Sign in through GarlicTransfer, then return here. New website worker-key generation is not required.';
@@ -54,6 +66,7 @@ function smallUpdates(){
 }
 function noUpdateJobs(){if(consoleTransfer?.active||engine&&engine.list().some(s=>engine.busy(engine.get(s.id))))throw Error('Finish active transfers and save jobs before updating.');}
 async function handle(op,q={}){
+ if(deviceLogin&&['starting','pending'].includes(deviceLogin.view().status)&&['crypto','repairCloud','consoleDownload','consoleStart','garlicSetupConsole','consoleReturn','consoleResign'].includes(op))throw Error('Finish or cancel GarlicSaves sign-in first.');
  if(updateBusy&&!['checkReleaseUpdate','diagnosticEvent'].includes(op))throw Error('An app update is being prepared. Please wait.');
  if(op==='checkReleaseUpdate'){const r=await releaseUpdates.check();const small=r.available?await smallUpdates()?.offer(r):null;const {assets,...view}=r;return {...view,available:!!(r.available&&(small||r.downloadUrl)),smallUpdate:small||null};}
  if(op==='installSmallUpdate'){
@@ -88,6 +101,12 @@ async function handle(op,q={}){
   return diagnostics.export(selected.filePath,{notes:String(q.notes||'').slice(0,12000),backendLogs:[...new Set(logs)],summary:{appVersion:app.getVersion(),electron:process.versions.electron,node:process.versions.node,platform:process.platform,arch:process.arch,garlic:backend,transfer:consoleTransfer.snapshot(),sessions:engine.list().map((v,n)=>({session:n+1,format:v.format,slots:v.summary.saves.length,jobs:v.jobs.map(j=>({id:j.id,operation:j.operation,status:j.status,error:j.error}))}))}});
  }
  if(op==='chooseGarlicFolder'){if(consoleTransfer.active)throw Error('Finish the current transfer first.');const r=await dialog.showOpenDialog(win,{title:'Find GarlicTransfer.exe',properties:['openFile'],filters:[{name:'GarlicTransfer',extensions:['exe']}]});if(r.canceled||!r.filePaths||!r.filePaths[0])return {chosen:false};const file=r.filePaths[0];if(path.basename(file).toLowerCase()!=='garlictransfer.exe')throw Error('Choose GarlicTransfer.exe itself, not its uninstaller.');const dir=require('./garlic-install.cjs').saveChosenDir(path.dirname(file));diagnostics.record('garlic.location',{dir});return {chosen:true,dir,setup:refreshGarlicSetup(true)};}
+ if(op==='garlicSignIn'){if(consoleTransfer.active||engine.list().some(s=>engine.busy(engine.get(s.id))))throw Error('Finish the current jobs before signing in.');return integratedLogin().start();}
+ if(op==='garlicSignInStatus'){const result=integratedLogin().view();if(result.status==='done'&&!consoleTransfer.active)refreshGarlicSetup(true);return result;}
+ if(op==='garlicCancelSignIn')return integratedLogin().cancel();
+ if(op==='garlicImportSetup'){if(consoleTransfer.active||engine.list().some(s=>engine.busy(engine.get(s.id))))throw Error('Finish the current jobs before changing setup.');const saved=consoleTransfer.bundledProfile.importExisting();diagnostics.register(saved.key);return refreshGarlicSetup(true);}
+ if(op==='garlicSetupConsole')return consoleTransfer.setupConsole(q.hostId,q.kind);
+ if(op==='openGarlicSetup'&&consoleTransfer.installed().bundled)return integratedLogin().start();
  if(op==='openGarlicSetup'){if(consoleTransfer.active)throw Error('Finish the current transfer first.');const answer=await dialog.showMessageBox(win,{type:'info',title:'Before opening GarlicTransfer',message:'GarlicTransfer will open in front of Twist It.',detail:'If you already signed in and paired this PS5, you can cancel and use the detected setup. Otherwise: sign in, pair your PS5, then open its save list. Return to Twist It to see whether the saved information was found. Close GarlicTransfer completely before downloading here. Do not start a save transfer inside GarlicTransfer for this setup step.',buttons:['Cancel','Open GarlicTransfer'],defaultId:1,cancelId:0});if(answer.response!==1)return {opened:false};const exe=path.join(path.dirname(consoleTransfer.installed().resources),'GarlicTransfer.exe');const error=await shell.openPath(exe);if(error)throw Error(error);return {opened:true};}
 
  if(op==='startupReady'){const token=app.commandLine.getSwitchValue('twist-update-health');if(/^[a-f0-9-]{36}$/.test(token)){const dir=path.join(app.getPath('userData'),'app-updates',token);if(fs.existsSync(path.join(dir,'plan.json'))&&JSON.parse(fs.readFileSync(path.join(dir,'plan.json'))).to===app.getVersion())fs.writeFileSync(path.join(dir,'healthy'),'ready');}return startupSplash.ready();}
@@ -100,6 +119,9 @@ async function handle(op,q={}){
  if(op==='refreshGarlicSetup')return refreshGarlicSetup(!!q.force);
  if(op==='consoleDiscover')return consoleTransfer.discover();
  if(op==='consoleUsers')return consoleTransfer.users(q.hostId);
+ if(op==='consolePairingStatus')return consoleTransfer.pairingStatus(q.hostId);
+ if(op==='freshTestStatus')return {freshTest};
+ if(op==='startFreshTest'){if(consoleTransfer.active||engine.list().some(s=>engine.busy(engine.get(s.id))))throw Error('Finish or stop the current job before restarting.');const child=require('child_process').spawn(process.execPath,['--twist-fresh-test'],{detached:true,stdio:'ignore',windowsHide:true});await new Promise((resolve,reject)=>{child.once('spawn',resolve);child.once('error',reject);});child.unref();setTimeout(()=>app.quit(),800);return {restarting:true};}
  if(op==='consolePrepare')return consoleTransfer.prepare(q);
  if(op==='consoleResign')return consoleTransfer.resignForUser(q,garlic);
  if(op==='consoleStart')return consoleTransfer.start(q,garlic);
@@ -115,7 +137,7 @@ async function handle(op,q={}){
   const sessions=[];for(const s of files){try{sessions.push(await engine.submit(s.id,'decrypt',null,garlic));}catch(e){return {sessions:engine.list(),error:e.message};}}
   return {sessions,request:q.request,targetId:q.targetId,decryptIds:q.decryptIds};
  }
- if(op==='profiles'){let accounts=[];try{accounts=JSON.parse(fs.readFileSync(path.join(app.getPath('appData'),'garlic-transfer/account-list.json'))).accounts||[];}catch{}if(!process.env.TWIST_GTA_TEST_DIR)try{refreshGarlicSetup();}catch{}return {accounts:accounts.filter(a=>typeof a.name==='string'&&/^[0-9a-f]{16}$/i.test(a.id)),garlic:!!garlic,gemini:!!gemini};}
+ if(op==='profiles'){if(!process.env.TWIST_GTA_TEST_DIR)try{refreshGarlicSetup();}catch{}return {accounts:savedProfiles(),garlic:!!garlic,gemini:!!gemini};}
  if(op==='removeSession'){const s=engine.get(q.id);if(engine.busy(s))throw Error('Wait for this file’s service job to finish');if(!await confirm('Remove "'+s.name+'" from the list?','This deletes the app’s working copy of this ZIP. Your original file stays where it was.'))return null;const dir=path.resolve(engine.root,s.id);if(path.dirname(dir)!==path.resolve(engine.root)||!/^[a-f0-9-]{36}$/.test(s.id))throw Error('Refusing to remove that folder');fs.rmSync(dir,{recursive:true,force:true});engine.sessions.delete(s.id);return {removed:s.id};}
  if(op==='diagnose'){const s=engine.get(q.id);return engine.backend({op:'diagnose',input:s.current,text:String(q.text||'').slice(0,2000)});}
  if(op==='list'){for(const view of engine.list()){const s=engine.get(view.id);if(!s.summary.mission_labels_version||!s.summary.pocket_cash_version){s.summary=await engine.backend({op:'inspect',input:s.current});engine.save(s);}}return engine.list();}
@@ -207,7 +229,7 @@ async function handle(op,q={}){
 // One window only: a second launch focuses the existing one (two copies would share one working folder).
 if(!process.env.TWIST_GTA_TEST_DIR&&!app.requestSingleInstanceLock()){app.quit();}
 app.on('second-instance',()=>{if(win){if(win.isMinimized())win.restore();win.show();win.focus();}});
-app.whenReady().then(()=>{diagnostics=new Diagnostics(path.join(app.getPath('userData'),'diagnostics'));require('./garlic-install.cjs').useChosenLocationFile(path.join(app.getPath('userData'),'garlic-location.json'));diagnostics.record('app.start',{version:app.getVersion(),electron:process.versions.electron});startupSplash=startSplash({app,BrowserWindow,ipcMain,screen:require('electron').screen,shell});locFile=path.join(app.getPath('userData'),'locations.json');loc=Locations.load(locFile,{workspace:path.join(app.getPath('userData'),'workspace-v2'),exports:'C:/TwistIt/Uploads'});engine=new Engine(loc.workspace);const baseView=engine.view.bind(engine);engine.view=s=>({...baseView(s),consoleSource:s.consoleSource||null});consoleTransfer=new ConsoleTransfer({root:require('./transfer-paths.cjs').transferRoot(app.getPath('userData')),appData:app.getPath('appData'),documents:app.getPath('documents'),engine,notify:state=>diagnostics.status(state),auditLog:line=>diagnostics.record('garlic.log',{message:line}),registerSecret:key=>diagnostics.register(key)});planner=createPlanner({engine,confirm,keys:plannerKeys});win=new BrowserWindow({icon:path.join(__dirname,'assets','icon.png'),width:1400,height:960,minWidth:1050,minHeight:740,show:false,title:'Twist It GTA 2.2.12',webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true}});startupSplash.attach(win);win.webContents.on('console-message',(_event,level,message,line,source)=>{if(level>=2)diagnostics.record('renderer.console',{level,message,line,source});});win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',e=>e.preventDefault());ipcMain.handle('gta-v2',async(e,op,q)=>{if(e.sender!==win.webContents||e.senderFrame!==win.webContents.mainFrame)throw Error('Untrusted frame');diagnostics.register(garlic,gemini,q?.garlic,q?.gemini);const passive=['refreshGarlicSetup','list','poll','consoleStatus','startupStatus','diagnosticsPreview','diagnosticEvent'];if(!passive.includes(op))diagnostics.record('operation.start',{op});try{const data=await handle(op,q);diagnostics.register(garlic,gemini);if(!passive.includes(op))diagnostics.record('operation.done',{op});if(op==='poll'&&data?.jobs)for(const j of data.jobs){const key=j.id+':'+j.status;if(!seenDiagnosticJobs.has(key)){seenDiagnosticJobs.add(key);diagnostics.record('service.job',{id:j.id,operation:j.operation,status:j.status,error:j.error});}}return {ok:true,data};}catch(error){diagnostics.record('operation.error',{op,message:error.message,stack:error.stack});return {ok:false,error:error.message};}});win.loadFile(path.join(__dirname,'index.html'));});
+app.whenReady().then(()=>{diagnostics=new Diagnostics(path.join(app.getPath('userData'),'diagnostics'));require('./garlic-install.cjs').useChosenLocationFile(path.join(app.getPath('userData'),'garlic-location.json'));diagnostics.record('app.start',{version:app.getVersion(),electron:process.versions.electron});startupSplash=startSplash({app,BrowserWindow,ipcMain,screen:require('electron').screen,shell});locFile=path.join(app.getPath('userData'),'locations.json');loc=Locations.load(locFile,{workspace:path.join(app.getPath('userData'),'workspace-v2'),exports:'C:/TwistIt/Uploads'});engine=new Engine(loc.workspace);const baseView=engine.view.bind(engine);engine.view=s=>({...baseView(s),consoleSource:s.consoleSource||null});consoleTransfer=new ConsoleTransfer({root:require('./transfer-paths.cjs').transferRoot(app.getPath('userData')),appData:app.getPath('appData'),documents:app.getPath('documents'),engine,notify:state=>diagnostics.status(state),auditLog:line=>diagnostics.record('garlic.log',{message:line}),registerSecret:key=>diagnostics.register(key)});planner=createPlanner({engine,confirm,keys:plannerKeys});win=new BrowserWindow({icon:path.join(__dirname,'assets','icon.png'),width:1400,height:960,minWidth:1050,minHeight:740,show:false,title:'Twist It GTA 2.2.13',webPreferences:{preload:path.join(__dirname,'preload.cjs'),contextIsolation:true,nodeIntegration:false,sandbox:true}});startupSplash.attach(win);win.webContents.on('console-message',(_event,level,message,line,source)=>{if(level>=2)diagnostics.record('renderer.console',{level,message,line,source});});win.webContents.setWindowOpenHandler(()=>({action:'deny'}));win.webContents.on('will-navigate',e=>e.preventDefault());ipcMain.handle('gta-v2',async(e,op,q)=>{if(e.sender!==win.webContents||e.senderFrame!==win.webContents.mainFrame)throw Error('Untrusted frame');diagnostics.register(garlic,gemini,q?.garlic,q?.gemini);const passive=['refreshGarlicSetup','list','poll','consoleStatus','consolePairingStatus','startupStatus','diagnosticsPreview','diagnosticEvent'];if(!passive.includes(op))diagnostics.record('operation.start',{op});try{const data=await handle(op,q);diagnostics.register(garlic,gemini);if(!passive.includes(op))diagnostics.record('operation.done',{op});if(op==='poll'&&data?.jobs)for(const j of data.jobs){const key=j.id+':'+j.status;if(!seenDiagnosticJobs.has(key)){seenDiagnosticJobs.add(key);diagnostics.record('service.job',{id:j.id,operation:j.operation,status:j.status,error:j.error});}}return {ok:true,data};}catch(error){diagnostics.record('operation.error',{op,message:error.message,stack:error.stack});return {ok:false,error:error.message};}});win.loadFile(path.join(__dirname,'index.html'));});
 app.on('window-all-closed',()=>app.quit());
 
 app.on('before-quit',()=>{if(consoleTransfer?.active)consoleTransfer.cancel();});

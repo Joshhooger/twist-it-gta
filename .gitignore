@@ -19,3 +19,7 @@ uploads/
 *.zip
 
 !app/update-public-key.pem
+
+# Upstream worker binaries are not part of the embedded desktop backend.
+vendor/garlic-transfer/poc/local_worker/
+vendor/garlic-transfer/poc/ncdt_oracle/

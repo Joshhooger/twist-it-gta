@@ -17,7 +17,9 @@ def check(after,chosen):
         same=A[slice(*looks._actor_span(A,c.ACTORS[who]))]==B[slice(*looks._actor_span(B,c.ACTORS[who]))]
         if not chosen[who]:assert same,(who,'Unchosen character changed')
     for who,v in looks.barber_rows(after).items():
-        if chosen[who]:assert all(n<=1 for n in v.values()),(who,v)
+        if chosen[who]:
+            want=[e for e in lib['looks'] if e['id']==chosen[who]][0]['barber']
+            assert all(n==(0 if want[k] is None else 1) for k,n in v.items()),(who,v,want)
 after,rep=looks.apply(data,'vicki','red-hulk');assert rep['tested'] is True;check(after,{'lucia':'vicki','jason':'red-hulk'})
 for e in lib['looks']:
     chosen={'lucia':None,'jason':None};chosen[e['character']]=e['id']

@@ -43,11 +43,11 @@ function borrowedIdentity(v) {
 }
 export function landPresets() {
   return deliveryPresets.filter(v=>completeDefinition(v)&&!borrowedIdentity(v))
-    .map(v=>({name:v.name,category:v.category,model:String(v.model>>>0),inventoryType:v.inventoryType>>>0,...(v.make?{make:v.make}:{}),recipeSource:"native"}));
+    .map(v=>({name:v.name,category:v.category,model:String(v.model>>>0),inventoryType:v.inventoryType>>>0,...(v.make?{make:v.make}:{}),recipeSource:"native",...(v.supportNote?{supportNote:v.supportNote,gameTested:v.gameTested}: {})}));
 }
 export function aircraftPresets() {
   return deliveryPresets.filter(v=>completeDefinition(v)&&borrowedIdentity(v)&&!!NATIVE_NAMES[v.name])
-    .map(v=>({name:v.name,category:v.category||"Aircraft",model:String(v.model>>>0),aircraft:true,recipeSource:"native"}));
+    .map(v=>({name:v.name,category:v.category||"Aircraft",model:String(v.model>>>0),aircraft:true,recipeSource:"native",...(v.supportNote?{supportNote:v.supportNote,gameTested:v.gameTested}: {})}));
 }
 
 // --- fuel -------------------------------------------------------------------

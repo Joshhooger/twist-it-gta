@@ -23,3 +23,13 @@ The software licence does not relicense separately supplied images, game artwork
 This is a community tool, not endorsed by Rockstar Games, Take-Two, Sony, or the credited upstream authors. No warranty; see LICENSE.
 
 Weapon inventory fixes: ammo row creation and packed variant-state rules based on Save Garage by NotHGM, upstream dcdb5efa49f12a928abc99b80f22f10319478c39, engine/ammo.py and engine/weaponunlocks.py. variant-kit-ids.json is derived from its itemcatalog.py. GPL-3.0 with applicable unchanged NOTICE terms. Modified to use Twist It inventory validation and marked unique IDs. https://github.com/NotHGM/save-garage
+
+## Built-in GarlicTransfer backend
+
+Twist It GTA bundles selected, unchanged GarlicTransfer v0.4.26 backend modules from earthonion/GarlicTransfer, commit c19b5a605cc90375955b4b58b697af3cb91f2732, under GPL-3.0. Integration and the Twist It setup interface are modified/new Twist It code; this is not the official GarlicTransfer application. Upstream: https://github.com/earthonion/GarlicTransfer. Exact selected source, licence, upstream hashes and runtime requirements are in vendor/garlic-transfer and the bundled corresponding source.
+
+The Windows transfer runtime includes Python and its dependencies cryptography and psutil. Their supplied licence files are preserved with the runtime. Public PlayStation title tables retain their own licence in resources/garlic/data/PlayStation-Titles-LICENSE.txt. Sign-in and transfer services remain operated by GarlicSaves; bundling does not change account permissions, quotas or service availability.
+
+## Additional named vehicle configurations
+
+The Pig Police Impaler, Comet S2 Hardtop, Elegy Widebody, Dubsta Widebody, Anime Akane and Cheetah 1010 recipes are adapted from Save Garage engine/garagevariants.py at commit e6cd34b07126572b20a7e3047eb8767d4bae48b3, copyright2026 NotHGM, GPL-3.0 with its NOTICE terms. Exact part order and child item/slot/flag records are preserved; instance IDs and packed-record CRC are generated for the new save. No player save data is included. These additions require in-game testing. See app/cars/save-garage-variants.json and app/legal/Save-Garage-Variants-NOTICE.txt.

@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path'),crypto=require('crypto');
 function legalTexts(){
  const legal=path.join(__dirname,'legal');
- return {license:fs.readFileSync(path.join(legal,'GPL-3.0.txt'),'utf8'),notice:fs.readFileSync(path.join(legal,'Save-Garage-NOTICE.txt'),'utf8'),thirdParty:fs.readFileSync(path.join(legal,'THIRD-PARTY-NOTICES.txt'),'utf8'),sourceAvailable:!!sourceArchive()};
+ return {license:fs.readFileSync(path.join(legal,'GPL-3.0.txt'),'utf8'),notice:fs.readFileSync(path.join(legal,'Save-Garage-NOTICE.txt'),'utf8'),thirdParty:fs.readFileSync(path.join(legal,'THIRD-PARTY-NOTICES.txt'),'utf8')+'\n\nVehicle configuration data NOTICE:\n'+fs.readFileSync(path.join(legal,'Save-Garage-Variants-NOTICE.txt'),'utf8'),sourceAvailable:!!sourceArchive()};
 }
 function sourceArchive(){
  const dirs=[__dirname,...(process.resourcesPath?[path.dirname(process.resourcesPath)]:[])];

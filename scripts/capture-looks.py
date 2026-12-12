@@ -4,6 +4,14 @@ Each look stores the donor's whole appearance entry for one character (block 0x9
 import sys,os,json,glob
 APP=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','app');sys.path.insert(0,APP)
 import clothing as c
+import clothing_catalog as cc,weapons as w
+BARBER={0x68146fbf:'hair style',0xc428c925:'hair colour',0x1eeeb258:'beard',0x104ddb0a:'beard colour',0xda736954:'chest hair'}
+def barber(data,who):
+    _,_,_,inv,ward,ch=cc.inventory(data,who);out={n:None for n in BARBER.values()}
+    for r in ch:
+        k=r['data'][w.CAT]&0xffffffff
+        if k in BARBER:out[BARBER[k]]='%08x'%(r['data'][w.SPEC]&0xffffffff)
+    return out
 from save_blocks import block
 # id, character, name, description, donor save, tested
 LOOKS=[
@@ -32,9 +40,9 @@ def main(folder):
     out=[];sets={}
     for ident,who,name,desc,donor in LOOKS:
         f=glob.glob(os.path.join(folder,'*'+donor+'*.jsav'));assert len(f)==1,donor
-        text=actor_text(open(f[0],'rb').read(),c.ACTORS[who])
+        raw=open(f[0],'rb').read();text=actor_text(raw,c.ACTORS[who])
         sets.setdefault(donor,'set-%d'%(len(sets)+1))
-        out.append({'id':ident,'character':who,'name':name,'description':desc,'set':sets[donor],'actor':text})
+        out.append({'id':ident,'character':who,'name':name,'description':desc,'set':sets[donor],'barber':barber(raw,who),'actor':text})
     path=os.path.join(APP,'looks-library.json')
     json.dump({'note':'Character looks from donor saves. Each actor is the donor\'s whole appearance entry for that character. Tested in game: Vicki + Red hulk together, Mandy alone, Andy alone. The other looks are untested on other saves.','tested':[['vicki','red-hulk'],['mandy'],['andy']],'looks':out},open(path,'w'),separators=(',',':'))
     print(path,os.path.getsize(path),len(out))

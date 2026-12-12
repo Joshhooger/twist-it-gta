@@ -4,9 +4,10 @@
  document.getElementById('consoleLogs').closest('details').before(box);
  const instructions=document.createElement('button');instructions.className='quiet';instructions.textContent='Show PS5 instructions';instructions.hidden=true;box.append(instructions);
  const wait=document.createElement('p');wait.textContent='WAIT — DO NOT START ANOTHER JOB';wait.hidden=true;box.prepend(wait);
- const seen=new Set();let entries=[],previous='idle',searchSeen=false,manualInstructions=false;
+ const seen=new Set();let entries=[],previous='idle',searchSeen=false,manualInstructions=false,ignoreHistoric=false;
  instructions.onclick=()=>{manualInstructions=!manualInstructions;document.getElementById('uploadPrompt').hidden=!manualInstructions;instructions.textContent=manualInstructions?'Hide PS5 instructions':'Show PS5 instructions';if(manualInstructions)document.getElementById('uploadPrompt').scrollIntoView({block:'start',behavior:'smooth'});};
- window.addEventListener('twist-console-state',e=>{const s=e.detail;if(s.direction!=='upload')return;if(s.status==='starting'&&previous!=='starting'){seen.clear();entries=[];searchSeen=false;manualInstructions=false;document.getElementById('consoleTransfer').dataset.ps5Searching='false';}previous=s.status;
+ window.addEventListener('twist-transfer-reviewing',()=>{ignoreHistoric=true;seen.clear();entries=[];list.replaceChildren();wait.hidden=true;current.textContent='Transfer has not started. Review the destination, then start when ready.';});
+ window.addEventListener('twist-console-state',e=>{const s=e.detail;if(ignoreHistoric){if(['starting','running'].includes(s.status))ignoreHistoric=false;else return;}if(s.direction!=='upload')return;if(s.status==='starting'&&previous!=='starting'){seen.clear();entries=[];searchSeen=false;manualInstructions=false;document.getElementById('consoleTransfer').dataset.ps5Searching='false';}previous=s.status;
   const running=['starting','running'].includes(s.status);wait.hidden=!running;
   if(running&&!searchSeen&&(s.logs||[]).some(line=>/\[ddp\].*SRCH|\[tcp\] connection from/.test(line))){searchSeen=true;document.getElementById('consoleTransfer').dataset.ps5Searching='true';box.scrollIntoView({block:'start',behavior:'smooth'});}
   if(running&&!searchSeen)document.getElementById('uploadPrompt').hidden=false;instructions.hidden=!searchSeen||!running;if(searchSeen&&running)document.getElementById('uploadPrompt').hidden=!manualInstructions;
