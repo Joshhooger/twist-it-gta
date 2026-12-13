@@ -27,6 +27,12 @@ class Profile{
   const tmp=this.file+'.tmp';fs.writeFileSync(tmp,Object.entries(next).map(([k,v])=>k+'='+v).join('\n')+'\n',{mode:0o600});fs.renameSync(tmp,this.file);
   return this.read();
  }
+ autoImportExisting(){
+  if(this.read().found)return false;
+  const prior=readOwnSettings({appData:this.appData,documents:this.documents,profileName:'garlic-transfer'});
+  if(!prior.key||prior.values.useRemoteOracle==='false')return false;
+  this.importExisting();return true;
+ }
  importExisting(){
   const prior=readOwnSettings({appData:this.appData,documents:this.documents,profileName:'garlic-transfer'});
   if(!prior.key)throw Error('No saved Garlic sign-in found. Use Sign in with GarlicSaves.');
@@ -37,6 +43,8 @@ class Profile{
    const file=path.join(from,item.name,'pairing-prefix.bin'),target=path.join(to,item.name,'pairing-prefix.bin');
    try{const st=fs.lstatSync(file);if(st.isFile()&&!st.isSymbolicLink()&&st.size===32&&!fs.existsSync(target)){fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(file,target,fs.constants.COPYFILE_EXCL);}}catch(e){if(e.code!=='ENOENT')throw e;}
   }
+  const accounts=path.join(prior.profile,'account-list.json'),ownAccounts=path.join(this.root,'account-list.json');
+  if(!fs.existsSync(ownAccounts)&&fs.existsSync(accounts)){const parsed=JSON.parse(fs.readFileSync(accounts,'utf8')),rows=(parsed.accounts||[]).filter(a=>typeof a.name==='string'&&/^[0-9a-f]{16}$/i.test(a.id)).map(a=>({name:a.name,id:a.id}));if(rows.length)fs.writeFileSync(ownAccounts,JSON.stringify({accounts:rows},null,2),{flag:'wx',mode:0o600});}
   return saved;
  }
 }

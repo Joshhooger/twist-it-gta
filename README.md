@@ -70,3 +70,7 @@ December 4 outfit update: 56 variants (34 Lucia, 22 Jason), including the additi
 Windows test builds include GarlicTransfer v0.4.26 backend components. Sign in with GarlicSaves inside Twist It (browser approval returns the installation key automatically), discover the PS5, pair it and load its players before downloading a save. Existing Garlic settings and pairings can be copied into a separate Twist It profile; the original settings remain unchanged. This integration is not the official GarlicTransfer application. See THIRD_PARTY_NOTICES.md and vendor/garlic-transfer/UPSTREAM.json. Build tooling verifies every vendored file and the separate Python runtime before packaging; set TWIST_GARLIC_PYTHON to the pinned 0.4.26 runtime folder. No sign-in, console metadata or pairing credentials belong in source/distributables.
 
 Local development: named car parts, model-compatible police equipment, paint/plates, trunk contents, earned reward repairs and bounded weapon-variant replacement use the credited Save Garage feature engine pinned in app/vendor/save-garage/UPSTREAM.json. These integrations remain experimental pending in-game tests. Existing confirmed quick upgrades remain available. No Garage Studio or 3D game assets are bundled by this integration.
+
+## Version 2.3
+
+PS5 transfer is built in for Windows. Existing GarlicTransfer setup is imported on a normal first launch when supported; new users can sign in directly. [Changes since 2.2](docs/RELEASE-2.3.0.md). Use the full installer for this release.
