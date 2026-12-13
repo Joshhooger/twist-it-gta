@@ -4,5 +4,10 @@
   "version": "2.3.0",
   "private": true,
   "main": "main.cjs",
-  "license": "GPL-3.0-only"
+  "license": "GPL-3.0-only",
+  "description": "GTA VI save editor with built-in PS5 transfer",
+  "homepage": "https://github.com/Joshhooger/twist-it-gta",
+  "author": {
+    "name": "Twist It GTA contributors"
+  }
 }
