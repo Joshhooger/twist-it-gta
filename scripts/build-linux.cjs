@@ -22,6 +22,8 @@ patch('transfer-paths.cjs','base=process.env.LOCALAPPDATA',"base=process.env.XDG
 
 // Platform-specific release downloads: Linux offers the installer and keeps Windows patch manifests out.
 patch('release-updates.cjs', '/^Twist-It-GTA-[A-Za-z0-9._-]*Setup\\.exe$/i', '/^Twist-It-GTA-[A-Za-z0-9._-]*Linux-(?:x64|x86_64|amd64)\\.deb$/i');
+patch('release-updates.cjs', 'const asset=(Array.isArray', "const linuxAssetPattern=process.env.APPIMAGE?/^Twist-It-GTA-[A-Za-z0-9._-]*Linux-(?:x64|x86_64)\\.AppImage$/i:/^Twist-It-GTA-[A-Za-z0-9._-]*Linux-(?:x64|x86_64|amd64)\\.deb$/i;const asset=(Array.isArray");
+patch('release-updates.cjs', '/^Twist-It-GTA-[A-Za-z0-9._-]*Linux-(?:x64|x86_64|amd64)\\.deb$/i.test(a.name)', 'linuxAssetPattern.test(a.name)');
 patch('release-updates.cjs', 'const patch=(release.assets||[]).find(', 'const patch=null;const ignoredWindowsPatch=(release.assets||[]).find(');
 patch('release-updates.cjs', 'No newer Windows installer is available.', 'No newer Linux installer is available.');
 {

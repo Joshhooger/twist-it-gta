@@ -16,7 +16,7 @@ Readable source for the Twist It GTA VI save editor, released under GNU GPL vers
 
 ## Linux build
 
-With Node.js 18+/npm, Python 3.10+ and Electron's normal desktop libraries installed:
+With Node.js 22+/npm, Python 3.10+ and Electron's normal desktop libraries installed:
 
 ```sh
 npm ci --ignore-scripts
@@ -25,7 +25,7 @@ node scripts/build-linux.cjs
 node node_modules/electron-builder/cli.js --linux --x64 --config electron-builder.linux.json
 ```
 
-Outputs: `dist/linux`. Linux packages include the current transfer backend; no separate GarlicTransfer install is required. The Debian installer adds a normal application launcher. Linux update checks offer the matching `.deb` installer; updates require installing the new package.
+Outputs: `dist/linux`. Linux packages include the current transfer backend; no separate GarlicTransfer install is required. The Debian installer adds a normal application launcher. Linux update checks offer `.deb` for installed copies and AppImage for AppImage copies; updates require installing the new package.
 
 ## Windows build
 
