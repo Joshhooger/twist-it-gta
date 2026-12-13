@@ -3,16 +3,78 @@
   "productName": "Twist It GTA",
   "electronVersion": "28.3.3",
   "artifactName": "Twist-It-GTA-${version}-Linux-${arch}.${ext}",
-  "directories": { "app": "build/linux-app", "output": "dist/linux" },
+  "directories": {
+    "app": "build/linux-app",
+    "output": "dist/linux"
+  },
   "asar": true,
-  "files": ["**/*"],
-  "extraResources": [{ "from": "build/linux-backend", "to": "backend", "filter": ["**/*", "!**/__pycache__/**", "!**/*.pyc"] }],
+  "files": [
+    "**/*"
+  ],
+  "extraResources": [
+    {
+      "from": "build/linux-backend",
+      "to": "backend",
+      "filter": [
+        "**/*",
+        "!**/__pycache__/**",
+        "!**/*.pyc"
+      ]
+    },
+    {
+      "from": "build/linux-resources",
+      "to": ".",
+      "filter": [
+        "**/*",
+        "!**/__pycache__/**",
+        "!**/*.pyc"
+      ]
+    }
+  ],
   "linux": {
-    "target": [{ "target": "AppImage", "arch": ["x64"] }, { "target": "tar.gz", "arch": ["x64"] }],
+    "target": [
+      {
+        "target": "deb",
+        "arch": [
+          "x64"
+        ]
+      },
+      {
+        "target": "AppImage",
+        "arch": [
+          "x64"
+        ]
+      },
+      {
+        "target": "tar.gz",
+        "arch": [
+          "x64"
+        ]
+      }
+    ],
     "category": "Utility",
     "icon": "app/assets/icon.png",
     "executableName": "twist-it-gta",
-    "desktop": { "entry": { "Name": "Twist It GTA", "Comment": "GTA VI save editor — use GarlicTransfer for console transfers" } }
+    "desktop": {
+      "entry": {
+        "Name": "Twist It GTA",
+        "Comment": "GTA VI save editor with built-in PS5 transfer"
+      }
+    },
+    "maintainer": "Twist It GTA contributors"
   },
-  "publish": null
+  "publish": null,
+  "deb": {
+    "depends": [
+      "libgtk-3-0",
+      "libnss3",
+      "libxss1",
+      "libxtst6",
+      "libatspi2.0-0",
+      "libuuid1",
+      "libsecret-1-0",
+      "libasound2",
+      "libgbm1"
+    ]
+  }
 }

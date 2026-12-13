@@ -7,7 +7,7 @@ Readable source for the Twist It GTA VI save editor, released under GNU GPL vers
 - Edit bank/cash, player levels/body/vitals, statistics, progress, vehicles, weapon parts, clothing and outfits.
 - Compare/copy supported content between saves and keep original files plus Undo.
 - Use your own GarlicSaves credentials for optional decrypt/encrypt/resign jobs; use the installed GarlicTransfer backend on Windows.
-- Linux editor packages use Python 3.10+ and import/export through GarlicTransfer separately.
+- Linux x64 packages include an isolated Python runtime and built-in GarlicTransfer. Chromebook Linux networking still needs device testing.
 - Offline Assistant works locally. Optional Gemini requests require your own key and opt-in.
 
 ## Inspecting the code
@@ -20,11 +20,12 @@ With Node.js 18+/npm, Python 3.10+ and Electron's normal desktop libraries insta
 
 ```sh
 npm ci --ignore-scripts
+python3 scripts/prepare-linux-python.py
 node scripts/build-linux.cjs
 node node_modules/electron-builder/cli.js --linux --x64 --config electron-builder.linux.json
 ```
 
-Outputs: `dist/linux`. Linux staging intentionally keeps console transport in GarlicTransfer.
+Outputs: `dist/linux`. Linux packages include the current transfer backend; no separate GarlicTransfer install is required. The Debian installer adds a normal application launcher. Linux update checks offer the matching `.deb` installer; updates require installing the new package.
 
 ## Windows build
 
