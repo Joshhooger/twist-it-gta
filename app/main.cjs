@@ -118,7 +118,7 @@ async function handle(op,q={}){
  if(op==='consoleReturn')return consoleTransfer.returnSave(q.id,garlic);
  if(op==='consoleSetup')return refreshGarlicSetup();
  if(op==='refreshGarlicSetup')return refreshGarlicSetup(!!q.force);
- if(op==='consoleDiscover')return consoleTransfer.discover();
+ if(op==='consoleDiscover')return consoleTransfer.discover(q);
  if(op==='consoleUsers')return consoleTransfer.users(q.hostId);
  if(op==='consolePairingStatus')return consoleTransfer.pairingStatus(q.hostId);
  if(op==='freshTestStatus')return {freshTest};

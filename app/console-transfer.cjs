@@ -45,12 +45,20 @@ class ConsoleTransfer {
   const i=this.installed(),c=this.config(i);fs.mkdirSync(this.root,{recursive:true});
   return {version:i.version,hasKey:!!c.workerKey,status:this.snapshot(),library:c.output};
  }
- async discover(){
+ async discover({address=this.discoveryAddress||''}={}){
+  address=String(address).trim();
+  if(address){const p=address.split('.').map(Number);if(require('net').isIP(address)!==4||!(p[0]===10||(p[0]===172&&p[1]>=16&&p[1]<=31)||(p[0]===192&&p[1]===168))||p[3]===0||p[3]===255)throw Error('Enter the PS5 local IPv4 address, for example 192.168.1.20.');}
+  if(this.discovering)return this.discovering;
+  this.discoveryAddress=address;
+  this.discovering=this.discoverAt(address).finally(()=>{this.discovering=null;});return this.discovering;
+ }
+ async discoverAt(address){
   if(this.active)throw Error('Wait for the current transfer to finish.');
   const i=this.installed(),c=this.config(i);fs.mkdirSync(this.root,{recursive:true});
   const {discoveryRoutes}=this.requireModule(path.join(i.asar,'electron/discovery.cjs'));
-  const r=await this.run(i,['-c',moduleRunner,i.resources,'poc.dt_discovery','--routes',JSON.stringify(discoveryRoutes()),'--port',String(Number(c.discoveryPort)||1006)]);
-  this.consoles=(r.consoles||[]).filter(x=>/^[0-9a-f]{12}$/i.test(x.hostId)&&/^[0-9a-f]{8}$/i.test(x.firmware)).map(x=>({...x,seen:Date.now()}));
+  const r=await this.run(i,['-c',moduleRunner,i.resources,'poc.dt_discovery','--routes',JSON.stringify(address?[{bind:'',target:address}]:discoveryRoutes()),'--port',String(Number(c.discoveryPort)||1006)]);
+  this.consoles=(r.consoles||[]).filter(x=>(!address||x.host===address)&&/^[0-9a-f]{12}$/i.test(x.hostId)&&/^[0-9a-f]{8}$/i.test(x.firmware)).map(x=>({...x,seen:Date.now()}));
+  this.auditLog(JSON.stringify({event:'console.discovery',direct:!!address,found:this.consoles.length}));
   return this.consoles.map(({hostId,name,firmware,host})=>({hostId,name,firmware,host}));
  }
  async users(hostId){
@@ -62,7 +70,7 @@ class ConsoleTransfer {
   if(!Array.isArray(result.users)||!result.users.length)throw Error('This PS5 has no saved players with a usable PSN account ID. Browse its save list in GarlicTransfer while signed into the player, close GarlicTransfer, then Refresh players.');
   return {...result,metadata};
  }
- async currentConsole(hostId){let console=this.consoles.find(x=>x.hostId===hostId);if(!console)throw Error('Choose your PS5 first.');if(Date.now()-console.seen>180000){await this.discover();console=this.consoles.find(x=>x.hostId===hostId);if(!console)throw Error('Your selected PS5 is not reachable. Turn it on, then click Review transfer to retry. I will not select another console.');}return console;}
+ async currentConsole(hostId){let console=this.consoles.find(x=>x.hostId===hostId);if(!console)throw Error('Choose your PS5 first.');if(Date.now()-console.seen>180000){await this.discover({address:console.host});console=this.consoles.find(x=>x.hostId===hostId);if(!console)throw Error('Your selected PS5 is not reachable. Turn it on, then click Review transfer to retry. I will not select another console.');}return console;}
  async destination({id,hostId,userId,titleId}){
   if(this.active)throw Error('Another console operation is running.');
   const i=this.installed(),c=this.config(i),console=await this.currentConsole(hostId);

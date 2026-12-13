@@ -19,7 +19,7 @@
   dialog.dataset.setupConfirmed='true';
   $('builtInSignIn').disabled=authPending||state.busy||!!setupStep;
   $('builtInImport').disabled=authPending||state.busy||!!setupStep;
-  $('getGtaFind').disabled=!state.canDiscover||authPending||!!setupStep;
+  $('getGtaFind').disabled=dialog.dataset.discoveryBusy==='true'||!state.canDiscover||authPending||!!setupStep;
   const chosen=!!$('getGtaConsole').value;
   $('builtInPair').disabled=!chosen||!state.canDiscover||authPending||!!setupStep||($('setupPairingStatus')?.dataset.paired==='true'&&$('setupPairingStatus')?.dataset.hostId===$('getGtaConsole').value);
   $('builtInPlayers').disabled=!chosen||!state.canDiscover||authPending||!!setupStep;
