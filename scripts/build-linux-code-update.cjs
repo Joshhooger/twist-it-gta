@@ -27,7 +27,6 @@ echo "$PAYLOAD  $WORK/payload.tar.gz" | sha256sum -c - >/dev/null
 tar -xzf "$WORK/payload.tar.gz" -C "$WORK" app.asar
 echo "$NEXT  $WORK/app.asar" | sha256sum -c - >/dev/null
 echo 'Updating Twist It app code. Sign-in, pairings and saves are kept.'
-sudo -v
 sudo cp -p -- "$TARGET" "$TARGET.before-direct-ip"
 sudo install -m 644 -- "$WORK/app.asar" "$TARGET.new-direct-ip"
 sudo mv -f -- "$TARGET.new-direct-ip" "$TARGET"
