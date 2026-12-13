@@ -1,3 +1,5 @@
 
 # Preserve pinned upstream source bytes for reproducible backend packaging.
 vendor/garlic-transfer/** -text
+
+app/vendor/save-garage/** -text
