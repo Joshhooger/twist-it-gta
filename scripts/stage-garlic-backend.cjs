@@ -10,6 +10,7 @@ function stageGarlicBackend(root,out,{runtime=process.env.TWIST_GARLIC_PYTHON||p
  copy(src,meta.files,dest);copy(runtime,rt.files,path.join(dest,'python'));
  fs.copyFileSync(path.join(src,'UPSTREAM.json'),path.join(dest,'UPSTREAM.json'));
  fs.copyFileSync(path.join(src,'RUNTIME-WINDOWS.json'),path.join(dest,'RUNTIME-WINDOWS.json'));
+ const sg=path.join(root,'app/vendor/save-garage'),sgMeta=JSON.parse(fs.readFileSync(path.join(sg,'UPSTREAM.json'))),sgDest=path.join(out,'resources/save-options');copy(sg,sgMeta.files,sgDest);for(const name of ['UPSTREAM.json','twist_worker.py'])fs.copyFileSync(path.join(sg,name),path.join(sgDest,name));
  const notices=path.join(out,'Third-party licences');fs.mkdirSync(notices,{recursive:true});fs.copyFileSync(path.join(src,'LICENSE'),path.join(notices,'GarlicTransfer-GPL-3.0.txt'));
  console.log('Bundled GarlicTransfer',meta.tag,'with',Object.keys(rt.files).length,'verified runtime files');
 }

@@ -20,7 +20,7 @@ function replace(text,a,b){if(!text.includes(a))throw Error('Build integration a
  fs.mkdirSync(STAGE,{recursive:true});
  const excluded=new Set(['README.md','smoke.cjs','planner-tests.cjs','runner-tests.cjs','mission-validation.json','validation-report.json']);
  for(const entry of fs.readdirSync(APP,{withFileTypes:true})){
-  if(excluded.has(entry.name)||entry.name==='python'||entry.name==='__pycache__'||entry.name.endsWith('.py'))continue;
+  if(excluded.has(entry.name)||entry.name==='vendor'||entry.name==='python'||entry.name==='__pycache__'||entry.name.endsWith('.py'))continue;
   fs.cpSync(path.join(APP,entry.name),path.join(STAGE,entry.name),{recursive:true});
  }
  let engine=fs.readFileSync(path.join(STAGE,'engine.cjs'),'utf8');

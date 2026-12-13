@@ -175,6 +175,8 @@ async function handle(op,q={}){
  if(op==='setMeter')return engine.setMeter(q.id,q.member,q);
  if(op==='levelsSet')return engine.levelsSet(q.id,q.member,q);
  if(op==='carModSet')return engine.carModSet(q.id,q.member,q);
+ if(op==='saveOptions')return engine.saveOptions(q.id,q.member,q.area,q.key);
+ if(op==='applySaveOptions')return engine.applySaveOptions(q.id,q.member,q.area,q);
  if(op==='carMods')return engine.carMods(q.id,q.member,q.row,q.modelId);
  if(op==='statsList')return engine.statsList(q.id,q.member,q.query);
  if(op==='statsSet')return engine.statsSet(q.id,q.member,q);
