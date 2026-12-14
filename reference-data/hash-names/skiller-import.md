@@ -16,3 +16,12 @@ Vehicle/weapon compatibility, ambiguous-part exclusions, grant recipes, outfit
 contents, unlocks and save-writing rules are unchanged. The generated upstream
 compatibility tables are not modified. `scripts/import-hash-names.py` rebuilds the
 runtime reference file from a supplied cross-check JSON.
+
+
+## December 14 typed map update
+
+The current runtime table is rebuilt by `scripts/import-skiller-map.py` from the
+supplied ID/Type/Name TSV. It contains 224,328 verified named IDs, including ten
+separate collision records. It excludes non-JOAAT labels and all 64-bit rows.
+Vehicle recipe identifiers are reference-only; mission indexes are stored
+separately. See `docs/SKILLER-REFERENCE-UPDATE-2026-12-14.md`.

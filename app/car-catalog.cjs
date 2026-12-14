@@ -18,6 +18,8 @@ function completeCarCatalog(state){
   name:r.name||r.token||'Unnamed vehicle',modelName:r.name||r.token||'Unnamed vehicle',make:r.make,model:String(r.model),category:classes[r.collection.split('_').at(-1)]||'Vehicle',
   unavailable:'No supported build is available for this model in this save',recipeSource:'roster'
  }));
+ const references=require('./cars/skiller-recipe-references.json').recipes;
+ state.recipeReferences=Object.entries(references).flatMap(([id,tokens])=>tokens.map(token=>{const r=roster.find(v=>token.startsWith(v.token+'_'));return {id,token,model:r?String(r.model>>>0):null,modelName:r?.name||'',referenceOnly:true};}));
  state.catalogCoverage={standardModels:byModel.size,excludedStandardModels:excludedModels.size,availableStandardModels:[...supported].filter(m=>byModel.has(m)).length,ownedStandardModels:[...owned].filter(m=>byModel.has(m)).length,unavailableStandardModels:state.unavailable.length};
  return state;
 }

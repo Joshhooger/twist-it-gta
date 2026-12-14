@@ -1,0 +1,11 @@
+'use strict';
+const assert=require('assert'),ref=require('../app/reference-names.cjs'),{completeCarCatalog}=require('../app/car-catalog.cjs'),refs=require('../app/cars/skiller-recipe-references.json');
+const input={owned:[],native:{choices:[],catalog:[]},street:[]};const output=completeCarCatalog(input);
+assert.equal(output.native.choices.length,0);assert.equal(output.street.length,0);
+assert.equal(output.recipeReferences.length,788);assert(output.recipeReferences.every(r=>r.referenceOnly));
+assert.equal(Object.keys(refs.missionIndexes).length,145);assert.equal(refs.missionIndexes['134'],'FIN_CONT');
+assert(!ref.token(true));assert(!ref.token(2**32));assert(!ref.token(-1));assert(!ref.partLabel('ffffffff'));
+const id='b8f23806',c={catalogue:{models:{fixture:[{slot:'windows',options:[id,'ffffffff']}]},names:{}}},before=JSON.parse(JSON.stringify(c));
+ref.enrichOptions(c,'cars');assert(c.catalogue.names[id].toLowerCase().includes('bulletproof'));assert(!c.catalogue.names.ffffffff);const copy=JSON.parse(JSON.stringify(c));copy.catalogue.names={};assert.deepEqual(copy,before);
+c.catalogue.names[id]='Known English label';ref.enrichOptions(c,'cars');assert.equal(c.catalogue.names[id],'Known English label');
+console.log('PASS recipe references cannot add vehicles; mission indexes separated; labels fill existing options only; existing English labels and compatibility retained');
